@@ -6,7 +6,7 @@
 
 1. 读取 [index.json](index.json) 的 `categories`。每项含分类 `id`、中文 `name`、条数 `count` 和 JSON 路径 `path`。
 2. `categories/*.json` 的根节点是数组。每条恰含 `id`、`title`、`prompt`、`category`、`tags`、`coverUrl`。`id` 是字符串，`category` 为中文分类名，`tags` 为字符串数组。
-3. `path` 和 `coverUrl` 都相对于 **index.json 所在目录**，不是分类文件所在目录。例如 `new URL(item.coverUrl, indexUrl)`。预览文件名是条目 ID 加 `.webp`。
+3. `path` 相对于 `index.json` 所在目录。`coverUrl` 是可直接使用的完整地址：`https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/<分类 ID>/<条目 ID>.webp`。图片保存在本仓库的 `images/` 目录。
 
 ## 分类
 
