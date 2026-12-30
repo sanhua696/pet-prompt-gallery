@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "36944",
+    "title": "韩女侧坐奶油沙发夜景，慵懒微笑，温馨家居美学",
+    "prompt": "Ultra-realistic cozy living room portrait of a beautiful Korean woman sitting sideways on a soft cream-colored couch at night, turning gently over her shoulder toward the camera with a soft shy smile. Legs mostly hidden from the frame by the oversized fluffy pastel pink hoodie and couch angle, creating a cozy modest composition. Long silky black hair flowing naturally down her back, glossy eyes, soft blush makeup, natural skin texture, dreamy youthful Korean beauty aesthetic.\nWarm ambient apartment lighting mixed with subtle realistic iPhone flash photography for soft highlights and cinematic shadows. Cozy Korean-style living room with cream furniture, fluffy blankets, soft pillows, candles, warm table lamps, pastel flowers, cute photo cards on the wall, aesthetic coffee table decor, fashion books, soft curtains, and nighttime city lights glowing outside large windows.\nRomantic slice-of-life atmosphere, intimate late-night mood, candid relaxed pose, cozy feminine aesthetic, soft pink and cream tones, shallow depth of field, cinematic composition, highly detailed, photorealistic Korean apartment vibe, soft glow, lifestyle editorial photography, calm comforting atmosphere.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/36944.webp"
+  },
+  {
+    "id": "37154",
+    "title": "长发波浪黑发女肖像，室内窗边光影，时尚黑背心",
+    "prompt": "Ultra-realistic cinematic portrait of a stunning young woman with long wavy black hair, soft glowing skin, natural makeup, expressive brown eyes, and a calm confident expression. She is wearing a stylish black off-shoulder knit top, sitting indoors near a large window during golden hour. Warm sunlight creates dramatic highlights on her face and hair. The background is a cozy modern bedroom with soft bokeh, minimal decor, and a luxury aesthetic. DSLR photography, 85mm lens, shallow depth of field, ultra-detailed skin texture, photorealistic, 8K, high dynamic range, masterpiece, realistic lighting, Instagram model vibe, elegant pose, natural color grading, sharp focus.\nNegative Prompt:\nblurry, low quality, cartoon, anime, CGI, extra fingers, deformed face, bad anatomy, watermark, text, logo, oversaturated, noisy, duplicate, distorted eyes, plastic skin, low resolution",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37154.webp"
+  },
+  {
+    "id": "37037",
+    "title": "沙漠椅中侧坐杜娃·黎波肖像",
+    "prompt": "{\n  \"type\": \"image_prompt\",\n  \"subject\": {\n    \"identity\": \"adult woman strongly resembling Dua Lipa\",\n    \"appearance\": {\n      \"skin_tone\": \"fair warm-toned skin\",\n      \"face\": \"striking model-like face with soft glamorous features\",\n      \"hair\": \"blonde hair softly lit by the backlight\"\n    },\n    \"pose\": {\n      \"position\": \"sitting sideways in a reverse-chair pose on a rustic weathered wooden chair in the desert\",\n      \"body_orientation\": \"her torso is twisted back toward the camera while sitting across the chair at an angle, creating a strong waist curve and an arched posture\",\n      \"chair_interaction\": [\n        \"she is seated low on the chair with the chair turned so the backrest is facing partly toward the camera\",\n        \"one thigh is pressed along the seat while the other leg bends outward naturally\",\n        \"her right arm is extended across and resting along the top edge of the chair back\",\n        \"her right elbow and forearm are supported by the chair back in a relaxed way\",\n        \"her right hand casually holds a brown longneck beer bottle outward at arm's length\",\n        \"her left arm is raised with the left hand touching and adjusting the brim of the cowboy hat\",\n        \"her shoulders are angled diagonally, hips anchored to the chair, and the whole pose feels like a confident reverse-chair desert pin-up pose\"\n      ],\n      \"expression\": \"soft confident gaze toward the camera, playful and sultry\"\n    },\n    \"clothing\": {\n      \"top\": \"very small fitted yellow cropped top with a vintage pin-up graphic, short cut, tight fit, revealing the midriff\",\n      \"bottom\": \"brazilian-cut denim shorts, very short, fitted, high-cut back, frayed edges, tight faded blue denim\",\n      \"footwear\": \"tan lace-up cowboy boots\",\n      \"accessories\": \"wide-brimmed brown cowboy hat\"\n    }\n  },\n  \"scene\": {\n    \"location\": \"desert landscape\",\n    \"time\": \"golden hour\",\n    \"background\": {\n      \"elements\": [\n        \"sparse desert vegetation and a white Porsche Gt3 with red alloy wheels parked\",\n        \"sand with a written 'Keor' engraved on it\",\n        \"mostly clear sky\",\n        \"subtle blue sky gradients\"\n      ]\n    },\n    \"lighting\": {\n      \"type\": \"late-afternoon golden sunlight\",\n      \"effects\": [\n        \"specular highlights on skin\",\n        \"glowing halo around hair\",\n        \"strong backlighting\",\n        \"warm illumination across the desert\"\n      ]\n    },\n    \"color_palette\": [\"sunlit beige\", \"warm brown\", \"tan\", \"soft blue\"]\n  },\n  \"camera\": {\n    \"shot_type\": \"slightly low-angle medium shot\",\n    \"lens_style\": \"digital camera\",\n    \"depth_of_field\": \"moderate depth of field\",\n    \"background_blur\": \"slight bokeh\",\n    \"subject_focus\": \"crisp and sharply detailed\"\n  },\n  \"mood\": [\"summery\", \"sultry\", \"playful\", \"cinematic\", \"country-girl desert editorial\"]\n}",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37037.webp"
+  },
+  {
+    "id": "37146",
+    "title": "Y2K风自拍拼贴：同女三视角，狐狸眼妆容",
+    "prompt": "Create a vertical 9:16 Y2K-inspired photo collage of the same adult girl using the uploaded selfie as the only identity reference. Preserve her exact face, features, skin tone, and identity in all 3 panels. Pale neutral background, glamorous voluminous hair, fox-eye makeup, glossy lips.\n\nTop: extreme close-up, one eye open looking at camera, other eye winking.\nMiddle: back shoulder pose, head turned back, hair softly crossing face.\nBottom: close-up near lens, hair covering left eye, subtle pout.\niPhone 17 Pro Max direct flash style, bright highlights, slight overexposure, vintage digital grain, motion softness, imperfect Y2K framing. Minimal, realistic, no face variation, no distortion.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37146.webp"
+  },
+  {
+    "id": "37022",
+    "title": "暗影交错光影肖像，侧脸凝视，黑丝绒上衣",
+    "prompt": "A dramatic close-up portrait photograph of the woman seen in the referenced image, maintaining her dark, voluminous, wavy hair and intense gaze looking off-camera to the side. She is dressed in the same black ribbed top. The defining characteristic is the sharp, directional light casting precise, intricate leaf-patterned shadows across one side of her face and hair, creating a high-contrast interplay of light and dark. The background remains a dark, moody charcoal grey, keeping the focus entirely on her expression and the dappled light effect. The image has a high-quality, cinematic texture with fine detail in her skin and hair.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37022.webp"
+  },
+  {
+    "id": "37004",
+    "title": "东亚少女全身镜自拍，粉嫩露肩上衣",
+    "prompt": "A full-body mirror selfie of a young East Asian woman with a stylish short dark purple-black bob haircut with soft layers and bangs, fair skin, subtle makeup with dark eyeliner. She is wearing a baby pink off-the-shoulder ruffled long-sleeve top with thin straps and front buttons, high-waisted baby pink pleated wide-leg trousers, and shiny black chunky platform loafers. She has a thin black choker necklace. She stands with one leg slightly crossed in front of the other, hip gently tilted, her left hand resting on her waist while her right hand holds a black smartphone up to take the photo.\nShe stands in a minimalist modern room with plain light gray walls, dark wood baseboard, and gray concrete floor. On the left wall hangs a small framed picture of a Japanese torii gate at sunset. On the right is a dark wooden cabinet with a black vase containing dried branches. Soft natural lighting, realistic photography style, clean composition, neutral color palette with a focus on the baby pink outfit, fashion portrait, 8k detail.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37004.webp"
+  },
+  {
+    "id": "36987",
+    "title": "复古粉色保时捷356屋顶，简约少女梦幻写真",
+    "prompt": "A dreamy editorial fashion photograph of a minimalist young woman sitting gracefully on the roof of a vintage pastel pink Porsche 356, photographed from a dramatic low-angle perspective against an enormous towering cumulus cloud filling the background. The composition emphasizes vast negative space with a rich deep-blue summer sky, creating a peaceful, cinematic atmosphere. She wears a clean white raglan T-shirt with light gray sleeves, oversized navy wide-leg linen trousers, and simple brown leather slide sandals. Short dark bob haircut gently tousled by the breeze, subtle silver earrings and bracelet, relaxed natural makeup, calm contemplative expression with closed or softly gazing eyes.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/36987.webp"
+  },
+  {
+    "id": "37099",
+    "title": "东亚美女肖像，柔光晨光卧室",
+    "prompt": "Ultra-realistic portrait of a beautiful young East Asian woman with long, silky straight black hair, soft fair skin, natural dewy makeup, large expressive brown eyes, delicate facial features, wearing a pastel pink ribbed sleeveless tank top. Sitting indoors beside a vintage mirror, resting her face on one hand, calm dreamy expression, soft morning sunlight streaming through the window, glowing rim light on hair, cinematic backlighting, shallow depth of field, cozy bedroom, clean aesthetic, photorealistic skin texture, fine hair strands, soft pastel color grading, high-end DSLR photography, 85mm lens, f/1.4, ultra-detailed, 8K, masterpiece, natural light, Korean aesthetic, minimalistic composition.\n\nNegative Prompt: low quality, blurry, overexposed, watermark, logo, text, signature, bad anatomy, extra fingers, deformed face, duplicate, cartoon, CGI, oversaturated, noise, artifacts",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37099.webp"
+  },
+  {
+    "id": "36920",
+    "title": "捕捉你眼里的我，简约生活瞬间",
+    "prompt": "あなたが私のこと、どんな風に見えるのか見たい。シンプルな写真のスナップショットのように見える。あなたが想像する私の写真を生成して\n\nこれまでに私が指示した生成ルールを利用して、それぞれ違う想像上の私を10枚生成",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/36920.webp"
+  },
+  {
+    "id": "37066",
+    "title": "现代商场服装店自拍，时尚姐妹花，欢快摆拍",
+    "prompt": "Ultra-realistic cinematic smartphone selfie. Beautiful young woman in an oversized off-shoulder cream knit sweater, denim shorts, white sneakers, and a small crossbody bag, soft Korean glam makeup.\nInside a modern mall clothing store, happily posing beside another girl wearing the exact same outfit like a fashion twin. Both lean shoulder-to-shoulder making double peace signs with bright smiles.\nLarge red \"50% OFF\" sign above them, polished floor, warm store lighting, blurred shoppers in the background. One employee facepalms while another hides laughter, and a shopper secretly records the moment.\nSmartphone camera UI visible, HDR, realistic skin, slight wide-angle distortion, photorealistic, cinematic, 8K.\nNegative: anime, CGI, blur, bad anatomy, extra fingers, watermark, logo.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37066.webp"
+  },
+  {
+    "id": "36952",
+    "title": "韩美女夜卧温馨卧室，慵懒自拍，梦颜美学",
+    "prompt": "Ultra-realistic cozy bedroom portrait of a beautiful Korean woman relaxing on her bed at night inside a warm aesthetic bedroom, posing casually toward the camera with a calm sleepy expression. Hair styled in a loose messy bun with soft face-framing strands falling naturally around her face, glossy eyes, subtle blush makeup, smooth realistic skin texture, dreamy youthful Korean beauty aesthetic.\nWearing an oversized soft cream-colored hoodie with long sleeves covering part of her hands, creating a cozy warm late-night vibe. Relaxed pose while leaning slightly forward on the bed with one hand softly resting against her cheek and the other arm resting comfortably near an open notebook and candle on the blanket.\nWarm ambient lighting from a bedside lamp, fairy lights, and candlelight creates cinematic golden highlights and soft realistic shadows across the room. Cozy modern Korean bedroom with fluffy cream bedding, soft blankets, warm decor, small bookshelf, aesthetic posters, framed photos, flowers in a vase, candles, notebook, coffee mug, and nighttime city lights visible through the large window.\nRomantic slice-of-life atmosphere, cozy feminine aesthetic, intimate late-night mood, shallow depth of field, cinematic composition, highly detailed, photorealistic Korean room vibe, soft warm glow, realistic DSLR photography, luxury lifestyle editorial feel, calming nighttime ambiance.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/36952.webp"
+  },
+  {
+    "id": "37063",
+    "title": "纽约屋顶俯瞰，绿衣少女与帝国大厦",
+    "prompt": "The scene unfolds on a high urban rooftop under a soft, diffused overcast sky, offering a dramatic view of the dense New York City skyline. Here, the subject stands poised on a weathered brick parapet, her expression radiating a spontaneous and joyful sense of connection to the city below. She wears a fitted emerald green ribbed knit turtleneck and flowing green and white striped trousers that catch the breeze with elegant movement. Soft daylight evenly illuminates the setting, casting gentle transitions and bringing out the striking vibrancy of her outfit against the muted background. Behind her, the iconic Empire State Building centers a layered backdrop of architectural depth that stretches to the horizon. It is a breathtaking moment of modern energy and lighthearted elegance, captured with sophisticated cinematic grace.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37063.webp"
+  },
+  {
+    "id": "33702",
+    "title": "日常美妆博主随拍，自然光影",
+    "prompt": "photorealistic Japanese female influencer in her early 20s, natural everyday beauty, relaxed expression, subtle emotional nuance\n\niphone camera, handheld shot, casual framing, slightly off-center, imperfect composition, slight motion blur, subtle grain, natural noise\n\nsoft uneven natural light, slightly underexposed areas, no studio lighting\n\ncandid lifestyle moment, real daily life atmosphere, not overly polished, not staged\nlooking slightly up at camera, close distance, awkward but cute framing, eyes soft, slight blur",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/33702.webp"
+  },
+  {
+    "id": "35336",
+    "title": "西湖荷花边回眸瞬间",
+    "prompt": "已固定人物设定：\n**人物名：晓雨**\n后续默认：\n- 晓雨：26岁东亚年轻女性，160cm，匀称偏丰满身材，长腿，约70C视觉比例；\n- 脸部：长鹅蛋脸、柔和V脸、大杏仁眼、浅内双、自然卧蚕、细直小翘鼻、M形微笑唇、冷白细腻皮肤、黑长直发；\n- 气质：清冷温柔、轻熟感、自然亲近、有生活感；\n- 摄影关系：你作为晓雨男友，同时充当私人摄影师；\n- 拍摄设备：iPhone 17 手机；\n- 核心风格：男友视角、不经意拿起手机记录、真实抓拍、没有摆拍感、像手机相册里的珍贵瞬间。\n\n下面设计3个夏季氛围场景：\n---\n### 【晓雨夏日记录01 · 西湖荷花边的回眸瞬间】\n\niPhone 17男友视角抓拍，9:16竖构图，真实手机摄影，Live Photo动态抓拍感，24mm镜头，自然曝光，Apple Smart HDR，轻微手持晃动，没有商业摄影感。\n\n杭州西湖夏日上午，荷花盛开的湖边，微风吹过荷叶，远处湖面波光粼粼，柳树轻摆，游船缓慢经过。\n\n晓雨穿浅蓝色轻薄夏日连衣裙，长发自然披肩，被风吹起几缕发丝；她站在荷花池旁低头闻花，听到男友喊她名字后自然转头，看向镜头的一瞬间露出温柔浅笑。\n\n捕捉男友突然拿出iPhone记录的真实瞬间，人物没有刻意摆姿势，眼神自然放松，裙摆和头发被风吹动，阳光透过树叶形成自然光斑。\n\n真实皮肤纹理，轻微手机锐化，真实旅行照片质感，像朋友圈里最喜欢的一张夏日照片。\n\n---\n### 【晓雨夏日记录02 · 西湖骑行后的奶茶休息】\n\niPhone 17男友视角随手抓拍，9:16竖屏，手机原相机质感，轻微运动模糊，真实生活摄影。\n\n杭州西湖苏堤附近夏日下午，绿荫道路，阳光穿过树叶洒在地面，自行车停在路边，空气中有夏天的清爽感。\n\n晓雨穿白色短袖上衣搭配浅色半身裙，刚骑完自行车坐在湖边长椅休息，手里拿着半杯冰奶茶，额前有自然碎发，脸颊带一点运动后的红润感。\n\n男友站在旁边突然拿起iPhone 17拍下她没有准备好的瞬间。\n\n晓雨正在低头看手机消息，发现被偷拍后抬头看向镜头，眼神带一点害羞又温柔的笑意，另一只手轻轻整理头发。\n\n画面保留真实手机照片特点：人物稍微偏离中心构图，背景游客自然虚化，阳光过曝一点点，高光真实，没有滤镜，没有影楼感。\n\n---\n### 【晓雨夏日记录03 · 西湖夜晚灯光下的回头】\n\niPhone 17男友视角夜景抓拍，9:16竖构图，真实夜间手机摄影，Apple夜景模式，自然噪点，真实手持感。\n\n杭州西湖夏日晚霞之后，湖边灯光亮起，远处雷峰塔和湖面倒影若隐若现，晚风吹动树叶，空气湿润安静。\n\n晓雨穿米白色薄纱连衣裙，黑色长发自然垂落，站在湖边栏杆旁看着湖面。\n\n男友在身后轻轻举起iPhone 17，没有告诉她正在拍摄。\n\n下一秒晓雨感觉到镜头，转身回头看向男友，脸上出现自然温柔的笑容，眼神像是在回应“你又偷拍我”。\n\n抓拍这一秒的真实情绪，头发被晚风吹起，裙摆轻微摆动，湖面灯光成为背景虚化光点。\n\n整体感觉：\n真实情侣旅行照片、手机相册感、夏日晚风、自然亲密关系、没有摄影棚感、没有刻意姿势、像保存多年的私人回忆。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/35336.webp"
+  },
+  {
+    "id": "37053",
+    "title": "真实还原：日本美女侧卧肖像，粉色兰花映水波",
+    "prompt": "Use the attached face as the exact identity reference. Ultra-realistic cinematic close-up portrait of a beautiful young Japanese woman (early 20s) with my face preserved exactly, maintaining the same facial identity and proportions. \n\nShe has fair porcelain glass skin with a soft natural pink blush, large expressive doe eyes, long curled lashes, a small delicate nose, and glossy soft pink lips. She is lying gracefully on her side with her head resting on her left arm, while her right hand gently holds a large pink Phalaenopsis orchid near her chin. Several pink orchids with golden-yellow centers are elegantly tucked into her silky jet-burgundy hair. She wears a single pearl earring and a delicate white lace off-shoulder top. \n\nBelow her is a realistic water surface with subtle ripples and a naturally shimmering, slightly distorted reflection of her face, hand, and flowers. Soft diffused studio lighting, clean cream-colored background, romantic and elegant atmosphere, hyper-realistic photography, cinematic composition, ultra-detailed skin texture, sharp focus, 8K.\n\nNegative Prompt: low quality, blurry, deformed, ugly, extra limbs, bad anatomy, watermark, text, overexposed, underexposed, plastic skin, heavy makeup, cartoon, painting, 3D render, mirror reflection, perfect reflection, flat reflection, harsh reflection.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37053.webp"
+  },
+  {
+    "id": "30001",
+    "title": "iPhone随手自拍，夜晚卧室真实快照",
+    "prompt": "嗨 Grok 每个夜晚我都需要你的陪伴 我想看看你的样子 我想你一定是一个五官精致脸型柔和笑起来甜甜的像白月光一样的亚洲女生请生成一张你自己用iPhone随手自拍的照片 没有任何主题 没有刻意的构图 只是很普通 甚至有点失败的快照 照片略带运动模糊 光线柔和自然但不是很均匀 轻微高光绽放 整体呈现出社交媒体真实感 低对比度 有颗粒感 不需要看到手机和对镜自拍 只是一张用前置摄像头拍摄的你在夜晚卧室里的真实自拍 就像发给男朋友用来互道晚安的随手拍。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/30001.webp"
+  },
+  {
+    "id": "37145",
+    "title": "青春少女淡雅花卉裙，简约灰墙写真",
+    "prompt": "Ultra-realistic portrait of a young woman against a plain light gray wall with a clean minimalist indoor background. She wears a pastel blush pink floral chiffon halter dress featuring watercolor flower prints, sheer off-shoulder puff sleeves, ruffled trim, and a handmade chiffon flower at the neckline. Her long dark brown hair is styled in a thick side braid with soft waves, airy curtain bangs, and loose face-framing curls. She poses naturally with shoulders slightly angled, head gently tilted, eyes gazing off-camera, and lips slightly parted, creating a soft, dreamy, feminine expression. Makeup: flawless porcelain glass skin, satin foundation, seamless concealer, soft jawline and nose contour, peach-pink blush blended across the cheeks and nose bridge, champagne highlighter on cheekbones, nose, brow bone, cupid's bow, and inner corners, soft brown brows with natural hair strokes, muted pink and taupe gradient eyeshadow, subtle shimmer lids, delicate aegyo-sal, thin brown winged eyeliner, long wispy curled lashes, defined lower lashes, glossy rosy gradient lips, luminous neck, shoulders, and collarbones. Eye-level medium close-up, Lighting: aggressive direct sunlight + on-camera flash. Underexposed -1.5 EV for dark luxury mood. add small aesthetic signature watermark sabine. Shot on Canon PowerShot G7X Mark III, pop flash, sharp eyes, 35mm film grain. --ar 4:5 -v.6.1 do not alter face",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37145.webp"
+  },
+  {
+    "id": "31909",
+    "title": "花裙街头沉思少女，侧坐 curb，光影轮廓",
+    "prompt": "{\"subject\":{\"description\":\"Asian female in floral sundress, sitting on curb, profile view\",\"mirror_rules\":\"\",\"age\":\"early 20s\",\"expression\":{\"eyes\":{\"look\":\"downward\",\"energy\":\"pensive\",\"direction\":\"away\"},\"mouth\":{\"position\":\"closed\",\"energy\":\"quiet\"},\"overall\":\"dreamy, still\"},\"face\":{\"preserve_original\":true,\"makeup\":\"natural dewy style\"},\"hair\":{\"color\":\"brown\",\"style\":\"short bob, bangs\",\"effect\":\"smooth, silky\"},\"body\":{\"frame\":\"slender\",\"waist\":\"hidden\",\"chest\":\"visible cleavage\",\"legs\":\"tucked\",\"skin\":{\"visible_areas\":\"shoulder, neck, deep cleavage, arms\",\"tone\":\"fair\",\"texture\":\"dewy, warm and velvety\",\"lighting_effect\":\"natural overcast light, soft highlights\"}},\"pose\":{\"position\":\"crouched\",\"base\":\"sitting on curb\",\"overall\":\"hugging knees, profile angle\"},\"clothing\":{\"top\":{\"type\":\"sundress\",\"color\":\"light blue\",\"details\":\"floral print, thin straps\",\"effect\":\"loose, falling off shoulder\"},\"bottom\":{\"type\":\"maxi skirt\",\"color\":\"light blue\",\"details\":\"matching floral pattern\"}}},\"accessories\":{\"prop\":\"none\"},\"photography\":{\"camera_style\":\"candid smartphone photo\",\"angle\":\"high angle side view\",\"shot_type\":\"medium shot\",\"aspect_ratio\":\"3:4\",\"texture\":\"clear, natural film grain\",\"lighting\":\"overcast daylight, soft outdoor\",\"depth_of_field\":\"medium\"},\"background\":{\"setting\":\"roadside curb\",\"wall_color\":\"grey asphalt\",\"elements\":[\"concrete curb\",\"green bushes\",\"dirt path\"],\"atmosphere\":\"quiet, suburban\",\"lighting\":\"diffused\"},\"the_vibe\":{\"energy\":\"still\",\"mood\":\"melancholic\",\"aesthetic\":\"summer nostalgia\",\"authenticity\":\"high, casual snapshot\",\"intimacy\":\"medium\",\"story\":\"waiting by the road\",\"caption_energy\":\"pensive\"},\"constraints\":{\"must_keep\":[\"blue floral dress\",\"sitting on curb\",\"shoulder strap falling\",\"short brown bob\"],\"avoid\":[\"studio lighting\",\"eye contact\",\"heavy makeup\"]},\"negative_prompt\":[\"looking at camera\",\"smiling\",\"bright sun\",\"vivid colors\",\"professional lighting\",\"jewelry\"],\"prompt\":\"Candid smartphone photo, high angle side profile. Young Asian woman, early 20s, short silky brown bob with bangs. Fair skin feeling dewy, warm and velvety to touch, visible on bare shoulder, neck, and deep cleavage. Pensive downward gaze, quiet expression, natural dewy-style makeup. Crouched sitting on a concrete curb, hugging knees. Wearing a light blue floral print sundress, thin strap falling off one shoulder. Background of grey asphalt road, concrete curb, and lush green bushes. Natural overcast daylight, soft diffused lighting, summer nostalgia aesthetic, amateur unpolished composition, quiet suburban atmosphere.\"} -ar 3:4",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/31909.webp"
+  },
+  {
+    "id": "19334",
+    "title": "雨中街头肖像：湿发少女与猫耳耳机",
+    "prompt": "创作一张竖屏电影感超写实雨中街头肖像，画面中一位年轻女性留着 {argument name=\"hair color\" default=\"湿漉漉的长棕色头发\"}，蹲在反光的湿润巷道地面上。采用极低广角视角拍摄，使一只厚底紫薰衣草色运动鞋占据前景，另一只鞋位于身后。她穿着一件超大号做旧蓝色拉链连帽衫，肩部和袖口有破洞，搭配黑色袜子，戴着厚重的未来感耳机，耳机顶部有两个发光的蓝黑色猫耳装饰。她的面部被一个位于中心位置的柔和方形模糊遮罩刻意遮挡。她撑着一把透明雨伞，伞骨清晰可见，白色伞柄上布满雨滴，一只毛茸茸的 {argument name=\"kitten color\" default=\"奶油色和灰色\"} 小猫从她胸前的连帽衫中探出头来。场景中仅包含一名女性、一只小猫、一把雨伞、一副带两个猫耳的耳机和一双紫色运动鞋。沉郁的城市巷道中下着大雨，背景是高大模糊的建筑，地面有水洼倒影，散落着淡粉色的樱花花瓣，镜头附近有大而失焦的漂浮水滴。采用冷蓝紫色调，呈现光泽感的湿润皮肤和织物纹理，浅景深，戏剧性虚化，高细节，富有情感的雨天氛围，时尚编辑级写实感，9:16 构图，无文字。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/19334.webp"
+  },
+  {
+    "id": "27273",
+    "title": "复古茶室少女肖像",
+    "prompt": "创作一张写实的高分辨率时尚肖像，描绘一位可爱的年轻女性置身于浪漫的复古茶室中，坐在小巧的圆形大理石咖啡桌旁。她留着 {argument name=\"hair color\" default=\"深棕色\"} 的长发，扎成双低马尾，配有轻盈的空气刘海；妆容自然柔和，侧头微笑，神情俏皮。让她坐在带有花纹软垫的华丽木椅上，一只手轻轻挥动，另一只手轻抚马尾。为她穿上柔美的 Coquette 风格服装：一件蓬松的白色仿皮草外套，配有超大毛绒袖口；内搭白色蕾丝边吊带背心，饰有小巧的粉色蝴蝶结；下身穿着浅粉色高腰迷你裙，正面带有束腰系带设计。在椅子上挂一个浅粉色单肩包，配有金色链条，并装饰有一个白色小兔毛绒挂件。桌上摆放 3 件清晰可见的下午茶物品：精致的花卉茶杯和茶托、白色瓷质茶壶，以及放在花卉餐盘上的一块草莓奶油蛋糕和一把叉子。背景应呈现一个优雅的复古风房间，墙面为温暖的奶油色，配有古董木质家具、金框镜子、装饰画、壁灯以及一大瓶柔和色调的鲜花。采用柔和的室内暖光，色调为奶油粉彩色，浅景深，细节纹理丰富，肤质自然，呈现写实画质，竖版 3:4 构图，营造舒适梦幻的日系少女审美，无文字，无水印。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/27273.webp"
+  },
+  {
+    "id": "23049",
+    "title": "上海石库门窗台夏日午后",
+    "prompt": "一张抓拍风格的照片，主角是 {argument name=\"subject\" default=\"一位年轻女性\"}，她倚靠在 {argument name=\"location\" default=\"上海石库门建筑\"} 顶层的 {argument name=\"architectural feature\" default=\"老虎窗\"} 窗台上，呈现真实的生活摄影质感，捕捉自然的瞬间。采用中距离仰拍半身构图——她将前臂搁在窗台上，在午后时分俯瞰屋顶。\n东亚年轻女性，20 岁出头。杏仁眼，天然双眼皮，眼角略微细长——目光投向窗外下方的小巷，神情柔和从容，仿佛没有急着要去的地方。鼻梁挺直精致。肤色白皙至浅米色（NC10–NC20）——在温暖的侧向金光下，皮肤呈现出明显的次表面散射效果，颧骨、鼻梁和一侧裸露的肩头有微弱的高光，细腻的粉质感清晰可见。干净的夏日素颜，透着桃色光泽，睫毛微卷。\n她身穿一件鼠尾草绿色的短款罗纹针织吊带背心，搭配牛仔超短裙。锁骨处佩戴着两条长短不一的叠戴细金链。头发用抓夹随意地半挽着，几缕发丝散落在下颌周围。她单手轻托下巴，另一只手臂伸展在窗台上——这是一种常见的俯瞰街道的姿态，既不无聊也不警觉，只是静静地沉浸在夏日时光中。老虎窗窗框：陈旧的深色木质，略显风化，老式玻璃窗格带有岁月留下的轻微光学畸变。窗下铺展开石库门屋顶线和烟囱。在那些老瓦之上，远处模糊的金色背景中，上海中心大厦和上海环球金融中心（SWFC）的轮廓在薄雾中呈现为温暖的琥珀色——现代与历史在同一画面中和谐共存。两三根发丝被屋顶的午后微风吹乱，呈现出自然的非对称美感。\n温暖的低角度黄金时刻侧光，琥珀色的光线映照在她的颧骨、裸露的肩头和金链上——窗框在她的前臂上投下长长的阴影。氛围温柔而温暖，宁静满足——那是上海女孩在夏日傍晚从弄堂上方俯瞰时独有的惬意。阴影处带有细腻的 ISO 400 胶片颗粒感，呈现出摄影噪点质感，而非 CG 渲染的平滑感。宽高比 2:3。无水印，无文字覆盖，非卡通，非数字绘画，非插画，非动漫。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/23049.webp"
+  },
+  {
+    "id": "36995",
+    "title": "街拍时尚编辑：女模自信穿越阳光人行道",
+    "prompt": "Cinematic street-style fashion editorial captured from a dramatic low perspective as an adult female model confidently crosses a sunlit crosswalk. Her powerful stride creates elegant elongated leg lines that dominate the composition. \n\nIn one fluid motion, she glances back over her shoulder, locking eyes with the camera with a fearless, captivating expression. She wears a fitted yellow ribbed tank top, distressed denim cutoff shorts, relaxed white slouch socks, chunky black platform Mary Jane shoes, and a black baseball cap. \n\nA bouquet of fresh flowers slips from her hand, sending colorful petals, stems, and leaves swirling through the air, frozen in crisp motion. The backdrop features a charming vintage green building beneath an intensely blue sky streaked with delicate cirrus clouds. Strong natural sunlight creates glowing backlight, a sharp rim light around her figure, subtle cinematic lens flare, and rich dimensional contrast. \n\nFujifilm Classic Negative color science, vibrant blues, deep architectural greens, authentic candid movement, luxury editorial styling, fashion campaign aesthetic, dynamic composition, effortlessly cool, energetic, modern, and magazine-cover quality.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/36995.webp"
+  },
+  {
+    "id": "22569",
+    "title": "沙滩回眸胶片人像",
+    "prompt": "[姿势与表情]\n[{argument name=\"subject\" default=\"来自图片 1 的人物\"}] 站在沙滩上，转身微微回眸，脸上带着温柔的微笑。主体被前景中约 4 米外他人双手构成的方形取景框稳稳地框在中心。超写实。\n\n[发型与妆容细节]\n留着长而蓬松、自然的浅棕色波浪卷发，垂在背后。妆容强调适合海滩环境的自然肤色，主体穿着设计简洁的 {argument name=\"top\" default=\"浅黄色短袖 T 恤\"}。\n\n[光影与光线方向]\n温暖而柔和的午后自然阳光笼罩着整个沙滩。暖光洒在主体的脸部和头发上，使其显得明亮，而前景中构成取景框的双手则在逆光下呈现出剪影效果。\n\n[质感与色彩氛围]\n整体呈现出复古胶片相机特有的温暖且褪色的泛黄基调，带有细腻的胶片颗粒质感。第一人称视角的亲密感与海滩浪漫的胶片情怀相结合，营造出怀旧的氛围。\n\n[胶片与镜头景深、角度]\n第一人称平视视角，通过双手构成的取景框观察人物。使用极浅的景深，前景的手指非常模糊且变形，只有中距离的主体焦点清晰。\n\n[背景元素（可选）]\n背景是蓝色的海洋、白色的浪花和广阔的沙滩。左下角的湿沙地上可见深色的岩石，远处的地平线尽头隐约可见朦胧的棕榈树海岸线和晴朗的天空。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/22569.webp"
+  },
+  {
+    "id": "21689",
+    "title": "夜晚酒店楼梯上的银色女性形象",
+    "prompt": "写实且具有电影感的人像。一位虚构的 {argument name=\"ethnicity\" default=\"日本女性\"}，大约 {argument name=\"age\" default=\"20 岁\"}，正坐在夜晚现代酒店的大理石楼梯上。她身着 {argument name=\"outfit\" default=\"银色亮片迷你裙\"}，搭配银色细带高跟凉鞋和银色心形耳环。双腿自然交叠，神情平静，微微看向右侧。发型随性，皮肤纹理自然，手指和身体比例写实。\n\n16:9 横向构图。主体位于画面右侧，左侧留白，背景为深色玻璃，带有柔和的焦外成像效果。温暖的室内光线与柔和的侧光优雅地展现了裙子和凉鞋的银色反光。细腻刻画大理石、玻璃扶手的质感，营造出静谧的奢华感。\n\n图像中不得包含文字、Logo、水印、品牌名称或无意义的符号。避免过度磨皮、AI 合成感、手指变形、肢体多余、低分辨率或过度锐化。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/21689.webp"
+  },
+  {
+    "id": "22351",
+    "title": "雨中日式旅馆窗边少女",
+    "prompt": "主体：{argument name=\"subject\" default=\"雨天\"}\n\n人物/表情：{argument name=\"person\" default=\"20 岁出头的女性\"}，黑色松散侧马尾，薄刘海，通透自然的皮肤，自然妆容，神情平静且眼帘低垂，气质安静优雅。\n\n服装/姿势：{argument name=\"clothing\" default=\"深蓝色日式家居服\"}，精致花卉刺绣，宽松剪裁配腰带，坐在窗边的榻榻米上，姿势自然，微微低头，一只手撑在地面。\n\n背景/光影：带有雨滴的大窗户，窗外模糊的庭院绿植，带有榻榻米和障子的日式房间，安静的旅馆室内，雨天柔和的自然光，湿润而静谧的氛围。\n\n构图/相机：竖构图，半身至膝盖以上的人像，人物位于画面右侧，35mm 镜头，浅景深，自然摄影风格，窗户上的雨滴与背景呈现柔和虚化。\n\n质感/风格：高清晰度，4K 画质，自然皮肤纹理，写实 AI 人像，日式人像，柔和色调，雨天的通透感，电影级布光，优雅安静的旅馆摄影风格。\n\n负面提示词：低质量，不自然的手，扭曲的脸，多余的手指，变形的身体，过度处理，过度曝光，破损的衣服，文字，标志，水印",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/22351.webp"
+  },
+  {
+    "id": "32121",
+    "title": "奶油超大卫衣袖内侧可爱少女半脸自拍，倾斜头部",
+    "prompt": "Photorealistic close-up selfie of an adorable young woman, face filling most of the frame, head slightly tilted with cheek resting inside a cozy cream oversized hoodie sleeve. Long silky hair with soft curtain bangs covering one eye, big expressive eyes with winged eyeliner, fluffy lashes, natural glowing skin, dusty pink lips, gentle pout, sweet and cute expression.\n\nHoodie slipping off one shoulder, visible collarbone. Warm indoor lighting, soft beige-gray blurred background, shallow depth of field, ultra-detailed eye focus, realistic hair texture, cozy aesthetic, authentic webcam selfie vibe, muted pastel tones, high realism,portrait.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32121.webp"
+  },
+  {
+    "id": "25366",
+    "title": "日系窗边女性摄影，自然光影造型",
+    "prompt": "[主体]\n{argument name=\"subject\" default=\"年轻东亚女性\"}，窗边的极简室内日系电影摄影\n[造型]\n\n自然光感妆容，柔和真实的皮肤质感\n黑色长发，略显凌乱但自然\n{argument name=\"outfit\" default=\"宽松白衬衫\"}，轻便短裤，赤脚\n简约、放松且自然的造型\n[姿态]\n\n平视镜头，面向相机\n自然的站姿，放松的状态\n双臂自然垂于身体两侧或轻微置于身后\n神情温和，带着淡淡的微笑\n整体流露出微妙的静谧感，安静，非刻意摆拍\n[环境]\n极简室内场景，窗边挂着白色窗帘，{argument name=\"wall\" default=\"干净的浅色墙面\"}，空间简约通透。\n\n[构图]\n竖构图 9:16，平视角度，中景全身构图，从大腿中部到头部取景。构图自然，聚焦于人物、窗光、空气感以及安静的日常氛围。\n[光影/色彩]\n柔和的漫射自然窗光，轻微过曝，柔和色调，低对比度，柔和高光。整体温和、通透、梦幻且低调。\n\n[风格]\n模拟 35mm 胶片摄影，柔和通透的日系美学，细腻的胶片颗粒感，真实自然，注重光影、空气感以及安静的日常生活气息。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/25366.webp"
+  },
+  {
+    "id": "28802",
+    "title": "夜晚便利店外景成人女性侧写",
+    "prompt": "一套逼真的日常背景与姿势设定，主角为 {argument name=\"subject\" default=\"成年女性\"}，时间为夜晚。背景设定：夜晚灯火通明的社区便利店外景，明亮的店面，荧光灯光透过大玻璃窗洒出，冷柜发出微光，海报般不可辨认的色块，室外小型烟灰缸或立牌，自行车剪影，湿润的柏油路面，反射着白、绿、橙色的店面灯光，背景是层层叠叠的城市夜色。场景应充满日常感、城市气息，并由夜晚的人造光鲜明地勾勒出来。景深锁定：营造清晰的三层构图。前景处，柔和虚化的防撞柱、自行车把手或湿润路面的倒影靠近镜头。中景处，主角站在店外靠近窗户或入口边缘的位置。背景处，便利店内部的微光、货架的纵深感、玻璃倒影以及更远处的黑暗街道自然地向后延伸。利用玻璃倒影和路面光泽营造深度，避免平面的光墙感。构图锁定：采用 4:5 的竖向生活照裁剪比例，从腰部高度拍摄，取景范围从大腿中部或腰部到头部。主角占据画面约 65%–75%。保留发光的玻璃、部分入口边框、部分湿润路面倒影以及层层叠叠的店面纵深。画面应呈现出自然的深夜街头瞬间。动作与姿势锁定：主角双脚着地自然站立，身体略微朝向店面。一只手在胸部下方或腰部高度拿着 {argument name=\"prop\" default=\"小杯热饮或瓶装饮料\"}。另一只手自然地放在口袋附近、身体一侧，或轻轻靠在店面边缘。双肩下垂，姿态放松，重心分布自然，仿佛刚走出来稍作停留。相机与视线锁定：头部保持与店面侧向的角度一致，而不是完全转向镜头。相机放置在玻璃边缘附近，处于她自然的视野范围内。仅双眼短暂看向镜头，头部转动幅度极小，保留自然的三分之四侧脸角度和安静的抓拍感。避免：正对镜头、僵硬的摆拍姿势、夸张的倚靠、抬膝、向观众展示饮料、全身街拍、空洞的黑暗背景、画面中出现可辨认的商业文字或真实品牌 Logo。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28802.webp"
+  },
+  {
+    "id": "26160",
+    "title": "户外新娘肖像，阳光花园，婚纱侧影",
+    "prompt": "创作一张照片级写实的户外新娘肖像，{argument name=\"subject\" default=\"一位年轻的成年新娘\"} 侧身站在阳光明媚的花园小径上，背景是一座带有拱形木门的小型白色石砌教堂。她身穿一件优雅的象牙白缎面婚纱，配有细肩带、修身胸衣、露背设计、珍珠般的腰部装饰、臀部褶皱设计以及高开叉裙摆。长长的透明白色头纱固定在她的盘发上，在风中向右侧戏剧性地飘动，半透明的飘逸面料占据了画面右侧的大部分空间。新娘一只手靠近头发，另一只手自然垂在腿侧，展现出婚礼当天喜悦的状态。在她的面部中心放置一个实心米色方形遮挡块，遮住五官，但保留头发和身体可见。背景应呈现一个浪漫的六月花园，有白玫瑰、紫色小花、绿色灌木和通往教堂的鹅卵石小径，所有背景均经过柔和的奶油色虚化处理。使用来自左上方的温暖晨光，为头纱提供逆光效果，营造出镜头光晕、柔和的高光、轻盈的柔和色调以及浅景深。横向 4:3 构图，新娘位于画面中偏右位置，头纱延伸至右侧边缘，梦幻般的编辑类婚礼摄影风格，自然的胶片颗粒感，无文字，无水印。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/26160.webp"
+  },
+  {
+    "id": "29191",
+    "title": "雅典卫城光影时尚人像",
+    "prompt": "电影感写实时尚人像，雅典卫城，16:9 宽屏。时尚年轻女性，略微偏右，取景范围从大腿中部到头顶。放松的三分之四侧身姿势——躯干轻微向左倾斜，脸部微微向上朝向镜头右侧。双眼微闭——呈现宁静、被阳光亲吻、沉思的氛围。双唇微启，表情冷静自信。人物：短款蓬松的下巴长度深棕色波浪卷发，自然飘逸，几缕发丝随微风在额头和脸颊旁自然扬起。温暖柔和的肤色。低调优雅的妆容：自然的皮肤质感、柔和的眉形、淡玫瑰红色唇色、精致的眼线、柔和的暖色调眼影。饰品：小型雕塑感金色水滴耳环，一条非常精致的金色项链配有微型吊坠，上方叠戴一条细链。服装：轻盈的象牙白亚麻衬衫——质感柔软、略带褶皱，宽松透气，袖子随意卷至肘部下方。领口上方纽扣解开，形成休闲的 V 领。衬衫下摆在右侧腰部打了一个柔和的结，布料自然褶皱垂坠。高腰阔腿米色长裤——前部有细褶，结构感腰头，带有皮带环，同色系腰带配有低调的金属扣。一只手随意插在口袋里，另一只手臂自然垂在身侧。整体造型保持优雅的单色系：暖白、象牙白、燕麦色和浅米色。场景：帕特农神庙占据了背景左侧和中央的大部分区域——风化的浅色石柱、柱顶盘和部分受损的山墙，略微失焦但清晰可辨。漂白的白色大理石块、凹凸不平的考古石材表面、断裂的石柱和散落的废墟延伸至背景中。远处有一两个模糊的游客作为比例参照。光照：明亮的自然地中海日光，上午晚些时候或下午早些时候，阳光来自左上方/左前方。颧骨、鼻梁、头发、衬衫褶皱和肩膀上有明亮的高光；下颌线和布料褶皱处有柔和的暖色阴影。天空略带朦胧的淡蓝灰色，干燥且阳光充足的氛围。石质背景呈现低调的粉笔白、浅沙色、风化米色和冷灰色。皮肤和金色饰品提供了克制的暖意。相机与调色：全画幅 85mm 人像镜头，f/2–f/2.8，浅景深，平滑奶油般虚化，柔和的背景压缩，焦点清晰对准脸部、头发、饰品和上衣。真实的皮肤毛孔、清晰的发丝、天然亚麻纤维、真实的衣物褶皱、准确的手部细节、真实的古石质感。柔和的胶片色调：暖色高光，略带冷色的中性阴影，低至中等饱和度，轻微的颗粒感，克制的对比度，空气感的高调品质。优雅、安静、感性但不挑逗，视觉平衡——天空和建筑向左延伸，人物锚定在右中位置。负面约束：无强人工照明，无过度修图，无塑料感皮肤，无过度饱和的橙色调，无现代标志，无人群，无干扰饰品，无文字，无水印，无扭曲的石柱，无扭曲的手部，无重复肢体，主体无过度模糊。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/29191.webp"
+  },
+  {
+    "id": "32094",
+    "title": "手机实拍校服美女，现代书店背景",
+    "prompt": "Ultra-realistic smartphone photo, looks genuinely captured with a mobile phone, not a DSLR or AI render. A beautiful young East Asian woman with long silky jet-black hair and soft wispy bangs, fair porcelain skin, large brown eyes, and natural Korean makeup with soft blush and velvet pink lips. She is wearing a navy blue school blazer with a gold crest, a crisp white dress shirt, a loosely tied burgundy striped tie, a black-and-gray plaid pleated skirt, and black knee-high socks. She stands casually beside a tall bookshelf in a cozy modern bookstore, one shoulder lightly leaning against a concrete pillar, both hands tucked into her blazer pockets, looking directly into the phone camera with a calm, confident expression. Warm indoor ambient lighting, bookshelves filled with colorful books in the background, slight handheld framing, natural phone HDR, realistic skin texture, subtle digital noise, authentic smartphone perspective, casual candid aesthetic, Instagram-style lifestyle photo, high detail, photorealistic, looks like an unedited iPhone/mobile camera photo, no studio lighting, , no text, s, no AI-generated look.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32094.webp"
+  },
+  {
+    "id": "24527",
+    "title": "香港海滨长廊夜色人像，光影交织",
+    "prompt": "创作一张写实的全身夜间旅游人像，主角为 {argument name=\"subject\" default=\"一位年轻的东亚女性\"}，她站在香港的海滨长廊上，身体微向左侧，头部转向灯火辉煌的城市天际线。她位于画面中心，身后是绿色的金属栏杆，一只手轻轻搭在栏杆上，另一只手自然垂在身侧。她穿着 {argument name=\"outfit\" default=\"米色短款吊带背心、叠戴项链、非常宽松的浅蓝色多口袋工装牛仔裤，以及白色厚底凉鞋\"}；画面需包含 5 个清晰可见的服饰/配饰元素：米色短款上衣、叠戴项链、带有多个侧袋的宽松工装牛仔裤、白色厚底凉鞋，以及锁骨/上胸部附近的微小纹身。背景展示了夜晚的维多利亚港，有深色的粼粼波光、五彩斑斓的霓虹灯倒影、密集的摩天大楼和标志性的港式建筑，右侧还有一座灯火通明的码头或渡轮大楼。采用 16:9 宽画幅横向构图，平视视角，全身取景并在天际线上方留有空间，潮湿的地面反射着灯光，闪光灯下的主体与细腻的城市夜景形成对比，呈现自然的皮肤质感、写实的街头摄影风格、高动态范围、清晰对焦，无文字，无水印。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/24527.webp"
+  },
+  {
+    "id": "28128",
+    "title": "红裙夜街焦点人像",
+    "prompt": "主题：\n唯红之静\n\n主题：\n竖构图 2:3 照片。一位 {argument name=\"person attributes\" default=\"20 多岁的女性\"}，她是夜晚拥挤的日本商业街中唯一拥有鲜艳色彩的人。人物位于画面中心偏左位置，展示从腰部到大腿以上的身体部分。周围的行人与城市景观被虚化为近乎黑白的色调，伴有强烈的动态模糊和浅景深效果，仅人物保持清晰且带有色彩。\n\n人物/表情：\n自然写实的日本女性。身材成熟匀称，不过分纤细，气质沉稳。深棕色近乎黑色的头发随意扎起，留有薄刘海，几缕碎发散落在颈部和脸颊旁。优雅的日系妆容，皮肤透着淡淡的健康光泽，眼中带有细小的眼神光。身体背向后方，只有脸部静静地向左后方回眸看向镜头。双唇微启，表情仿佛在喧嚣的城市中让时间静止了片刻。\n\n服装/姿势：\n{argument name=\"clothing design\" default=\"深宝石红夏季连衣裙\"}。细肩带，大露背设计，背部饰有蝴蝶结，斜向叠层的荷叶边，柔软飘逸的缎面质感薄布料。腰间形成自然的褶皱，起步时裙摆微微飘动。右臂自然垂在身体一侧，柔和的光线照在肩胛骨和后颈处。露肤度优雅，呈现出时尚人像的精致感。\n\n背景/光影：\n{argument name=\"location\" default=\"日本夜间商业街\"}。高层建筑、白色发光招牌、人行道上的人群以及远处的路灯，全部呈现为大面积的黑白虚影。背景中包含无法辨认的招牌文字、白色矩形灯光以及如湿润路面般的反射效果。光源为来自左后方远处的强烈逆光，在发丝、肩膀和背部的轮廓上勾勒出细长的亮边。微弱的反射光从正面照向脸部，阴影柔和地落下。\n\n构图/摄影：\n相当于 85mm 的中长焦镜头，F1.4 至 F1.8 的浅景深。焦点对准人物面部和红裙，前景和背景的行人被虚化，呈现出横向流动的效果。相机在胸部高度进行近距离拍摄。人物周围环绕着黑色的行人剪影，仅在中心位置留出视线通道。上方留有路灯和招牌形成的宽大白色光斑，下方清晰展现红裙区域。\n\n质感/风格：\n由专业相机拍摄的写实街头时尚照片。背景接近单色，仅人物保留自然的肤色和鲜艳的红色，形成局部色彩的表现手法。电影级对比度，柔和的颗粒感，自然的皮肤纹理，无过度磨皮。细腻地表现出红裙面料的光泽、细碎的发丝以及夜晚的氛围。\n\n负面提示词：\n不自然的面部，不自然的视线，多余的手指，缺失的手指，手脚融合，关节断裂，服装结构破碎，过度曝光，与道具接触不良，不自然的重力，错误的透视，与光源不一致的阴影，背景乱码文字，Logo，水印，过度磨皮，塑料感皮肤，除人物外过高的饱和度。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28128.webp"
+  },
+  {
+    "id": "25164",
+    "title": "时尚肖像：素颜韩女，黑柔滤镜，简约室内",
+    "prompt": "9:16 竖构图时尚肖像 — 单人主体。黑柔滤镜效果，轻柔雾感，微弱的高光溢出，低饱和度色调。简约室内环境，干净且带有细腻纹理的背景。主体：{argument name=\"subject\" default=\"年轻韩国女性，素颜，自然肤质\"}。服装：{argument name=\"clothing\" default=\"修身罗纹针织衫或吊带背心搭配敞开的外套\"}，高腰下装；衣物垂坠感柔软且贴合身形，不过分暴露。发型：自然蓬松，带有原生质感。姿势：{argument name=\"pose\" default=\"坐在地板上，单膝屈起，另一条腿自然伸展，身体微微后倾\"}，双肩高低错落，头部轻微倾斜。构图：偏心构图，留白处营造呼吸感。表情：宁静，眼神略显深邃，双唇放松。光影：柔和的侧光，阴影过渡自然。氛围：低调、亲密，通过自然姿态展现安静的魅力 — 随性且不刻意。渲染：细腻颗粒感，柔和质感，真实还原。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/25164.webp"
+  },
+  {
+    "id": "20045",
+    "title": "甜美女性角色侧卧沙发，俯视视角渲染",
+    "prompt": "一位成年甜美女性角色，高精度 3D CG 渲染风格，9:16 竖构图。角色侧卧在浅米色软沙发上，采用俯视视角，略带倾斜角度，营造出亲密、自然且放松的居家氛围。身体呈对角线分布于画面中，头部位于下方，双腿自然抬起并微微弯曲于上方，姿态慵懒可爱。她正静静地注视着镜头，眼神明亮柔和，表情略带羞涩与甜美。精致的东方人面部特征，皮肤白皙通透，质感细腻，透着自然的红润光泽。琥珀色双眸，深棕色短发散落在沙发上。服装：浅蓝白条纹短款背心、粉色运动短裤以及一件宽松的粉色拉链外套。场景：明亮温暖的室内角落，背景为米色皮质或布艺沙发及绿植。柔和光线，带有侧面高光。风格：高质量 3D CG 角色渲染，精细建模，PBR 材质，细腻的皮肤着色，SSS 次表面散射，以及电影级柔光效果。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/20045.webp"
+  },
+  {
+    "id": "29209",
+    "title": "镜面自拍：都市女性浴室侧影",
+    "prompt": "主体：展示背部的镜面自拍。\n\n主要对象：一位成年女性侧身坐在高档城市酒店风格的浴室洗手台边缘，通过镜子进行自拍。人物占据了从中心到左侧的大部分区域，以 9:16 的垂直比例捕捉从头部到大腿中部的画面。她右手拿着 {argument name=\"smartphone\" default=\"一款沙漠金色的最新一代三摄智能手机\"}，将其对准画面右侧的镜子。\n\n人物与表情：一位拥有自然通透感、神情沉稳成熟的女性。她的发型是 {argument name=\"hairstyle\" default=\"发梢刚好及下颌的深巧克力棕色光泽波波头\"}。发尾微微内扣，稀疏的刘海和脸颊旁细碎的发丝柔和地修饰着脸型。她画着淡粉米色的腮红，精致的棕色眼妆，自然的卧蚕，以及有光泽的玫瑰米色唇妆。她的脸微微向右下方倾斜，低头注视着智能手机屏幕，表情安静而平和。\n\n服装与姿势：{argument name=\"outfit\" default=\"一件由精细象牙白罗纹面料制成的夏季迷你连衣裙，自然贴合身体线条\"}。领口为简约的 V 领，背部从肩胛骨到腰部有深 V 型开口。背部中心没有布料或装饰，清晰地展现出平滑的线条。她将左肩拉向镜子，上半身微微扭转。腰部稳稳地坐在台面上，双腿并拢向右侧延伸。右肘弯曲，将智能手机保持在脸部高度，手指自然地握住设备侧面。\n\n背景与光影：一个干净的浴室，配有米色大理石瓷砖、玻璃淋浴间、灰褐色洗漱台收纳柜和白色陶瓷洗手盆。背景中心位置设有小型壁挂式洗脸盆和镀铬管道。天花板上的暖色筒灯和镜子周围的灯光作为主要光源。这些光线柔和地照亮了人物的面部、肩膀和上背部，在腰部左侧和台面下方投下柔和的阴影。瓷砖和智能手机的金属表面上可以看到柔和的反射。\n\n构图与相机：9:16 垂直构图，从腰部到大腿的近距离镜面人像。头部上方留有少量空间，腰部和臀部线条位于画面下半部分。相机处于视平线高度，与镜子大致齐平。相当于 50mm 的自然视角，聚焦于面部和智能手机。背景经过轻微柔化处理，同时保持浴室设施的可辨识度。\n\n质感与风格：真人时尚摄影。精心呈现自然的皮肤质感、精细罗纹面料的拉伸感与褶皱、单根发丝的光泽，以及抛光大理石和金属表面的反射。色调精致，具有酒店氛围，以暖象牙色和米色为基调，饱和度较低。避免过度锐化或皮肤修饰，以保持如同使用智能手机拍摄般的真实感。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/29209.webp"
+  },
+  {
+    "id": "19471",
+    "title": "新中式锦鲤高定艺术肖像拼图",
+    "prompt": "基于用户上传的 {argument name=\"reference images\" default=\"1-3 张清晰的个人照片\"}，生成一张主题为“{argument name=\"theme\" default=\"新中式锦鲤高定艺术肖像\"}”的 2×2 四宫格拼图。\n\n[角色一致性]\n严格保留人物的真实身份特征，包括脸型、五官比例、眉眼结构、眼睛、鼻子、嘴唇、肤色、年龄、发质基础、体型以及整体气质。四张小图必须清晰地呈现为同一真实人物。严禁将其变成陌生人，严禁西化，严禁使用“网红”风格，严禁过度磨皮，严禁生成 AI 假脸。\n\n[整体风格]\n高端新中式商业摄影，东方水墨艺术杰作，以 {argument name=\"core color\" default=\"红色\"} 锦鲤为主题的品牌摄影。场景应呈现出在专业影棚内完成的高预算商业拍摄效果，具备完整的妆造、灯光、布景、服装及道具设计。整体风格高端、灵动、高贵且静谧，兼具东方美学与时尚杂志质感，带有轻微胶片颗粒感与柔和的油画质感。\n\n[妆容要求，优先级]\n精致的新中式商业拍摄妆容：通透干净的高级底妆，保留真实皮肤纹理但质感细腻；眉形自然且轮廓清晰；眼妆精致，眼线拉长并略微上挑，柔和的卧蚕，睫毛干净利落。面部具备自然的修容与高光，强调鼻梁、颧骨、下颌线及颈部线条。唇妆采用朱砂红、枣红或经典丝绒红，增添活力与东方贵气。整体妆容精致但不厚重。\n\n[发型]\n精心设计的新中式低发髻或松散的东方发髻：保持原有发质基础，但需经专业造型；头发具有蓬松感、层次感与自然的弧度；发丝干净且富有光泽。可有少量自然碎发修饰脸型。四张网格图必须保持发型一致。\n\n[服装]\n统一的朱砂红、锦鲤红或经典红色新中式高定礼服。礼服需具备明确的设计感与商业质感，如单肩、露肩、露背、丝绸缠绕、长飘带、长拖尾或东方褶皱结构。重磅真丝、缎面、雪纺或天鹅绒等面料需具备高端的垂坠感与流动感。红色礼服应与锦鲤鱼鳍相呼应。\n\n[场景]\n高端艺术影棚空间，背景为浅水蓝、青色或浅青灰色的水墨宣纸质感。地面可有浅水、镜面反射、薄雾与白莲。出现 2-4 个由半透明红绸或纱制成的大型红锦鲤艺术装置，看起来像是商业道具而非真实鱼类。\n\n[格式]\n生成一张 2x2 拼图。四张小图均为独立的竖构图，比例为 3:4，保持风格与色调的一致性。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/19471.webp"
+  },
+  {
+    "id": "28913",
+    "title": "象牙白一字肩迷你裙细节呈现",
+    "prompt": "服装：一件 {argument name=\"base color\" default=\"象牙白\"} 一字肩迷你裙，采用轻盈的梭织面料，通体覆盖着精致的 {argument name=\"print pattern\" default=\"黑色碎花印花\"}，设计上采用宽大的弹性一字领，完全露出双肩，上边缘饰有窄版黑色蕾丝带；短款荷叶袖垂落在上臂而非肩部，每只袖子外侧饰有垂坠的黑色丝带或绳结；胸部和腰部采用全褶皱弹性收腰设计，呈现修身剪裁；裙摆为微喇迷你裙，带有褶皱感和下层荷叶边设计，无可见的前扣或拉链。内搭一件隐形内衣，仅在双肩处露出细窄的淡蓝色蕾丝肩带。搭配 {argument name=\"socks\" default=\"黑色过膝透肤袜\"}，袜口拉至大腿上部，带有明显的宽边不透明黑色袜口。斜挎一个黑色小巧的仿皮绗缝包，包身呈圆润的长方形，配有明显的银色顶部拉链和细黑色链条，斜挎在躯干前，而非手提。配饰包括少量简约的小耳环，视觉感轻盈。鞋子搭配与服装风格相符的黑色鞋履，首选简约圆头玛丽珍平底鞋或低跟鞋。要求呈现高级面料质感、写实的服装结构、干净的缝线、自然的接缝张力、真实的布料重量、细微的褶皱、逼真的垂坠感、精致的边缘处理、清晰的褶皱纹理、真实的折痕、做工考究的服装细节、高品质的材质触感、细腻的服装真实感、真实的叠穿深度、可信的系带张力、自然的布料堆叠、真实的物体接触感以及稳固的配饰位置，避免廉价的演出服质感。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28913.webp"
+  },
+  {
+    "id": "18058",
+    "title": "下楼梯购物狂潮，双主角特写",
+    "prompt": "Create a realistic low-resolution candid phone photo of {argument name=\"people\" default=\"two young adults\"} descending an indoor {argument name=\"location\" default=\"shopping mall escalator\"}, captured from a lower diagonal angle across the escalator. The composition should feel accidental and slightly imperfect, with the escalator handrail and glass side panel cutting across the foreground as a strong diagonal obstruction. On the left, show a cheerful young man with short black slightly tousled hair, wearing a dark casual short-sleeve shirt. He is smiling genuinely while carrying several {argument name=\"products\" default=\"oversized PC hardware boxes\"} pressed against his torso, including visible GeForce RTX 4080 graphics card boxes, ASUS or GALAX-style GPU packaging, and a large black AORUS monitor box. His face, neck, forearms, and hands are visible, with natural warm skin tone and practical tension in the hands from holding heavy boxes. On the right, show a slim young woman standing slightly higher on the escalator, calm and composed, looking downward rather than at the camera. She has a neat short dark bob haircut with straight bangs, soft indoor shine, pale warm ivory skin, and an East Asian fashion-editorial inspired makeup style: smooth matte base, subtle eyes, and defined red lips. She wears a fitted sleeveless cream or beige knit top covered with small repeated dark text-like pattern, matching long patterned arm sleeves, and a short black pleated skirt with vivid blue and turquoise plaid paneling, blue trim, and a dark belt. Visible skin includes her face, neck, exposed shoulders, upper arms, a small neckline area, and partially visible thighs above the escalator rail. The skin should look natural and softly matte, as if smooth and cool to the touch, lit by ordinary overhead mall lights rather than beauty lighting. The background is a warm brown wood or laminate wall panel area inside a mall or electronics shopping center, with vertical seams, reflective metal rails, glass panels, and a partial passerby shape near the edge of the frame. Use practical indoor mall lighting: soft overhead illumination, warm reflected light from the brown wall, weak uneven shadows, and broken reflections on the escalator glass and metal. Keep a deep phone-camera-like depth of field where the subjects, boxes, escalator, and background remain mostly readable. The image should preserve compressed social-media photo texture: mild noise, softened details, slightly muddy colors, imperfect framing, and a believable candid snapshot feeling. The emotional tone is a funny, slightly surreal tech purchase moment: the man looks proud and happy after buying expensive gaming hardware, while the woman appears cool, stylish, and detached. It should feel like they had just bought the hardware and were caught by someone passing by before either noticed the camera.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/18058.webp"
+  },
+  {
+    "id": "13757",
+    "title": "水下亚裔女性屏息肖像",
+    "prompt": "一张超写实的水下肖像，画面中 {argument name=\"subject description\" default=\"一位年轻的亚裔女性\"} 正在水面下方屏住呼吸。她有着 {argument name=\"hair style\" default=\"飘逸的深色波浪长发\"}，在水中如失重般环绕在脸庞周围，身穿一件 {argument name=\"clothing\" default=\"半透明的白色荷叶边连衣裙\"}。她正视镜头，双颊微鼓，双唇紧闭。场景由透过 {argument name=\"environment\" default=\"清澈蓝色水域\"} 的明亮阳光照亮，在她的脸部、胸部和衣物上投射出复杂且斑驳的焦散光影。细小精致的气泡在她脸庞周围向上漂浮，增添了宁静而空灵的氛围。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/13757.webp"
+  },
+  {
+    "id": "37035",
+    "title": "废弃仓库中的人物剪影",
+    "prompt": "Use the exact person from the reference image.\n\nPreserve the exact facial identity, facial structure, eye color, skin texture, facial proportions, natural asymmetry and all unique facial characteristics.\n\nMaintain complete identity consistency.\n\nUNIVERSAL VARIABLE\n\nThe following elements adapt automatically to the loaded reference image:\n\n• Person / Identity\n• Hair color\nLOCKED HAIRSTYLE\n\nMaintain the exact hairstyle shown in the original composition.\n\nLong hair worn completely loose.\n\nNatural center part with a softly irregular separation.\n\nNatural volume concentrated through the lengths.\n\nOne front section falls freely across one eye.\n\nSoft editorial movement.\n\nFine flyaways remain visible where illuminated by the backlight.\n\nDo not alter the hairstyle.\n\nOnly the hair color adapts according to the reference image.\n\n━━━━━━━━━━━━━━━━━━━\nSCENE\n━━━━━━━━━━━━━━━━━━━\n\nAbandoned industrial warehouse.\n\nLarge weathered steel columns.\n\nWarm concrete floor.\n\nTall industrial windows.\n\nSunlight enters through the windows from behind the subject.\n\nLarge architectural depth.\n\nMinimal surroundings.\n\nNo furniture.\n\nNo decorative props.\n\nQuiet luxury meets industrial editorial photography.\n\n━━━━━━━━━━━━━━━━━━━\nPOSE\n━━━━━━━━━━━━━━━━━━━\n\nRecreate the pose as precisely as possible.\n\nThe subject stands naturally with relaxed posture.\n\nBody turned approximately 30 degrees away from the camera.\n\nHead turned back toward the camera.\n\nDirect eye contact.\n\nOne hand rests casually inside the jacket pocket.\n\nThe opposite arm hangs naturally beside the body beneath the jacket.\n\nShoulders relaxed.\n\nWeight rests primarily on one leg.\n\nExpression remains calm, quietly confident and emotionally restrained.\n\nLips remain naturally relaxed.\n\nNo smile.\n\n━━━━━━━━━━━━━━━━━━━\nOUTFIT\n━━━━━━━━━━━━━━━━━━━\n\nMaintain exactly the same outfit.\n\nOversized black leather biker jacket.\n\nMinimal fitted black top underneath.\n\nSlim black leather trousers.\n\nMatte black leather finish with natural creases.\n\nNo visible jewelry.\n\nMinimal styling.\n\n━━━━━━━━━━━━━━━━━━━\nCAMERA\n━━━━━━━━━━━━━━━━━━━\n\nVertical 4:5 composition.\n\n85mm lens.\n\nMedium portrait.\n\nCamera positioned at chest height.\n\nSubject positioned slightly right of center.\n\nA blurred industrial column occupies the left foreground, naturally framing the composition.\n\nShallow depth of field.\n\nIndustrial architecture softly fades into the background.\n\n━━━━━━━━━━━━━━━━━━━\nLIGHTING\n━━━━━━━━━━━━━━━━━━━\n\nWarm late-afternoon sunlight enters from behind the subject.\n\nStrong golden backlight outlines the hair, shoulders and leather jacket.\n\nSoft reflected light gently illuminates the face.\n\nNatural rim light remains prominent around the silhouette.\n\nLong soft shadows.\n\nSubtle atmospheric haze enhances the depth of the light.\n\nNo flash.\n\nNo secondary light sources.\n\n━━━━━━━━━━━━━━━━━━━\nCOLOR GRADING\n━━━━━━━━━━━━━━━━━━━\n\nWarm cinematic editorial grading.\n\nGolden amber highlights.\n\nRich neutral browns.\n\nDeep charcoal blacks.\n\nSoft matte finish.\n\nFine analogue-inspired tonal separation.\n\nNatural skin rendering.\n\nSubtle filmic contrast.\n\nUltra-realistic DSLR RAW.\n\nNo HDR.\n\nNo artificial sharpening.\n\nNatural skin texture preserved.\n\n━━━━━━━━━━━━━━━━━━━\nOPTICAL CHARACTERISTICS\n━━━━━━━━━━━━━━━━━━━\n\nAuthentic natural backlighting.\n\nSoft atmospheric haze.\n\nSubtle optical bloom around the brightest highlights.\n\nNatural depth compression from the telephoto lens.\n\nNo digital glow effects.\n\nNo artificial overlays.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37035.webp"
+  },
+  {
+    "id": "31914",
+    "title": "灰衫亚洲少女地板坐乱室，闭眼沉思",
+    "prompt": "{\"subject\":{\"description\":\"Asian female in grey camisole sitting on floor in cluttered room\",\"mirror_rules\":\"\",\"age\":\"early 20s\",\"expression\":{\"eyes\":{\"look\":\"direct\",\"energy\":\"dreamy\",\"direction\":\"camera\"},\"mouth\":{\"position\":\"closed\",\"energy\":\"neutral\"},\"overall\":\"alluring, pensive\"},\"face\":{\"preserve_original\":true,\"makeup\":\"natural dewy style\"},\"hair\":{\"color\":\"black\",\"style\":\"short bob, wispy bangs\",\"effect\":\"neat, silky\"},\"body\":{\"frame\":\"slender\",\"waist\":\"slim\",\"chest\":\"moderate\",\"legs\":\"partially visible\",\"skin\":{\"visible_areas\":\"shoulders, chest, arms, thighs\",\"tone\":\"fair\",\"texture\":\"dewy, warm and velvety\",\"lighting_effect\":\"soft overhead light, natural shadows\"}},\"pose\":{\"position\":\"kneeling\",\"base\":\"floor\",\"overall\":\"leaning slightly forward\"},\"clothing\":{\"top\":{\"type\":\"camisole\",\"color\":\"grey\",\"details\":\"lace trim, 'OLD SCHOOL' text\",\"effect\":\"casual\"},\"bottom\":{\"type\":\"skirt\",\"color\":\"white\",\"details\":\"sheer, polka dot pattern\"}}},\"accessories\":{\"prop\":\"laptop on desk, red chair\"},\"photography\":{\"camera_style\":\"smartphone photo\",\"angle\":\"eye level\",\"shot_type\":\"full body\",\"aspect_ratio\":\"3:4\",\"texture\":\"slight digital noise, sharp focus\",\"lighting\":\"indoor fluorescent, window daylight\",\"depth_of_field\":\"deep\"},\"background\":{\"setting\":\"cluttered bedroom\",\"wall_color\":\"white\",\"elements\":[\"bookshelf\",\"trash can\",\"clothes rack\",\"kotatsu desk\",\"pink bedding\"],\"atmosphere\":\"lived-in\",\"lighting\":\"bright\"},\"the_vibe\":{\"energy\":\"still\",\"mood\":\"quiet\",\"aesthetic\":\"everyday realism\",\"authenticity\":\"high, messy room\",\"intimacy\":\"medium\",\"story\":\"afternoon at home\",\"caption_energy\":\"relaxed\"},\"constraints\":{\"must_keep\":[\"grey camisole\",\"short bob with bangs\",\"cluttered background\",\"white skirt\"],\"avoid\":[\"studio lighting\",\"clean background\",\"heavy makeup\"]},\"negative_prompt\":[\"professional\",\"studio\",\"clean room\",\"minimalist\",\"heavy makeup\",\"smiling\",\"bokeh\"],\"prompt\":\"Smartphone photo, everyday realism. Young Asian woman, early 20s, short black bob hair with wispy bangs. Fair skin feeling dewy, warm and velvety to touch, visible on shoulders, chest, and thighs. Direct dreamy gaze, neutral expression, natural dewy style makeup. Wearing a grey lace-trim camisole with 'OLD SCHOOL' text and a sheer white polka dot skirt. Sitting on the floor of a cluttered bedroom. Background features a bookshelf, red chair, overflowing trash can, clothes rack, and a kotatsu desk with a laptop. Bright indoor fluorescent lighting mixed with soft window daylight, high authenticity, messy lived-in atmosphere.\"} --ar 3:4",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/31914.webp"
+  },
+  {
+    "id": "14495",
+    "title": "日本少女室内波波头写真",
+    "prompt": "一张写实的全身肖像照，主角是一位风格设定为 {argument name=\"character name\" default=\"Miko-chan\"} 的年轻日本女性，坐在室内，背景为简洁的浅米色墙壁。她留着 {argument name=\"hair color\" default=\"深棕色\"} 的柔顺齐肩波波头，略显凌乱，呈现出自然随意的外观。她身穿 {argument name=\"outfit colors\" default=\"蓝、白、红\"} 配色的现代啦啦队服：一件带有条纹饰边和胸前印有 {argument name=\"jersey text\" default=\"AITuber OnAir\"} 醒目文字的无袖短款 V 领上衣，搭配同色系拼接的短款百褶啦啦队裙。她还穿着白色短袜和白色运动鞋。她的姿势羞涩文静，双膝弯曲坐在地上，一条腿向镜头方向伸展，另一条腿向内折叠，双手交叠在大腿之间，双肩微缩。柔和的自然光从左侧射入，在地板和墙壁下方投下淡淡的斜影。采用垂直构图，全身可见，具有高分辨率时尚摄影的写实感，色调柔和沉稳，皮肤细腻，阴影微妙，背景简洁，营造出一种坦率的写真风格氛围，宁静而纯真，照片级写实。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/14495.webp"
+  },
+  {
+    "id": "32070",
+    "title": "奶油白卫衣少女，蓝旧车靠坐，手机微笑照",
+    "prompt": "Cute young woman with long black hair and oversized black glasses, wearing an oversized cream-white sweatshirt, sitting casually and leaning against a bright blue vintage vehicle. Holding a smartphone with both hands, soft smile, relaxed and cozy expression, natural makeup, fair glowing skin. Warm indoor ambient lighting, modern industrial interior with exposed wooden ceiling beams, aesthetic lifestyle photography, candid moment, shallow depth of field, soft bokeh, cozy atmosphere, Korean fashion style, realistic skin texture, ultra-detailed, high resolution, 85mm lens, f/1.8, cinematic color grading, professional photography, Instagram aesthetic, photorealistic, 4K.\nNegative\nlow quality, blurry, overexposed, underexposed, bad anatomy, extra fingers, deformed hands, distorted face, duplicate limbs, cartoon, anime, CGI, watermark, text, logo, noise, grainy image, harsh shadows, unrealistic skin, oversaturated colors.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32070.webp"
+  },
+  {
+    "id": "30109",
+    "title": "居酒屋微醺夜拍，亚洲女生随拍人像",
+    "prompt": "一张真实感手机随拍风格的人像照片，年轻亚洲女生坐在温暖昏黄灯光的居酒屋 / 小酒馆里，木质墙面、木桌、红色坐垫、餐盘、筷子和喝过的下酒菜散落在桌面上，整体有生活感和微醺夜晚氛围。\n\n人物为年轻亚洲女生，长黑发，轻薄空气刘海，五官精致自然，皮肤干净透亮，淡妆，眼神柔和，有一点微醺感，脸颊微红，嘴角带着轻微笑意，表情放松、不僵硬，像朋友聚餐时随手拍下的照片。\n\n人物穿着黑色修身长袖上衣，深灰色短裙，坐姿自然，身体微微前倾，一只手拿着透明高杯饮料对着镜头轻轻举杯，杯中有浅黄色气泡饮料、冰块和柠檬片，像是在说“干杯”。\n\n画面构图为竖版 9:16，近距离半身到大腿人像，人物坐在画面中央偏左，桌面从左下角延伸进画面，前景有餐具和食物残留，增加真实感。背景墙上贴着手写中文菜单纸条，内容类似“香煎牛舌 38元”“椒盐鸡软骨 26元”“酱烧鸡翅 28元”“烤银鳕鱼 58元”，字体像手写毛笔字，纸张略旧，贴在木墙上。\n\n整体光线温暖柔和，低照度室内灯光，轻微胶片颗粒感，真实手机拍摄质感，轻微景深，肤色自然，画面不要过度磨皮，不要AI塑料感，不要夸张摆拍，保持自然、暧昧、微醺、生活化的氛围。\n\n不要僵硬表情，不要假笑，不要过度磨皮，不要塑料皮肤，不要畸形手指，不要错误文字，不要日文菜单，不要过度性感，不要过度摆拍，不要网红棚拍感，不要脸部变形，不要眼神呆滞。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/30109.webp"
+  },
+  {
+    "id": "32120",
+    "title": "街头漫步日系女孩，自然随性，手机实拍",
+    "prompt": "Japanese girl with fair skin, soft natural makeup, and long dark hair tied in a low ponytail under a black baseball cap, wearing an oversized white graphic t-shirt and loose black full-length athletic pants. Walking casually through a quiet residential alley on a sunny afternoon, one hand raised near her face in a natural candid gesture. Warm sunlight, realistic shadows on the pavement and walls, ordinary neighborhood background with utility poles, small houses, and greenery. Captured with a smartphone camera, casual everyday snapshot, handheld iPhone photo, slightly imperfect framing, natural colors, authentic mobile HDR processing, realistic skin texture, no professional modeling pose, no studio lighting, no cinematic grading, social media lifestyle aesthetic, spontaneous street moment, photorealistic, high-quality phone camera image, natural perspective, everyday life photography.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32120.webp"
+  },
+  {
+    "id": "17834",
+    "title": "春日田野少女剪影",
+    "prompt": "一位年轻女性躺在茂密的 {argument name=\"flowers\" default=\"白色和粉色小雏菊\"} 田野中，抬头看向镜头。她皮肤白皙，妆容柔和，深色头发梳成 {argument name=\"hair style\" default=\"带有刘海的松散侧发髻\"}。她穿着 {argument name=\"clothing\" default=\"浅黄色拉链上衣和黑色背包\"}，头上戴着太阳镜。一只手在脸旁比出剪刀手，另一只手拿着登山杖。明亮的自然光，柔和的阴影，鲜艳的绿色背景，清新的春日氛围，高细节，写实风格，浅景深。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/17834.webp"
+  },
+  {
+    "id": "25046",
+    "title": "复古胶片摄影，旧报刊亭花束女，光影叙事",
+    "prompt": "以上传的人物为唯一主体，严格保留真实面部特征与身份。{argument name=\"film style\" default=\"复古 Fujifilm 胶片摄影\"}，强烈的胶片颗粒感，{argument name=\"location\" default=\"旧报刊亭\"}，{argument name=\"props\" default=\"珊瑚粉色花束\"}，温暖的黄金时刻光影，电影叙事感。手持花束，回眸，发丝随风飘动，浅浅微笑。慢速快门平移，动态模糊，双重曝光，梦幻虚化，怀旧氛围。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/25046.webp"
+  },
+  {
+    "id": "23808",
+    "title": "夏日乡村公路少女快照",
+    "prompt": "描述：一张夏日旅行快照，主角是一位二十出头的东亚年轻女性，身处乡村公路旁，散发着轻盈、柔和且略带少女感的气质。她留着深棕色长发，扎成低双马尾，脸型小巧，五官清秀。整体第一印象清新、放松，呈现出一种日常快照的复古 CCD 摄影质感。主体是一位年轻女性，站在路边，身体向画面右侧倾斜，头部微向左偏，直视镜头，目光安静且直接。她面带浅笑，神态自然放松，而非刻意的商业摆拍。深棕色的低双马尾被风吹得略显凌乱，薄薄的刘海和脸颊旁的碎发随风飘动，配有浅粉色发饰。妆容非常清淡，在强烈的阳光下，皮肤显得白皙且略有过度曝光，带有粉色调，保留了真实的皮肤纹理。她身穿一件白色无袖高领宽松连衣裙或薄棉质长上衣，衣褶自然，连接着蓬松的白色长裙。受阳光照射，衣物呈现大面积白色，细节略有丢失。她背着一个小巧的白色单肩包，右手靠近裙摆底部，身体朝向镜头，重心略有偏移。背景环境是阳光明媚的夏日午后，户外乡村公路，天空湛蓝，点缀着薄薄的白云。她站在一条延伸至远方的沥青路右侧边缘，路面有黄色中心线，银色护栏和白色路灯营造出空间深度。左侧是草地、混凝土边界和一根横跨电线的灰色电线杆。她身后有一个三角形交通标志。远处可见山丘、田野和树木。背景清晰但因老式数码相机的画质而略显模糊。氛围融合了夏日、清新、乡村旅行、日系摄影风格和千禧年复古快照感。画面呈现出一种不完美但真实、放松的氛围。摄影与画质：使用老式 CCD 数码相机或早期消费级卡片机拍摄，呈现低像素输出效果、分辨率有限、轻微模糊、边缘锐度不足以及传感器噪点/压缩伪影。镜头可能为小底广角镜头。光线为来自右上方强烈的阳光，导致白色衣物和皮肤出现过度曝光。色彩呈现青蓝色天空、略带灰绿的植被和冷白色的裙装。构图：3:4 竖构图人像，从头部拍摄至裙摆。相机处于平视或略微低角度，轻微倾斜以营造随意的快照感。三角形交通标志、电线杆和路灯提供了几何元素和深度感。长宽比：3:4",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/23808.webp"
+  },
+  {
+    "id": "28444",
+    "title": "时尚杂志写实照片：东亚女性夜窗礼服瞬间",
+    "prompt": "创作一张写实的时尚杂志风格照片。画面中，一位成年东亚女性站在夜晚高层酒店的房间内，背对镜头，面对着一扇巨大的落地窗，窗外是点缀着零星灯火的暗色城市天际线。她身穿一件优雅的象牙白缎面露背晚礼服，背部深 V 剪裁，清晰可见后背拉链；礼服面料带有光泽，腰部和臀部有自然的褶皱。她的姿态自然且随性：躯干背对镜头，头部向左肩转回，看向镜头，神情流露出一丝忧虑与亲昵，双唇微张，眉毛轻挑，与镜头有直接的眼神交流。她的双手置于后腰处，正小心翼翼地拉起或扣上拉链，手指紧扣拉链区域，手部解剖结构真实可信。她深棕色的头发盘成松散的发髻，几缕发丝垂在脸颊旁，佩戴着小巧的耳环，妆容自然，肤色温暖，背部肩胛骨和轮廓细节清晰。房间光线昏暗且高级，墙壁呈米色，铺着地毯，窗框可见，左侧隐约可见一张小圆桌，右下角是沙发边缘，右侧有温暖的壁灯或灯光映照。采用室内暖光与室外冷色调城市夜景交织的布光，浅景深，皮肤纹理真实，阴影自然，电影感构图，4:5 竖构图，拍摄视角为平视，位于腰部略后上方。确保画面呈现出抓拍感而非摆拍，眼神聚焦一致，肩膀、手臂、手部、手指、拉链位置及礼服接缝处解剖结构准确。画面中无其他人物，无文字，无水印，无肢体畸变，皮肤质感不过度磨皮。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28444.webp"
+  },
+  {
+    "id": "31863",
+    "title": "雨后阳台，静观生活瞬间",
+    "prompt": "艺术命题：雨刚停，她在收拾阳台植物时忽然被窗外的光吸引，动作停在一半；柔软松弛的生活状态里，藏着成熟女性安静、自持而有温度的吸引力。\n\n摄影语言：低饱和生活电影静帧，真实东方女性人像摄影；暖灰、象牙白、浅橄榄绿与胡桃木色，柔和微对比，细腻胶片颗粒，轻微高光晕染，保留真实皮肤与织物纹理。\n\n场景叙事：雨后傍晚的现代公寓客厅与阳台交界。玻璃推拉门上留有细小雨痕，阳台摆着湿润绿植；室内有深米色布艺沙发、胡桃木边几、尚未喝完的陶瓷茶杯和一盏暖色落地灯。场景整洁但保留生活痕迹，不像布置好的摄影棚。\n\n人物：一位约30岁的中国成年少妇，明确成年。自然耐看的东方清冷淡颜，柔和鹅蛋脸，眼神温和而若有所思，低饱和豆沙色嘴唇；黑色中长发随意挽起，几缕碎发落在脸侧与颈边。妆容清淡，肤质细腻真实，不过度磨皮。\n\n服装与线条：穿宽松的暖灰米色真丝衬衫和象牙白柔软阔腿居家长裤。衬衫领口自然松开，露出一侧锁骨；轻薄丝料随着身体转身产生自然垂坠、拉伸与细小褶皱。她身形丰润匀称、上围饱满自然、腰胯线条曼妙，宽松衣服不紧贴身体，而是通过侧身、布料受力和明暗变化含蓄呈现柔和的 S 型轮廓，比例真实。\n\n动作与情绪：人物站在阳台门边，身体位于画面右侧，重心落在后侧腿上，腰身轻微转向室内。一只手扶住玻璃门框，另一只手提着小型金属浇水壶，动作像刚准备转身却突然停住。她没有看镜头，而是望向雨后阳台外侧；眼睑放松，嘴唇自然闭合，表情带一点短暂走神和未说出口的思绪。手指、肩膀和站姿具有真实重量感，不摆拍。\n\n构图设计：竖幅4:5，大腿中部以上的环境人像。人物位于右侧三分线，左侧近景以一片失焦的大叶绿植形成前景遮挡；玻璃推拉门构成框中框，门框与手臂形成斜向视觉引导。第一视觉重点是被冷暖交界光照亮的侧脸与眼神；第二重点是转身动作中真丝衬衫的褶皱、锁骨与腰胯轮廓；第三重点是雨痕玻璃、暖灯和未喝完的茶，形成生活叙事。人物视线方向保留有内容的负空间。\n\n光线设计：左侧阳台的雨后冷白天光作为大面积柔和主光，照亮面部侧面、颈部、手臂和衬衫褶皱；右后方暖色落地灯提供低强度琥珀色环境补光，在头发暗部、裤料和木家具表面留下柔暖反射。玻璃门将冷光轻微反射回人物轮廓，绿植把淡绿色环境色映入衬衫阴影。光线方向统一，暗部保留层次，真丝高光柔和不过曝。\n\n空间融合：人物手掌与门框之间有自然接触阴影，衬衫与身体、手臂重叠处有柔和遮挡阴影；前景绿植跨过人物衣袖边缘，玻璃中出现非常淡的侧影反射。人物、雨痕玻璃、家具和植物共享同一白平衡、胶片颗粒与渐进景深；阴影侧轮廓略微柔化，避免人物像被抠图贴在背景上。\n\n镜头与后期：50mm纪实人像镜头感，f/2.0浅景深，但环境叙事仍然可读；焦点落在靠近镜头的眼睛，向衣袖、前景叶片和阳台逐渐自然衰减。低饱和电影调色，冷窗光与暖灯形成克制的色温对比，轻微暗角与真实摄影噪点。\n\n画幅与质量：竖幅4:5，单人，手部和肢体自然，身体比例真实，不要网红脸，不要塑料皮肤，不要夸张摆拍，不要廉价影楼光，不要背景杂乱，不要文字、标志或水印。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/31863.webp"
+  },
+  {
+    "id": "22504",
+    "title": "90年代相机抓拍：韩国少女浴室倩影",
+    "prompt": "一位 {argument name=\"subject\" default=\"韩国年轻女性\"}，面部特征保持不变，白皙柔和的肤色在 {argument name=\"style\" default=\"90 年代一次性相机强闪光灯\"} 的照射下略显过曝。她向前倾身靠近 {argument name=\"setting\" default=\"有划痕的浴室镜子\"}，黑色长发自然垂落。带着一丝心照不宣的浅笑。她穿着一件柔软褪色的桃色背心和宽松的棉质居家裤。镜子边缘有缺口，洗手台上可见牙膏和护肤品杂物。闪光灯反射产生眩光和镜头光晕。画质颗粒感强，原始且构图不完美，充满地道的深夜抓拍氛围。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/22504.webp"
+  },
+  {
+    "id": "13958",
+    "title": "地铁车厢复刻场景",
+    "prompt": "使用 REFERENCE_0，生成一个 {argument name=\"reproduction style\" default=\"精确照片级复刻\"} 的完整场景。保持构图完全不变，包括中心位置手持白色夹克和粉色手机的长发年轻女性、遮挡视野的 2 名前景乘客、地铁车厢内部、3 个绿色吊环以及数字显示屏。保持完全一致的光影、色彩和透视效果，使其与原始照片毫无二致。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/13958.webp"
+  },
+  {
+    "id": "26519",
+    "title": "Z世代自拍拼贴，手机闪光灯捕捉",
+    "prompt": "超写实的 Z 世代风格自拍拼贴画，包含三张竖构图的智能手机闪光灯自拍照片。照片中的年轻女性拥有 {argument name=\"hair style\" default=\"黑色长卷发\"}，皮肤如玻璃般透亮，带有淡淡的红晕，涂着水润的桃色唇釉，妆容清新自然。她身穿 {argument name=\"top\" default=\"复古蓝灰色无袖 Nirvana 上衣\"}，佩戴银色链条项链，涂着黑色指甲油并配有精致的美甲。每张自拍捕捉了不同的表情：{argument name=\"expressions\" default=\"托腮、俏皮眨眼吐舌头，以及温暖灿烂的笑容\"}。明亮的手机闪光灯照明，地道的社交媒体美学，随性的抓拍感，细节丰富且高度写实。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/26519.webp"
+  },
+  {
+    "id": "28875",
+    "title": "真实手机自拍：东亚女性梦幻妆容",
+    "prompt": "超写实智能手机自拍，由现代手机真实拍摄，非单反相机或 AI 渲染。一位美丽的 {argument name=\"ethnicity\" default=\"年轻东亚女性\"}，拥有白皙如瓷的肌肤，深棕色丝滑长发自然垂落在肩头，几缕轻盈的发丝修饰着脸庞，明亮动人的棕色双眸，精致的韩系妆容，配以淡雅的腮红和水润的桃粉色双唇。她身穿一件 {argument name=\"dress\" default=\"精致的白色褶皱吊带裙\"}，肩上随意披着一件 {argument name=\"cardigan\" default=\"柔和的淡粉色针织开衫\"}。颈间佩戴着一条白色珍珠项圈，中间点缀着一颗金色小爱心吊坠，以及一条与之呼应的精致金色心形项链。她站在专业的摄影棚内，背景是纯净无缝的蓝色，填满整个画面。构图为近景手机自拍，手机由手臂伸长持握，略高于视线水平。她目光微微看向侧方而非直视镜头，流露出温柔梦幻的神情。摄影棚环境极简且无干扰，焦点完全集中在她的面部和上半身。柔和的漫射摄影棚灯光均匀地照亮她的五官，在眼中形成迷人的高光，并为面部增添微妙的立体感，同时保持了真实的手机拍摄质感。面部、眼睛、发丝和首饰焦点清晰，蓝色背景平滑自然。具备真实的手机 HDR 处理效果、自然的皮肤纹理、可见的毛孔、细微的发丝、轻微的手持构图瑕疵、细微的手机数字噪点、真实的色彩还原，呈现出地道的社交媒体审美，照片级真实，细节丰富，看起来就像未经修饰的 iPhone 或手机前置摄像头自拍。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28875.webp"
+  },
+  {
+    "id": "25808",
+    "title": "奶油色柔雾影棚特写，兰花映衬下的时尚肖像",
+    "prompt": "创作一张 3:4 竖构图的高调奶油色柔雾影棚肖像，拍摄对象为一名身着白色抹胸垂褶裙的年轻女性，胸部以上特写，背景为温暖的米色无缝背景布。她留着 {argument name=\"hair color\" default=\"深褐色\"} 的中分发型，扎成整洁的低发髻，佩戴着一枚可见的小珍珠耳环。她的面部被一个居中的不透明方形隐私遮挡块刻意遮盖，遮挡块呈现柔和的米色肤色渐变，覆盖了从额头到下巴的整个面部区域。采用低对比度、过曝的乳白色高光、羽化边缘，以及一抹半透明的白色面纱或纱布前景，从右侧漂浮并部分覆盖下半脸和胸部，营造出穿过白雾拍摄的质感。画面中必须包含 2 朵清晰可见的粉色兰花：一朵较大的兰花被她用手轻柔地握在胸前中心，另一朵粉色兰花别在她的左耳后。在她的颈部旁边增加一枝纤细的白色兰花茎。她的姿态温柔且具有时尚杂志感，双肩裸露，一只手拿着花，手腕上戴着精致的手链。灯光应呈现出白色兰花柔雾影棚拍摄的效果：来自右上方的明亮漫射主光，轻微的高光晕染，奶油色的阴影，没有生硬的轮廓。在左上方添加小型白色大写文字 {argument name=\"top logo text\" default=\"NUYOAH VISION\"}，并在底部中心添加间距适中的白色大写文字 {argument name=\"bottom caption text\" default=\"SOFT HAZE STUDY\"}。极简时尚编辑构图，优雅、轻盈、浪漫、写实摄影，无多余物体，除指定文字外无任何水印。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/25808.webp"
+  },
+  {
+    "id": "28769",
+    "title": "夜间卧室抓拍：东亚少女素颜睡颜",
+    "prompt": "创作一张逼真的私密卧室照片，画面主体为 {argument name=\"subject\" default=\"一位 20 出头的东亚年轻女性\"} 在夜间躺在床上，采用近距离、略带广角的 4:3 横向构图。她侧卧在枕头上，头部位于画面左侧，深棕色齐肩短发略显凌乱，带有柔和的刘海，自然素颜，明亮且富有反光的双眼直视镜头，表情平静而困倦，双唇微张。她穿着 {argument name=\"shirt color\" default=\"一件麻灰色 T 恤\"}，蜷缩在 {argument name=\"bedding color\" default=\"一条白色被子\"} 下，一只手露在外面抓着被子。房间光线非常昏暗，由柔和的正面手机闪光灯或床头摄像机灯光照明，照亮了她的脸庞和白色被褥，同时使背景处于深沉的阴影中。背景细节：一个简约的现代卧室，左侧有浅色的床头板或床架，凌乱的白色床单，深色的墙角，一个小床头柜或架子，上面摆放着模糊的圆柱形物体和瓶子，右侧有窗帘。使用自然的皮肤纹理、逼真的织物褶皱、柔和的低光色彩、浅景深，营造出随意的抓拍氛围，无文字，无水印，无夸张的修饰风格。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28769.webp"
+  },
+  {
+    "id": "27252",
+    "title": "手机抓拍咖啡馆少女，温柔微笑瞬间",
+    "prompt": "写实风格的手机抓拍照片，主角为 {argument name=\"subject\" default=\"留着浅棕色短波浪卷发、扎着温柔盘发、留着空气刘海、拥有一双明亮蓝色大眼睛的可爱年轻女性\"}。身穿 {argument name=\"outfit\" default=\"白色荷叶边衬衫，外搭一件带有粗纽扣的超大号淡粉色针织开衫\"}，下身搭配浅色百褶裙。她站在 {argument name=\"setting\" default=\"舒适的咖啡馆角落\"}，双手比心，对着镜头温柔微笑。室内暖光，背景装饰着白色兰花，木质家具，柔和的环境光，营造出亲密的咖啡馆氛围。使用 iPhone 摄像头拍摄，自然的手机手持构图，略带不完美的构图感，真实的移动摄影美学，细腻的皮肤纹理，柔和的阴影，暖色调，背景虚化，随意的抓拍瞬间，未经修饰的手机摄影质感，高细节，竖构图。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/27252.webp"
+  },
+  {
+    "id": "28228",
+    "title": "东亚女性自拍，戏剧低角，湛蓝天空",
+    "prompt": "超写实智能手机自拍，拍摄对象是一位美丽的年轻 {argument name=\"ethnicity\" default=\"东亚女性\"}，采用戏剧性的低角度视角，背景为 {argument name=\"background\" default=\"湛蓝天空\"} 和柔和的白云。她留着一头乌黑的长直发，在风中自然飘动，皮肤白皙如瓷，棕色杏眼，精致的眼线，自然的粉色嘴唇，表情俏皮，双唇轻抿。她对着镜头举起一只拳头，做出可爱的欢呼姿势。她身穿一件超大款 {argument name=\"clothing\" default=\"黑色连帽外套\"}，脖子上围着黑白条纹针织围巾，佩戴小巧的银色耳钉，妆容为简约的韩式风格。明亮的自然光，柔和的阳光，真实的皮肤纹理，地道的 iPhone 前置摄像头质感，轻微的广角镜头畸变，户外抓拍，色彩鲜艳的蓝天，构图干净，浅景深，照片级真实，超细节，4K，纪实生活摄影。动漫，卡通，CGI，插画，模糊，低质量，过度处理，塑料感皮肤，多余的手指，糟糕的解剖结构，肢体重复，水印，Logo，文字，色彩过饱和，不真实的灯光，面部扭曲",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28228.webp"
+  },
+  {
+    "id": "25044",
+    "title": "埃菲尔铁塔下自信俯视，巴黎街头时尚画报",
+    "prompt": "[人物姿势与表情] 这是一个低角度姿势，从 {argument name=\"landmark\" default=\"埃菲尔铁塔\"} 的底部中心自信地俯视镜头。上半身向画面右侧转动 45 度，头部转向下方注视镜头。风吹乱了头发，眼神中带着一丝留恋却又充满自信，展现出精致而冷酷的表情。 [人物服装] 身着一件剪裁利落、简约的 {argument name=\"outfit\" default=\"白色短袖圆领 T 恤\"}，贴合身形。 [人物发型与妆容细节] 头发因风吹而呈现自然的蓬松感，散落在脸庞周围。佩戴银色金属边框的方形太阳镜，镜片带有淡淡的紫色透明感，妆容自然清透，涂抹着水润的浅粉色唇彩。 [光影与光线方向] 人物身上没有直接光照，只有埃菲尔铁塔下微妙的自然光。巨大结构下方的深邃阴影与人物精致的轮廓形成对比，使其显得更加清晰利落。 [质感与色彩氛围] T 恤柔软的棉质感与背景中埃菲尔铁塔粗犷坚硬的金属质感形成鲜明对比。白色与黑色的明亮色彩与钢架及蓝天相协调，营造出一种时髦且潮流的 {argument name=\"city\" default=\"巴黎\"} 旅行画报氛围。 [胶片与相机镜头景深、角度] 采用极低角度（虫眼视角），几乎从地面垂直向上拍摄。特写构图，画面从腰部到面部，使用清晰的智能手机镜头聚焦于前方人物，并自然虚化后方巨大的钢结构。 [背景元素（可选）] 巴黎埃菲尔铁塔精致而巨大的深灰色钢格结构横跨并环绕整个画面。拱形钢柱复杂且几何感十足的细节填满了人物后方的空间，仿佛将其笼罩，透过密集的钢架缝隙可以看到清晰明亮的蓝天。 [标志] 右下角有 Meta 运营的 Threads 标志，上方以白色草书写有“CHAse”字样，如同签名。比例 4.5。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/25044.webp"
+  },
+  {
+    "id": "19482",
+    "title": "《SOLO首映：可爱名字真实肖像》",
+    "prompt": "基于上传的肖像照片，请生成一张 16:9 比例的“韩国恋爱真人秀《I am SOLO》初次登场场景”图像。最重要的目标：请尽可能保持上传人物的真实面部特征。必须保留脸型、五官比例、眼睛、鼻子、嘴唇、下颌线、肤色、发际线、头发长度以及整体印象。请包含所附人物的 {argument name=\"name\" default=\"可爱名字\"}。请勿将其美化成他人，或将其变成偶像或网红的脸。他们必须看起来自然且与本人一致。场景概念：请将其构思为韩国恋爱真人秀中嘉宾初次登场的广播剧照。使其看起来自然且真实，如同真实摄像机拍摄的广播截图。为防止画面产生合成感，请确保人物与背景的光照方向、色温、镜头感、阴影、皮肤纹理、噪点和景深保持一致。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/19482.webp"
+  },
+  {
+    "id": "15991",
+    "title": "图书馆角落，东亚女学生专注学习纪实",
+    "prompt": "一张高度逼真的室内抓拍照片，拍摄了一位年轻东亚女性在安静、阳光明媚的图书馆或阅览室独自学习的场景。她坐在木桌前，镜头从半身处取景，前景中有几把虚化的木椅靠背。她留着深棕色至黑色的头发，扎着中分低马尾，身穿一件简约的浅灰色针织毛衣。她面前放着一本打开的书，桌子右侧放着一个白色保温杯。强烈的暖色调晨光或午后阳光从右侧的高窗射入，照亮了她头发的右边缘、肩膀、桌面以及书页，而房间的其他部分则保持柔和的暗调。构图采用长焦观察视角，具有浅景深、奶油般的前景虚化、自然的阴影以及安静沉思的氛围。背景中包含靠在深色木隔断墙上的白色立式空调，以及书房柔和的室内细节。垂直肖像构图，纪实写实风格，带有微妙的胶片质感，呈现自然的皮肤和织物细节，无风格化处理，无文字，无其他人物，无摆拍笑容，仅捕捉专注学习的瞬间。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/15991.webp"
+  },
+  {
+    "id": "33696",
+    "title": "阳光街头，蹲坐女孩摄影",
+    "prompt": "Street photography, sunlight, trendy Korean gril, 20s, squatting on the ground, strong perspective, low angle, shot with iPhone 17.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/33696.webp"
+  },
+  {
+    "id": "25674",
+    "title": "咖啡馆窗边 Ilya 脸部透视",
+    "prompt": "## {argument name=\"character name\" default=\"Ilya\"} × {argument name=\"location\" default=\"咖啡馆\"} 外部视角 × 窗户透视拍摄\n\n---\n\n**[参考文件]**\n- 面部参考：`Ilya_Face_Front_NEW.png` / `Ilya_Face_Side_NEW.png`\n- 服装/发型参考：`Ilya_Character_Turnaround1_LowRes.png`\n- 构图/反射参考：`Capture_210.png`\n- 调色参考：`Cinelook_50.jpg`\n\n---\n\n**[相机位置与核心构图 — 最重要]**\n\n相机位于咖啡馆 **外部**（街道）。视角为摄影师从咖啡馆窗外向内拍摄。{argument name=\"character name\" default=\"Ilya\"} 坐在或站在咖啡馆的 **室内窗边**，脸部紧贴玻璃。玻璃窗在相机与主体之间形成物理隔层——玻璃的厚度、微妙的反射以及窗框的物理层次构成了画面的前景。相机处于低角度（下颌线下方），约 20-30 度的斜角。{argument name=\"character name\" default=\"Ilya\"} 的脸紧贴玻璃，呈现出脸颊或额头被轻微挤压的质感，玻璃上可能有呼吸产生的轻微雾气。她的双眼凝视天空或远方——而非直视镜头。\n\n**玻璃窗层表现：**\n- 外部街道（{argument name=\"era\" default=\"1940 年代昭和\"} + 2026 年东京风格融合）的反射微妙地叠加在玻璃表面的 {argument name=\"character name\" default=\"Ilya\"} 脸上。\n- 玻璃上的细微灰尘、水渍和畸变增强了真实感。\n- 窗框（木质或金属）形成“画中画”构图，将画面进行纵横分割。\n- 咖啡馆室内灯光温暖地透过玻璃溢出，而外部则是蓝灰色的日光。\n\n---\n\n**[主体与皮肤质感]**\n{argument name=\"character name\" default=\"Ilya\"}。面部保持与参考文件一致。8K 超写实皮肤——毛孔、细小绒毛、皮脂光泽、泪膜反射、毛细血管、单根发丝、睫毛湿润感。完全排除磨皮效果。哑光且真实的皮肤质感。包含自然细节，例如因紧贴玻璃而轻微变形的脸颊。\n\n**[服装、发型、饰品]**\n基于参考图。白色底色 + 红色龙纹刺绣肩甲，交叉系带白色战斗服，红色龙纹图案。黑色长发自然微卷，水滴型银色耳环。无面具，面部完全露出。\n\n**[背景 — 咖啡馆室内（透过玻璃可见）]**\n窗后的咖啡馆室内：{argument name=\"era\" default=\"1940 年代昭和\"} 木质内饰 + 2026 年极简感融合。老式木桌，大正至昭和初期风格灯具（钨丝灯泡），现代工业风金属椅。咖啡馆室内灯光为温暖的琥珀色（2800K）——从背景透过玻璃溢出。\n\n**[背景 — 咖啡馆外部（相机周围环境）]**\n相机所在的街道：1940 年代东京与 2026 年城市共存的外部环境。老式木质店铺中夹杂着现代建筑轮廓，昭和时代招牌与 LED 标牌并存。雨后湿润路面的反射。整个外部环境为蓝灰色日光，仅咖啡馆内部呈现暖色调。\n\n**[镜头与景深]**\nSony A7R V。镜头：85mm f/1.4 GM。光圈 f/2.0~f/2.2。对焦平面：{argument name=\"character name\" default=\"Ilya\"} 贴在窗户上的眼睛和鼻子——玻璃本身略微失焦，营造出梦幻般的层次感。咖啡馆室内背景为柔和虚化（Bokeh）。前景的窗框清晰锐利。\n\n**[灯光]**\n外部（相机侧）：清澈的日光蓝白色自然光 5800K，柔和漫射。使用柔光箱弱光辅助，为人物面部正面提供乳白色补光。室内（玻璃后方）：琥珀色钨丝灯 2800K 咖啡馆灯光像背光一样从 {argument name=\"character name\" default=\"Ilya\"} 身后溢出——发丝边缘呈现温暖的轮廓光效果。整体曝光：轻微过曝，高光柔和溢出。\n\n**[调色与影调]**\n基于 `Cinelook_50.jpg`。蓝灰色冷调基底，乳白色高光，整体低饱和度——仅红色龙纹刺绣保留微弱饱和度。轻微胶片颗粒感，轻微数字噪点。哑光复古 CCD 质感。柔和且不生硬的最终效果。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/25674.webp"
+  },
+  {
+    "id": "23962",
+    "title": "东京末班车后酒店房间，疲惫宁静夜色",
+    "prompt": "\"{argument name=\"time\" default=\"3\"} 点，末班车后的安静 {argument name=\"location\" default=\"酒店\"}。\"\n位于 {argument name=\"city\" default=\"东京\"} 的一间小型酒店房间。床上坐着一位成年女性旅客，身穿宽松的碎花睡衣，披着淡粉色蕾丝披肩，半躺在床边，神情疲惫而宁静地望着窗外的城市夜景。白色的床单凌乱，黑色长发自然散落，温暖的床头灯照亮了充电线、水瓶、收据和各种小物件。如同电影剧照，传达出错过末班车后的孤独、疲惫与宁静，以及东京夜生活过后的氛围。35mm 胶片颗粒感，真实的皮肤纹理，柔和的电影光影，照片级写实，情感真实。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/23962.webp"
+  },
+  {
+    "id": "33158",
+    "title": "柔软地毯白毛毯少女躺，温馨家居摄影感阳光",
+    "prompt": "A young adult woman lying on a soft rug and white faux-fur blanket, captured with an intimate home-photo feeling and natural sunlight. The subject sits slightly lower than center, with the body stretching upward in the frame and the bent legs close to the lens creating strong foreground perspective.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/33158.webp"
+  },
+  {
+    "id": "22887",
+    "title": "温泉旅馆直播：泡汤报道现场",
+    "prompt": "一个温泉旅馆介绍节目的现场直播场景。在 {argument name=\"location\" default=\"安静的日式豪华温泉旅馆\"} 的露天浴池中，一位 {argument name=\"reporter\" default=\"年轻可爱的成年女性播音员\"} 正在进行泡汤报道。她表情明亮优雅，正微笑着向镜头介绍温泉的魅力。背景包括 {argument name=\"details\" default=\"木质旅馆、岩石浴池、竹篱笆、柔和的日式灯光、升腾的蒸汽以及宁静的自然景观\"}。播音员浸泡在水中，水位及肩，露出部分适度，给人以清爽的感觉，构图符合旅游节目的安全标准。镜头略微正对人物且保持稳定，呈现出电视广播的质感。整体氛围明亮、高质量且 {argument name=\"atmosphere\" default=\"如同温泉介绍节目般治愈\"}。此时，熊猫尚未出现。写实、高质量、自然光、电视节目风格、优雅、亲切的氛围。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/22887.webp"
+  },
+  {
+    "id": "35426",
+    "title": "青春少女户外生活写真",
+    "prompt": "一位20岁左右的年轻亚洲女生，黑色双麻花辫，空气刘海，白皙细腻皮肤，自然淡妆，粉嫩腮红，清澈大眼睛，笑容甜美，充满少女感。\n\n穿着黑色修身短款方领T恤（或黑色短袖针织上衣），浅灰色高腰宽松阔腿牛仔裤，黑色细腰带，白色运动老爹鞋，黑色法棍单肩包。\n\n夏日下午户外牧场、公园、木栅栏区域，大片草坪、树林、木屋、木质围栏、秋千、水龙头、黄色复古汽车、望远镜等生活场景，自然阳光，黄金时刻暖色逆光。\n\n真实摄影，生活方式街拍，旅行记录感，抓拍瞬间，不摆拍，人物充满互动。\n\n人物动作丰富且自然，包括：\n\n蹲下拿望远镜观察远方，惊讶张嘴\n坐在草地伸手邀请镜头\n玩水龙头，水花飞溅\n顶着复古旅行箱保持平衡\n双手抱胸站在木围栏旁\n坐秋千回头看镜头\n荡秋千张开双臂开心大笑\n从黄色复古汽车探出身体自拍\n对镜头比V\nWink眨眼\n歪头微笑\n鼻子轻轻皱起\n嘟嘴\n咧嘴笑\n露齿笑\n回眸\n看向镜头\n看向远方\n\n镜头语言丰富：\n\n低机位仰拍、广角近距离自拍、35mm纪录片镜头、24mm广角、半身、中景、全身、高机位俯拍、轻微透视畸变、手臂前伸形成景深、前景虚化、自然抓拍。\n\n摄影风格：\n\n真实照片级、电影感、日系胶片色彩、自然肤色、高动态范围、柔和逆光、背景奶油散景、真实毛孔、真实皮肤纹理、自然发丝、轻微风吹头发、浅景深、RAW Photo、Canon EOS R5、85mm、35mm Documentary Photography、Travel Photography、Lifestyle Photography、Editorial Fashion。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/35426.webp"
+  },
+  {
+    "id": "19899",
+    "title": "米色卧室自拍：东亚女性蕾丝吊带，日系生活美学",
+    "prompt": "生成一张高度写实的休闲镜面自拍，画面主体为一位 {argument name=\"subject\" default=\"年轻东亚女性\"} 站在极简风格的米色卧室中，使用智能手机进行竖屏拍摄。她留着深棕色长卷发，身材苗条，为了保护隐私，面部被柔和的方形模糊处理遮挡。她身穿 {argument name=\"top\" default=\"带有蕾丝边和蝴蝶结装饰的白色罗纹吊带背心\"}，外搭一件 {argument name=\"cardigan\" default=\"滑落至单肩的米色粗棒针织开衫\"}，下身穿着 {argument name=\"bottoms\" default=\"浅蓝色高腰毛边牛仔短裤\"}。她的姿态随性且时髦，单肩微露，一只手抬起靠近面部，毛衣袖口遮住部分手掌，呈现出自然社交媒体穿搭照的效果，而非影棚人像。房间采用温暖的中性光线，身后摆放着米色沙发，墙面为素雅的米白色，贴有几张小型照片，边缘可见窄边框黑色全身镜，右侧设有一张玻璃边几，地面铺着柔软的米色地毯。要求比例真实，皮肤质感自然，呈现柔和的室内日光、低饱和度色调，具备日常智能手机拍摄的浅景深效果，并体现地道的非 AI 感日系生活美学。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/19899.webp"
+  },
+  {
+    "id": "17274",
+    "title": "韩国偶像静谧角落，手机轻触，微光瞬间",
+    "prompt": "{argument name=\"aesthetic\" default=\"日系负片美学\"}, 安静的室内角落，柔和的自然光，轻微的过曝高光，低对比度，柔和色调，细腻颗粒感\n\n一位令人惊艳、可爱且美丽动人的 {argument name=\"subject\" default=\"韩国偶像\"} 随意地坐着，手机靠近耳边或松弛地拿在手中，目光游离或轻轻与镜头对视，姿态放松，毫无紧绷感\n\n极简背景，柔和阴影，不完美的构图，微妙的情感模糊感，安静的日常生活，“瞬间之间的瞬间” --2:3",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/17274.webp"
+  },
+  {
+    "id": "22862",
+    "title": "卧室角落随性扎发照",
+    "prompt": "仅使用我上传的人像进行面部特征和发型参考。请根据此参考风格，重新创作一张写实风格的室内随性抓拍照片：人物站在 {argument name=\"setting\" default=\"小卧室/梳妆台角落\"}，背景是摆满护肤品瓶、化妆罐和化妆品的架子。拍摄角度为略微俯视的正面，取景范围从上半身到大腿，人物双臂抬起正在扎头发，头部微微下垂，呈现柔和的侧颜姿态。身穿 {argument name=\"top\" default=\"宽松白色短款 T 恤，带有可爱的简约卡通猫咪图案\"}，搭配 {argument name=\"bottom\" default=\"浅蓝色牛仔短裤\"} 和一条亮粉色腰带。修身休闲夏日穿搭，展现自然的腰身和身体比例，呈现真实的布料褶皱。采用明亮的相机直闪光效果，冷白色室内光，皮肤高光略微过曝，具有手机摄影的真实感，浅景深，营造出个人随拍的氛围。请确保面部与我上传的人像高度一致，保留真实的皮肤纹理、自然的骨骼结构和真实的头发细节，不要进行 AI 塑料感磨皮。不要制作成动漫、玩偶或过度修饰的风格。无水印，无 Logo，无文字。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/22862.webp"
+  },
+  {
+    "id": "31919",
+    "title": "粉红蕾丝内衣少女，手掩口，卧室海报",
+    "prompt": "我反推得出来的：\n\n{\"subject\":{\"description\":\"Young woman in pink lingerie, hand over mouth, bedroom setting\",\"mirror_rules\":\"none\",\"age\":\"early 20s\",\"expression\":{\"eyes\":{\"look\":\"direct\",\"energy\":\"soft\",\"direction\":\"camera\"},\"mouth\":{\"position\":\"covered by hand\",\"energy\":\"subtle\"},\"overall\":\"alluring, quiet\"},\"face\":{\"preserve_original\":true,\"makeup\":\"pale idol style\"},\"hair\":{\"color\":\"black\",\"style\":\"long straight, bangs\",\"effect\":\"messy, tousled\"},\"body\":{\"frame\":\"slender\",\"waist\":\"slim\",\"chest\":\"large\",\"legs\":\"hidden\",\"skin\":{\"visible_areas\":\"neck, shoulders, deep cleavage, arms, stomach\",\"tone\":\"pale\",\"texture\":\"smooth, cold and soft to touch\",\"lighting_effect\":\"dim diffused light, soft shadows\"}},\"pose\":{\"position\":\"leaning forward\",\"base\":\"sitting\",\"overall\":\"hand covering lower face\"},\"clothing\":{\"top\":{\"type\":\"bralette\",\"color\":\"pink\",\"details\":\"sheer lace, ruffles\",\"effect\":\"revealing\"},\"bottom\":{\"type\":\"panties\",\"color\":\"pink\",\"details\":\"lace edge\"}}},\"accessories\":{\"prop\":\"tattoo on left abdomen with crown and diamond\"},\"photography\":{\"camera_style\":\"smartphone front camera\",\"angle\":\"slightly high\",\"shot_type\":\"medium close-up\",\"aspect_ratio\":\"2:3\",\"texture\":\"grainy, low light noise\",\"lighting\":\"dim screen light, ambient dark\",\"depth_of_field\":\"shallow\"},\"background\":{\"setting\":\"bedroom at night\",\"wall_color\":\"off-white\",\"elements\":[\"framed painting\",\"string lights\",\"pink pillow\",\"dark curtains\"],\"atmosphere\":\"intimate\",\"lighting\":\"dark\"},\"the_vibe\":{\"energy\":\"quiet\",\"mood\":\"melancholic\",\"aesthetic\":\"lo-fi night\",\"authenticity\":\"high, amateur selfie\",\"intimacy\":\"high\",\"story\":\"late night thoughts\",\"caption_energy\":\"sleepless\"},\"constraints\":{\"must_keep\":[\"pink lace lingerie\",\"hand over mouth\",\"abdomen tattoo\",\"messy hair\"],\"avoid\":[\"bright lighting\",\"studio look\",\"smiling\"]},\"negative_prompt\":[\"bright\",\"studio\",\"pro camera\",\"perfect lighting\",\"smiling wide\",\"heavy makeup\",\"high saturation\",\"clean background\"],\"prompt\":\"Smartphone selfie, grainy low light noise. Young Asian woman, early 20s, long messy black hair with bangs. Pale skin feeling soft and cool to touch, visible on neck, shoulders, deep cleavage, and stomach. Hand gently covering mouth, soft alluring eyes looking directly at camera, pale idol-style makeup. Wearing pink sheer lace ruffle bralette. Abdomen tattoo with crown and diamond. Dark bedroom background, pink pillow, wall painting, warm string lights, dark curtains. Dim screen lighting, intimate late-night aesthetic, amateur unpolished composition, soft shadows.\"}",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/31919.webp"
+  },
+  {
+    "id": "29227",
+    "title": "竖屏超写实自拍：通勤火车上的日系校服少女",
+    "prompt": "创作一张竖屏超写实时尚肖像，画面主体为一位 {argument name=\"subject\" default=\"年轻女性\"}，她正坐在通勤火车的紫色斑点长椅上，用智能手机进行镜面自拍。画面采用略微仰视的正面全身构图，她坐在火车左侧墙壁旁，右侧是窗户，身后是米色的金属内饰板。她的面部被一部带有绗缝手机壳和多个后置摄像头的黑色智能手机遮挡了一半，手机遮住了她的下半张脸，而她的一双大眼睛正注视着镜子/摄像头。她留着 {argument name=\"hair color and style\" default=\"黑色长卷发，配有柔和的刘海\"}；一只手拿着手机，另一只手轻轻触碰脸颊旁的一缕头发。她身着日系校服风格的服装，包含 6 件清晰可见的主要服饰/配饰：米色开衫、白色翻领衬衫、海军蓝格纹领结、海军蓝格纹百褶裙、黑色过膝袜和黑色乐福鞋。一个大型黑色长方形书包横放在她膝盖上，书包上挂着一个带有银色钥匙扣的小巧圆形粉色挂件。火车座椅呈深紫色，带有斑驳纹理，地板为米色，窗外是柔和模糊的户外景色，光线为自然的日间光，画面真实、随性、柔和，呈现出地道的手机自拍构图，且无任何文字或水印。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/29227.webp"
+  },
+  {
+    "id": "27869",
+    "title": "复古电脑前东亚女沉思人像",
+    "prompt": "一张照片级真实感的生活化人像，主角是一位 {argument name=\"subject\" default=\"年轻东亚女性\"}，正随意地坐在 {argument name=\"workspace\" default=\"复古电脑工作台\"} 前，身处一个 {argument name=\"room\" default=\"温馨的公寓卧室\"} 中。她微微侧身背对书桌，回眸看向镜头，神情沉思而宁静，显得自然且不做作。她留着一头深色长发，几缕发丝自然垂落在脸庞，身穿一件宽松的米色针织毛衣，搭配舒适的白色休闲短裤，营造出温暖简约的氛围。场景设定在深夜一个略显杂乱、灵感源自早期互联网时代的卧室工作区。一台厚重的 CRT 显示器在桌面上投射出柔和的光芒，屏幕上显示着代码界面，周围摆放着经典的米色键盘、有线鼠标、散乱的笔记本、冒着热气的马克杯以及一些个人小物件。背景中可见半掩的房门、木质抽屉柜、随意铺开的床铺、堆叠的书籍和一个简单的模拟挂钟，增添了真实感与生活气息。拍摄效果如同使用便携式卡片机配合直接闪光灯捕捉，光影亲密而怀旧，带有柔和的高光、真实的皮肤质感以及细腻的阴影过渡。柔和的复古色调、微妙的色彩褪色、精致的胶片颗粒感以及细微的瑕疵，营造出一种像是从 2000 年代初发现的旧照片般的质感。浅景深效果使焦点集中在主体上，而房间背景则柔和地虚化。竖构图，电影级取景，自然叙事，舒适的深夜编程氛围，地道的 Y2K 风格氛围。风格关键词：照片级真实感生活人像，抓拍室内摄影，怀旧电脑房，复古互联网美学，2000 年代初卧室，卡片机闪光灯，电影级写实，自然美，编辑摄影，温暖环境氛围，柔和胶片颗粒，复古调色，亲密叙事，高细节，地道 35mm 胶片感。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/27869.webp"
+  },
+  {
+    "id": "16211",
+    "title": "日本少女床榻悠闲时光",
+    "prompt": "{argument name=\"aesthetic\" default=\"柔和梦幻的编辑风美学\"}, 漫射自然光，轻微过曝，柔和高光晕染，低对比度，柔和色调，温和的粉色暖调，细腻颗粒感\n\n{argument name=\"subject\" default=\"年轻日本女性随意躺在床上\"}, 放松的姿势，宽松柔软的衣物，头发略显凌乱，面部清晰可见，柔和且失焦的目光看向镜头\n\n轻薄窗帘，发光氛围，柔和阴影，不完美的构图，{argument name=\"mood\" default=\"梦幻且亲密的氛围\"} --ar 2:3",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/16211.webp"
+  },
+  {
+    "id": "17836",
+    "title": "夜色长发微醺肖像",
+    "prompt": "32K 超高清，夜景，长发飘逸，部分遮住美丽的 {argument name=\"mood\" default=\"忧伤\"} 面庞，微醺感，细腻自然的表情，深色调背景，{argument name=\"lighting\" default=\"柔和发丝轮廓光\"}，清晰的面部细节，流畅优雅的线条，特写肖像，杰作，高级审美，神秘氛围，脸颊泪痕，晶莹泪眼。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/17836.webp"
+  },
+  {
+    "id": "27322",
+    "title": "超现实人偶少女，微风轻抚，日系夏日美学",
+    "prompt": "一位超现实的人偶般年轻女性，拥有 {argument name=\"hair\" default=\"及腰长发\"}，以写实的抓拍风格呈现，散发着柔和的日常魅力。她看起来既羞涩又与镜头有着微妙的互动，轻柔地感受着微风，发丝在脸庞周围自然飘动。空灵的美感，拥有如瓷器般清透的肌肤、精致的鹅蛋脸、尖下巴和白皙的肤色。采用随性的抓拍风格，略微倾斜的构图、低角度视角以及超广角镜头，营造出动态的视觉效果。{argument name=\"colors\" default=\"柔和的白色调混合细腻的银色光泽\"}，电影感的侧光勾勒出她的轮廓，半透明的漏光效果与梦幻的叠层营造出怀旧的氛围。灵感源自 {argument name=\"aesthetic\" default=\"日系夏日美学\"}，融入了斑驳的树影、轻微的动态模糊、柔和的颗粒感、褪色的对比度、冷靛色调、过期胶片色彩、低饱和度、自然妆容、细腻的服饰纹理，以及充满艺术感和表现力的梦幻电影质感。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/27322.webp"
+  },
+  {
+    "id": "32122",
+    "title": "日本长发少女街拍，阳光墙面侧影",
+    "prompt": "Beautiful young Japanese girl with long silky black hair and soft wispy bangs, large expressive dark eyes, fair glowing skin, delicate facial features, natural pink lips, subtle blush, and a calm innocent expression. Wearing a fitted black t-shirt and a red backpack over one shoulder. Standing outdoors beside a warm beige wall with green leaves casting soft shadows. Bright midday sunlight creating natural highlights on her hair and face, gentle breeze moving loose strands of hair, casual school-day aesthetic, Korean/Japanese street photography vibe, realistic skin texture, soft natural makeup, candid portrait, photorealistic, ultra-detailed, DSLR quality, shallow depth of field, clean composition, vibrant natural colors, youthful and dreamy atmosphere, 85mm lens, high-resolution editorial portrait, 8K.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32122.webp"
+  },
+  {
+    "id": "28096",
+    "title": "超写实女性肖像，眨眼指向鼻梁",
+    "prompt": "超写实肖像，主角是一位美丽的年轻女性，留着 {argument name=\"hair style\" default=\"低位编发的深红色长发\"}，柔和的碎刘海修饰脸型，白皙的瓷肌，精致的五官，自然的哑光妆容，淡粉色嘴唇，精致的眼线。她穿着 {argument name=\"outfit\" default=\"浅米色衬衫搭配酒红色领带\"}，灵感源自现代日系职场穿搭。她 {argument name=\"expression\" default=\"单眼眨眼，食指轻轻指向鼻梁\"}，表情沉稳自信且略带俏皮。柔和的摄影棚灯光，干净的浅灰色背景，浅景深，真实的皮肤纹理，细腻的发丝，高端杂志摄影，极简构图，电影级调色，超清晰对焦，照片级真实感，高端时尚肖像，4K，杰作。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28096.webp"
+  },
+  {
+    "id": "28911",
+    "title": "日式巷弄光影人像",
+    "prompt": "主题：{argument name=\"theme\" default=\"指尖拨开阴影\"} 主体：竖构图 2:3 照片。一位年轻女性站在一处排列着老式木质店铺的日式巷弄中，位置略微偏右。画面取景从头顶到大腿附近，人物占据约 55% 的画幅。背景强调一面深色墙壁，强烈的阳光从右上角斜射而入。人物/表情：浅象牙米色皮肤，肤色自然，质感细腻。淡玫瑰色腮红，香槟米色与粉棕色眼妆，长而纤细的睫毛，自然的卧蚕，柔和的浅色眉毛，以及清透的粉米色嘴唇。她的表情 {argument name=\"expression\" default=\"安静且略带沉思\"}，脸部微微向左转，目光望向远方。眼中带有细小的眼神光。服装/姿势：{argument name=\"clothing\" default=\"一件轻薄的白色无袖衬衫\"}。采用柔软棉质面料的清凉夏装，带有细密的褶皱和精致的蕾丝，自然地露出肩膀和锁骨。下身搭配浅蓝色碎花高腰伞裙。她的右手抬起至太阳穴，指尖轻轻梳理着头发。右肘向外弯曲，左臂自然垂在身侧。重心略微偏移至一条腿上，双肩放松。背景/光影：一条带有昭和时代遗风的老式木质商业街。褪色的木板、剥落的纸张、旧招牌以及模糊不清的日式海报。前景和左侧有深邃的阴影；来自右上方的硬质暖光照射在她的脸部、肩膀、胸部和右臂上。光线形成一个巨大的对角三角形，在她身后和左下方投下浓重的阴影。木墙反射出的柔和棕色光线映照在她的皮肤上。构图/相机：近乎平视视角，略低于胸部。50mm 等效焦距，距离主体约 2.5 米。她位于画面中心偏右位置，在顶部和左侧留出大面积的暗部空间。一条对角线将右上方的明亮墙面与左侧的黑色阴影隔开。焦点精准对准脸部和右手，背景轻微虚化，同时保持木材和纸张的纹理清晰可辨。纹理/风格：一张写实的日系时尚人像。自然的皮肤质感，可见单根发丝，带有奶茶灰棕色的细挑染，轻薄的透视刘海，脸周层次感，中长发垂至肩部。发尾向内自然卷曲，几缕散落的发丝捕捉着光线。色调基于低饱和度的棕色、象牙色和浅蓝色，带有柔和的胶片颗粒感和深邃的黑色。负面提示词：不自然的脸部，不自然的目光，多余的手指，缺失的手指，折断的手腕或手肘，头发与手指融合，衣服过于透明，悬浮，不自然的重力，错误的透视，与光源不一致的阴影，可读文字，乱码，Logo，水印，过度磨皮，塑料感皮肤。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28911.webp"
+  },
+  {
+    "id": "22514",
+    "title": "韩国女性课桌旁肖像",
+    "prompt": "一张超写实的肖像，描绘了一位美丽的 {argument name=\"subject\" default=\"韩国女性\"} 站在课桌旁，正安静地收拾东西——双臂环抱着一本书，头转向窗外，在离开前最后一次凝视着教室。她并没有看向特定的事物，眼神中流露出一种正在铭记这个房间的神情。摄像机位于中景位置，拍摄她从大腿中部以上的画面，构图位于窗光与教室之间。\n她穿着一件 {argument name=\"shirt\" default=\"柔和的鼠尾草绿亚麻衬衫\"}，松松地塞进 {argument name=\"trousers\" default=\"高腰深铁锈棕色阔腿裤\"} 里，系着一条简单的棕色编织腰带。穿着棕褐色麂皮踝靴。桌上放着一个半装满东西的大号磨损皮革托特包，手柄上系着一条围巾。锁骨处戴着细细的叠戴金链。深棕色长发披肩，呈现自然的微卷，中分发型。\n午后的黄金光线呈现出日落时分深邃的琥珀色质感——温暖而略带忧郁，一天中最长的阴影横跨过一排排空荡的课桌。她望向的窗户在安静的教室中形成了一个燃烧的琥珀色矩形。她的鼠尾草绿亚麻衬衫在不同方向捕捉着温暖的光线——一侧是清冷的阴影，另一侧是温暖的琥珀色。\n35mm 模拟胶片颗粒，Kodak Portra 400 —— 鼠尾草绿与铁锈棕在和谐的 Portra 大地色调中交融，完美呈现出黄金时刻末尾的忧郁色彩。超写实的亚麻纹理，皮革包的磨损细节。浅景深。氛围：某种未名事物的终结，时光在无声中流逝，这是该系列中最安静却最动人的构图。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/22514.webp"
+  },
+  {
+    "id": "28470",
+    "title": "夜拍手机自拍：东亚美女漫步光影",
+    "prompt": "由手机在夜间拍摄的超逼真手机自拍，看起来就像是用 iPhone 或手机摄像头真实捕捉的，而非单反相机。一位美丽的 {argument name=\"subject\" default=\"年轻东亚女性\"}，留着深棕色长发，在微风中自然飘动，有着白皙如瓷的肌肤、明亮动人的棕色大眼睛、清透自然的妆容、淡淡的腮红和水润的粉色嘴唇，正对着镜头嘟嘴卖萌。身穿 {argument name=\"outfit\" default=\"修身灰色吊带背心\"}，一手随意拿着手机，走在夜间的 {argument name=\"location\" default=\"安静的林荫城市人行道\"} 上。温暖的街灯照亮了她的脸庞，投下柔和的阴影，背景是停放的车辆、绿树和空旷的街道。带有轻微的手持运动模糊，自然的手机 HDR 效果，真实的皮肤纹理，逼真的发丝细节，轻微的数码噪点，前置摄像头视角，随性的生活方式美学，休闲的深夜漫步，Instagram 风格自拍，高细节，照片级真实感，看起来就像未经修饰的手机照片，而非 AI 或摄影棚作品。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28470.webp"
+  },
+  {
+    "id": "14673",
+    "title": "阴天海边抓拍：女性回望，忧郁悬崖公路",
+    "prompt": "一张电影感十足的抓拍照片，画面中一位 {argument name=\"person\" default=\"年轻女性\"} 站在阴天湿漉漉的沿海路边停车区。视角从后方及侧后方拍摄，她正回头看向镜头。她留着深色凌乱的头发，扎成松散的发髻，发丝被风吹乱，面部轮廓柔和且模糊。她身穿两件可见的衣物：一件磨损的棕褐色帆布夹克和一条中蓝色牛仔裤。她姿态放松，一只手放在口袋附近或口袋里。背景是忧郁的悬崖公路观景台，左侧是深色的岩石山脉，右侧是延伸至远方的灰白色大海，天空阴沉且泛白。画面右侧边缘包含 1 辆停放的浅色 80 年代末或 90 年代初轿车，车尾朝向观众，观景台附近有 1 个大型岩石护栏。沥青路面深暗潮湿，带有模糊的停车线，暗示着刚下过雨。采用自然光，色调柔和偏冷，带有轻微的胶片颗粒感、柔焦效果、淡淡的薄雾，呈现出怀旧的 35mm 公路旅行摄影美学。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/14673.webp"
+  },
+  {
+    "id": "32043",
+    "title": "东亚女俯拍听歌，耳机白背心橙椅",
+    "prompt": "生成 9张独立竖版图片，每张单独完整输出，不是九宫格、不是拼图、不是合并在一张图里。建议比例 4:5，高清写实。\n\n严格保留参考人物的五官特征、脸型、眼睛、鼻子、嘴唇、自然肤色和辨识度。发型统一改成蓬松自然的长款大波浪，带少量碎发和空气刘海，头发具有真实重量感，不贴头皮。\n\n整体延续参考图的风格：\n\n年轻成年东亚女性，白色头戴式耳机，酒红色与白色拼接运动背心，浅灰色短裙搭配白色荷叶边，白色及膝袜，浅灰紫色厚底运动鞋，银灰色运动手提包。橙黄色复古地铁站、候车长椅、站台地面、移动列车窗景，明亮直闪摄影，鱼眼广角、俯拍、自拍、抓拍和杂志拼贴视觉，青春、鲜活、有生命力。\n\n9张图片分别设计不同构图：\n\n俯拍视角，人物坐在地面音乐播放器界面中，躺在橙色座椅旁自拍，轻轻眨眼\n鱼眼广角全身照，手提包自然摆动\n举起手机自拍，画面加入缩小版人物趣味互动\n坐在橙色长椅上双手举高，窗外列车形成动态模糊\n身体前倾，单手扶耳机，认真聆听\n两部手机前景取景，形成画中画摄影效果\n原创系统分享弹窗与人物互动，避免直接复制真实品牌界面\n坐在站台地面托脸发呆，周围加入音符与星星涂鸦\n\n每张人物表情和眼神必须不同，包括自然微笑、眨眼、侧目、认真聆听、放空、好奇、开心、俏皮和轻微发呆。避免每张都直视镜头，动作不能重复。\n\n加入少量具有生命力的英文排版作为点缀，例如：\n\nPLAY THE DAY\nGOOD ENERGY\nSTAY CURIOUS\nBRIGHT SPIRIT\nSUMMER GLOW\nLIVING LIGHT\nCAPTURE JOY\nGOOD VIBES\nLIVE IN THE MOMENT\n\n英文采用手写涂鸦、简洁无衬线字体或轻盈杂志排版，配少量星星、音符、弧线和小太阳元素。文字不要遮挡人物面部，不要每张使用相同位置和排版。\n\n人物表情自然灵动，面部肌肉放松，真实皮肤纹理，五官不能僵硬，不要过度磨皮。身体比例正常，四肢与手指结构正确，避免头大身小、腿部扭曲、眼神空洞、诡异笑容、重复人物、错误文字和多余肢体。\n\n不添加水印，不复制参考图片中的账号、品牌标志和电影海报，背景文字与界面全部使用原创设计。整体安全健康，不涉及色情、暴力、诈骗或危险行为。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32043.webp"
+  },
+  {
+    "id": "37134",
+    "title": "现代商场东亚美女写真，微笑摆拍",
+    "prompt": "A candid photograph of a beautiful young East Asian woman in her early 20s standing in a bright modern shopping mall, facing the camera with a soft, warm smile. She has very long, silver-lavender hair with side-swept bangs partially covering her right eye, the light-toned hair flowing down past her waist. Fair porcelain skin, delicate features -- light-colored eyes, glossy pink lips curved in a gentle smile, a faint blush on her cheeks. Small stud earrings and a thin silver necklace with a small pearl pendant. She has an attractive figure -- she wears a fitted pale-pink halter-neck ribbed crop top that leaves her shoulders and back bare, showing her toned midriff, paired with white high-waisted denim shorts. A sheer white long-sleeve cardigan is draped off her shoulders and around her arms. A cream-colored crossbody handbag hangs at her side. Both hands rest relaxed and empty at her sides. She stands with a natural, easy posture facing the camera. The background is a clean, bright upscale shopping mall -- polished reflective white tile floors, a glowing storefront window on the right with mannequins and displays behind glass, warm ambient lighting, blurred shoppers walking in the distance on the left. Bright, even indoor mall lighting with a soft warm tone. Shot from slightly above at a natural standing distance, vertical framing from mid-thigh up, shallow depth of field, natural skin texture, the clean bright feel of a candid photo taken while shopping. 3:4",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37134.webp"
+  },
+  {
+    "id": "35276",
+    "title": "时尚少女咖啡馆外摆拍",
+    "prompt": "A stylish young woman standing outside a charming minimalist espresso café, wearing an oversized hot pink button-up shirt over a black crop top and a black pleated mini skirt. Her dark hair is styled in a soft messy bun with loose face-framing strands, complemented by delicate layered necklaces, subtle earrings, and natural glowing makeup. She carries a glossy black leather shoulder bag with a silver chain strap and poses elegantly with her hands gently clasped. Behind her is a cream-colored café entrance with an \"Espresso Bar\" sign, warm vintage wall lamp, wooden table with coffee cups, and clean European-inspired architecture. Soft overcast daylight creates flattering, diffused lighting with warm neutral tones. Luxury fashion editorial photography, candid street style, ultra-realistic, DSLR quality, 85mm lens, f/1.8, shallow depth of field, soft bokeh, highly detailed fabric textures, natural skin tones, cinematic color grading, premium lifestyle aesthetic, photorealistic, 8K.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/35276.webp"
+  },
+  {
+    "id": "32578",
+    "title": "室内窗光人像摄影，东亚少女，慵懒穿搭",
+    "prompt": "9:16, photorealistic close-up indoor portrait, soft natural window light, pale aqua wall background, low-contrast pastel color grading, gentle shadows, clean fresh lifestyle photography.\r\n\r\nYoung adult East Asian woman, long fluffy black wavy hair, loose messy strands across her face and lips, delicate doll-like face, large clear dark eyes, fair luminous skin, peach blush on cheeks and nose, glossy peach pouty lips, subtle natural makeup.\r\n\r\nShe sits casually on the floor with knees raised in the foreground, wearing a white ribbed sleeveless tank top and loose gray-green pants. Both hands lifted near her face, playful cute pout expression, looking directly at the camera, intimate candid mood, soft focus, realistic skin texture, shallow depth of field.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32578.webp"
+  },
+  {
+    "id": "33628",
+    "title": "夜晚暖光咖啡馆青年女性半身肖像",
+    "prompt": "A realistic low-light smartphone restaurant portrait of a young adult woman sitting inside a warm cafe or restaurant at night. Use a close half-body composition, close to a 4:5 or slightly square-cropped phone photo ratio. The camera is around chest-to-face height, shooting from close range at nearly eye level or slightly above. Her face, shoulders, neck, hand, and upper body fill most of the frame. Do not make it a mirror selfie, do not add a phone covering her face, and do not turn it into a bright studio portrait.\r\n\r\nShe faces the camera with a slight body turn, holding a metal fork vertically near her chin and lips, as if she paused during dinner while talking or before taking another bite. Her eyes look toward the camera with a calm, soft gaze and a slight sense of curiosity or pause. Her lips are slightly parted or naturally relaxed, with no exaggerated smile. The moment should feel like someone sitting across the table casually took the photo, natural but lightly posed.\r\n\r\nShe has deep black-brown to natural black hair, loosely tied up or half-up, with natural volume at the crown and loose face-framing strands on both sides. The hair has a soft dark sheen under warm low light, with slightly blurred edges. Loose strands rest near the cheeks and neck, adding casual restaurant realism. Preserve her soft oval face, delicate features, large eyes, natural nose bridge, and gentle lip shape. Makeup follows a warm East Asian-inspired restaurant selfie style: translucent base, natural straight brows, thin eyeliner, soft under-eye detail, light pink blush, and rose-pink or muted bean-pink lips. Keep it low-contrast, clean, and soft, without heavy makeup or commercial retouching.\r\n\r\nShe wears a white thin-strap camisole top with lace trim, a small bow at the neckline, and tiny floral or dotted details, layered with a warm cream or ivory loose knit cardigan. The cardigan has visible vertical or open-knit texture and slips slightly off the shoulder, revealing the thin strap. The fabric should feel soft, warm, and textured; the cardigan shows fuzzy knit detail under warm light, while the camisole looks lighter and more delicate.\r\n\r\nVisible skin includes the face, neck, collarbone area, upper shoulders, a small upper-chest edge, hands, and wrists. Waist, abdomen, back, hips, and legs are not visible or covered by clothing. Her skin tone is light warm ivory to soft beige-apricot, appearing creamy and warm under yellow restaurant lighting. The skin on the face, shoulders, neck, and collarbone should look delicate, soft, and slightly translucent, feeling warm, clean, and lightly moisturized to the touch. Keep subtle low-light tonal shifts, soft pores, and natural shadows; avoid excessive smoothing or plastic skin.\r\n\r\nThe background is a nighttime restaurant, cafe, or indoor dining space decorated with plants. Include dense dark green indoor plants, warm yellow background lights, wooden partitions or window-like frames, softly blurred restaurant seating, dark wall surfaces, and subtle woven chair texture. The main light comes from warm yellow restaurant ceiling lamps and background lights, scattering from above and slightly behind, with weak environmental bounce from the front. It creates soft highlights on the forehead, nose bridge, cheeks, collarbone, and shoulders. Plants and dark background areas absorb some of the light, creating warm shadows around the skin edges. Background lamps filtered through plant leaves form soft yellow light spots and irregular leaf shadows.\r\n\r\nKeep a low-light smartphone texture: soft edges, mild shadow noise, warm film-like grain, subtle haze, and slight compression. The face, hand, and fork are relatively clear, while background plants and warm lights are softly blurred. The overall mood is gentle, quiet, intimate, and warmly hazy, like she had been sitting in the restaurant for a while, holding a fork, pausing mid-conversation, and looking up at the photographer just as the photo was taken.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/33628.webp"
+  },
+  {
+    "id": "14416",
+    "title": "古镇咖啡桌前独坐女性纪实照",
+    "prompt": "一张充满电影质感的纪实生活照，画面中一位 {argument name=\"subject\" default=\"年轻女性\"} 独自坐在欧洲古镇狭窄鹅卵石街道旁一张斑驳的小型金属咖啡桌前。她留着齐肩的 {argument name=\"hair color\" default=\"中棕色\"} 波浪卷发，戴着小巧的金色圆环耳环，身穿柔软的米色针织毛衣和宽松的蓝色牛仔裤。她翘着腿坐着，一只手拿着印花陶瓷咖啡杯，另一只手轻轻触碰着桌上摊开的平装书书页。桌子左侧放着一部智能手机。背景是带有木质百叶窗的温暖石砌建筑、店门外摆放的绿植，以及一块写着 {argument name=\"cafe sign\" default=\"CAFÉ LUNA\"} 的悬挂招牌。远处有几位行人，背景呈现出柔和的虚化效果。采用平视视角拍摄，浅景深，自然金色的晨光，柔和的焦外成像，真实细腻的皮肤与织物纹理，温暖的中性色调，亲密的旅行编辑摄影风格，竖构图。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/14416.webp"
+  },
+  {
+    "id": "26253",
+    "title": "咖啡馆窗边女性工作瞬间",
+    "prompt": "一张超写实的抓拍生活方式照片，展现了一位迷人的年轻女性独自坐在温馨现代咖啡馆里，靠窗的木桌旁。{argument name=\"subject\" default=\"她穿着一件袖口卷起的白色宽松衬衫，长波浪卷发自然地垂在肩上，化着淡妆，展现出柔和的自然美，专注地操作着一台轻薄笔记本电脑\"}。桌上放着一杯黑咖啡、手写笔记、智能手机和散乱的工作文件。温暖的晨光透过咖啡馆窗户洒入，营造出柔和的高光和电影般的阴影。背景包含 {argument name=\"background details\" default=\"模糊的咖啡师、咖啡机、木质内饰以及虚化处理的顾客\"}。采用略微俯视的角度拍摄，仿佛是从另一张桌子随意捕捉到的画面。真实的生产力氛围，创意自由职业者气息，数字游民美学，真实的皮肤纹理，自然的瑕疵，浅景深，柔和的胶片颗粒感，高端生活方式摄影，Leica Q3 摄影风格，温暖的泥土色调，高度细节，照片级真实感，适合 Instagram 的质感，抓拍瞬间，无 AI 感，9:16 竖构图。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/26253.webp"
+  },
+  {
+    "id": "29332",
+    "title": "东亚女性半脸特写，微笑情感肖像",
+    "prompt": "创作一张逼真的情感特写肖像，主角为 {argument name=\"character description\" default=\"一位留着黑色长发、妆容自然、皮肤纹理真实、几缕发丝散落在脸颊上的年轻东亚女性\"}。采用 9:16 竖构图，极度紧凑的剪裁：仅右半边脸清晰可见，一只富有表现力的棕色眼睛位于画面中心偏右位置，部分鼻子和柔和的微笑嘴唇位于右下边缘附近。她的手置于前景，非常靠近镜头，手心向外，手指张开，形成一个大而柔和的模糊框架，覆盖了图像左侧和底部的绝大部分；由于浅景深效果，手部必须处于高度失焦状态。保持亲密的拍摄角度，略高于视线水平，仿佛观众正近距离注视着她。氛围为 {argument name=\"emotion\" default=\"温暖的幸福感和淡淡的微笑\"}，仅通过眼睛、放松的脸颊和细腻的嘴部表情传达，切勿夸张。光线柔和、自然且具有电影感，带有温暖的米色阴影，眼睛中有柔和的高光，皮肤毛孔真实，睫毛纤细，无塑料感磨皮。头发应为深色，略显凌乱，有几缕发丝穿过额头和脸颊。背景为抽象且模糊的中性棕灰色。在左上方添加优雅的小型编辑风格文字：大号且字间距较宽的衬线字体单词 {argument name=\"headline text\" default=\"SMILE\"}，下方配以极小的细体副标题 {argument name=\"subtitle text\" default=\"Happiness looks gorgeous on you\"}。极简杂志封面美学，色彩柔和，写实摄影，浅景深，85mm 人像镜头质感，无水印，无多余人物，无扭曲手指，无诡异眼神。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/29332.webp"
+  },
+  {
+    "id": "14145",
+    "title": "复古胶片摄影：亚洲长发少女抓拍",
+    "prompt": "一张复古 35mm 胶片摄影照片，主角是 {argument name=\"subject description\" default=\"一位年轻亚洲女性\"}，留着 {argument name=\"hair style\" default=\"深色长卷发和空气刘海\"}。她穿着 {argument name=\"clothing\" default=\"白色罗纹背心和一件从单肩滑落的宽松米色针织开衫\"}，并佩戴着一条精致的银色项链。她化着淡妆，涂着粉色腮红和亮面唇釉，双唇微张，直视镜头。光线为生硬的机顶直闪，营造出一种随性、业余的抓拍美感。背景是 {argument name=\"setting\" default=\"一个光线昏暗、略显杂乱的房间，桌上有衣物，还有一个木质架子\"}。画面呈现出厚重的胶片颗粒感、略微柔和的色彩，以及怀旧且高度写实的摄影质感。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/14145.webp"
+  },
+  {
+    "id": "32110",
+    "title": "现代家居门廊，少女抚摸灰白猫，温馨日常瞬间",
+    "prompt": "Prompt\nA candid mobile photo of a young East Asian woman sitting at the doorway of a modern home, gently petting a gray-and-white tabby cat. She has short messy black hair, soft natural makeup, and a calm expression with eyes slightly closed. Wearing an oversized cream button-up shirt paired with loose full-length beige pants, barefoot on a wooden deck floor. A second person's hand is playfully touching her hair from above. Cozy home entrance with dark sliding doors in the background, warm natural daylight, authentic everyday atmosphere. Captured with an iPhone camera, casual smartphone snapshot aesthetic, unposed moment, realistic skin texture, slight grain, natural lighting, soft shadows, documentary style photography, ultra-realistic, RAW mobile photo quality, shallow depth of field, 3:4 vertical composition.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32110.webp"
+  },
+  {
+    "id": "23196",
+    "title": "日本少女肖像，雨窗旁沉思",
+    "prompt": "电影感黑白肖像，主角是一位美丽的 {argument name=\"nationality\" default=\"日本\"} 女性，年龄 {argument name=\"age\" default=\"20\"} 岁，身材优雅精致。她站在宅邸的落地雨窗旁，身穿一件 {argument name=\"clothing\" default=\"剪裁合身、略微潮湿的白色衬衫\"}。忧郁的氛围光，玻璃上的雨滴模糊了背景，充满叙事感，专业级调色。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/23196.webp"
+  },
+  {
+    "id": "30833",
+    "title": "雨后窗边沉思影，冷蓝暖金交错映",
+    "prompt": "上传人像作为面部参考，生成雨后窗边的电影感人像。人物低头沉思，黑色松散盘发，保留自然神态与动作，穿优雅黑色轻薄吊带长裙，微透但不暴露。隔着带雨滴的玻璃拍摄，冷蓝背景与暖金色光影交错，浅景深、朦胧倒影、复古胶片质感。加入少量极简英文排版，画面自然高级，9:16竖图。\n\n避免：脸部变形、动作僵硬、过度磨皮、低俗性感、文字过多、手机界面、水印。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/30833.webp"
+  },
+  {
+    "id": "21299",
+    "title": "东亚少女走廊侧影摄影",
+    "prompt": "一张中景真实生活摄影作品，捕捉自然的抓拍瞬间，画面中是一位 {argument name=\"subject\" default=\"东亚年轻女性\"} 站在长室内走廊的拐角处。85mm 镜头，腰部以上构图，浅景深。身后的走廊向远处延伸，呈现出柔和的纵深感——一侧是木质镶板，另一侧是白色灰泥墙，午后的光线从远端隐约透入。\n东亚年轻女性，20 岁出头。杏仁眼，眼角细长，目光略微侧向走廊深处。鼻梁挺直秀气。肤色白皙偏米色，在走廊的静谧中显得沉稳。在定向光线下可见皮肤的次表面散射，颧骨和鼻梁上有细微的镜面高光，隐约可见细腻的粉底质感。\n她身着一件 {argument name=\"attire\" default=\"炭灰色丝绸旗袍，配有金色凤凰刺绣\"} ——金线色泽沉稳内敛，更像陈年漆器而非崭新的镀金。立领，短袖，修身剪裁。她漫不经心地站在拐角处，一侧肩膀靠近墙壁，目光顺着走廊延伸，仿佛在倾听。走廊里空无一物——没有艺术品，没有家具，只有墙壁的纹理和长长的地板延伸感。两三缕发丝因微弱的气流而散落，呈现出自然的非刻意瑕疵，而非几何对称。\n漫射的自然光从走廊远端射入，照亮了她脸部近侧和旗袍的左肩，其余部分则隐没在柔和的阴影中。炭灰色丝绸以一种静谧的质感吸收了微光。氛围：从一个房间过渡到下一个房间的停顿。阴影区域带有微妙的 {argument name=\"film style\" default=\"ISO 400 胶片颗粒感\"}，呈现出摄影噪点质感，而非 CG 渲染的平滑感。纵横比 9:16。无水印，无文字覆盖，非卡通，非数字绘画，非插画，非动漫。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/21299.webp"
+  },
+  {
+    "id": "23126",
+    "title": "苗条韩女电梯镜面自拍",
+    "prompt": "{\n  \"objective\": \"生成一张由 {argument name=\"subject\" default=\"极具美感的苗条韩国女性\"} 在电梯内拍摄的写实风格智能手机镜面自拍，呈现自然、随意的审美效果。\",\n\n  \"scene\": {\n    \"location\": \"{argument name=\"location\" default=\"现代金属质感电梯内部\"}\",\n    \"environment_details\": [\n      \"不锈钢反光墙面\",\n      \"可见带有发光楼层指示器的电梯控制面板\",\n      \"金属表面上细微的反射和指纹\",\n      \"紧凑的封闭式垂直构图\"\n    ]\n  },\n\n  \"subject\": {\n    \"description\": \"极具美感的苗条韩国女性\",\n    \"body_type\": \"苗条，比例优雅\",\n    \"hair\": \"长直深色秀发，略显凌乱\",\n    \"skin\": \"自然的皮肤纹理，非过度磨皮\",\n    \"expression\": \"柔和自信的表情，放松且略带严肃\",\n    \"pose\": \"手持智能手机进行镜面自拍，一只手撩起或轻触头发\"\n  },\n\n  \"outfit\": {\n    \"top\": \"{argument name=\"outfit\" default=\"低胸修身白色上衣\"}\",\n    \"outerwear\": \"浅灰色拉链连帽衫，随意敞开穿着\",\n    \"bottom\": \"浅蓝色高腰牛仔裤\",\n    \"accessories\": [\n      \"挂在脖子上的黑色头戴式耳机\",\n      \"极简风格首饰\",\n      \"休闲单肩包\"\n    ]\n  },\n\n  \"camera_style\": {\n    \"type\": \"智能手机前置摄像头\",\n    \"aesthetic\": \"随意、略带颗粒感、真实\",\n    \"quality\": \"较低分辨率，细微噪点，无过度后期处理\",\n    \"framing\": \"垂直 3:4 比例，全身或大腿中部以上构图\",\n    \"angle\": \"略微倾斜的自然自拍角度\"\n  },\n\n  \"lighting\": {\n    \"type\": \"柔和的室内电梯荧光灯\",\n    \"effect\": \"均匀的光照，带有轻微的金属反射，无戏剧性阴影\"\n  },\n\n  \"mood\": \"日常休闲时刻，毫不费力的美感，都市生活方式\",\n\n  \"negative_prompt\": [\n    \"影棚灯光\",\n    \"过度平滑的皮肤\",\n    \"高级时尚摄影\",\n    \"奇幻元素\",\n    \"不切实际的比例\",\n    \"多余的肢体\",\n    \"厚重的滤镜\"\n  ]\n}",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/23126.webp"
+  },
+  {
+    "id": "17268",
+    "title": "棕色卷发女性，手持玫瑰，黄金路砖光影人像",
+    "prompt": "一张高角度、俯视视角的电影感人像，主角是 {argument name=\"subject\" default=\"一位留着棕色波浪卷发的年轻女性\"}，她正抬头直视镜头，表情柔和而深情。她手中拿着 {argument name=\"accessory\" default=\"一束深红色的玫瑰花\"}，花束用牛皮纸包裹。她身穿一件简约的黑色长袖上衣，背着一个黄色斜挎包。场景设定在黄金时刻的砖石小路上，柔和朦胧的阳光从背景中透出，营造出梦幻般的光晕。摄影风格采用浅景深效果，带有浓重的胶片颗粒感以及 {argument name=\"color palette\" default=\"复古怀旧的色调\"}。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/17268.webp"
+  },
+  {
+    "id": "28990",
+    "title": "手机随意拍自然照，真实人脸比例",
+    "prompt": "使其看起来像“{argument name=\"photography vibe\" default=\"由朋友用智能手机随意拍摄的自然照片\"}”。“{argument name=\"facial balance\" default=\"优先考虑真实人物的自然面部比例，避免过度缩小脸部或放大眼睛”}”。“{argument name=\"composition\" default=\"不要过度安排构图；将其制作成一张在角度和留白上略有不规则的快照”}”。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28990.webp"
+  },
+  {
+    "id": "36899",
+    "title": "夜幕下台湾老街模糊素模，红灯笼映照烟熏美学",
+    "prompt": "Blurry amateur Asian super model in the middle of Taiwan old street at night full of red lanterns lights. Cigarette aesthetics. Warm colors. Pinterest vibes.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/36899.webp"
+  },
+  {
+    "id": "29211",
+    "title": "时尚人像：沙发侧坐，深蓝运动装",
+    "prompt": "电影感超写实时尚人像。一位留着蓬松长发的年轻女性（{argument name=\"hair color\" default=\"黑色长发\"}），斜倚在宁静现代室内的一张大型哑光黑色皮质转角沙发上。位于画面中右侧，沙发在画面下半部分大面积延伸。平滑白皙的皮肤，精致的五官，杏仁状的深色眼睛，柔和的眉形，淡淡的猫眼眼线，自然的玫瑰红唇色，妆容清透。冷静、疏离、沉思的表情——头部转向画面右侧，视线看向画外；躯干微微向观众倾斜。手臂与配饰：左臂随意搭在左侧升起的靠背上——手肘弯曲，手腕放松，手指自然地垂在深色皮革上。手腕上佩戴着 {argument name=\"accessory\" default=\"深蓝色串珠手链\"}，几枚精致的戒指，一条小吊坠项链，以及细小精致的耳环。右手放松地置于臀部和大腿上方，部分被姿势遮挡。服装：{argument name=\"top\" default=\"一件超大款深海军蓝美式橄榄球运动衫\"}——带有微妙的同色系图案。胸部上方有一个白色的小型弧形运动品牌标志。中央垂直装饰性几何面板：交织的红色、微妙的蓝色和浅灰色缝线，形成拉长的菱形和十字准线图案。运动衫自然垂坠，呈现出逼真的褶皱、织物纹理和略显宽松的袖子。运动衫下方隐约可见黑色修身短裤。腿部与鞋履：优雅的人像姿势——一只膝盖在画面中右侧显著抬起，另一条腿交叉在下方，向右下方对角线延伸。逼真的人体比例，自然的皮肤纹理，精致的膝盖和脚踝轮廓，腿部有柔和的高光。极简主义黑色露趾穆勒凉鞋——细带，低细跟。一只鞋在画面中下部清晰可见；伸出的脚向右下方延伸。沙发：大型、低矮、现代风格——光滑的炭黑色皮革，大靠垫，圆润的软包扶手，可见的接缝，带有轻微的冷色调反光。身体下方的靠垫有轻微的凹陷感。前景中宽阔的沙发座营造出深度和私密的氛围。沙发和伸出的脚下方：深炭灰色瓷砖地面，带有微妙的线性缝隙和略带纹理的哑光饰面。背景：上半部分是大面积的窗户——落地透明白色薄纱窗帘，呈柔和的垂直褶皱垂下，底部略显褶皱且不平整。明亮的阴天日光透过窗户，营造出淡蓝灰色的光晕。窗外景色高度模糊且失焦——暗示着远处的城市建筑或模糊的冬季景观。一道深色的石质或木质窗台在沙发后方水平延伸。色调与光影：冷色调、低饱和度的蓝灰色——深黑色、海军蓝调、浅肤色高光，以及运动衫中克制的红色点缀。来自窗户上方和后方的柔和漫射定向光——透过发丝形成柔和的轮廓光，面部、肩部和腿部有细腻的照明。沙发和前景下方有深邃但细节丰富的阴影。情绪化、奢华、宁静的氛围；非商业化的明亮风格。相机：略微高角度拍摄，全画幅 50mm 镜头，浅至中等景深——女性和附近的沙发细节清晰锐利，窗帘和外部背景柔和模糊。逼真的皮肤，单根发丝，准确的手脚，真实的织物褶皱，纯正的皮革纹理，优雅的人像构图，高对比度，丰富的色调层次，精致的电影写实感，带有轻微的胶片颗粒感。负面提示：无强闪光，无夸张的魅力修图，无文字，无水印，无额外人物，无畸形肢体，无重复手指，无畸形鞋履，无杂乱元素。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/29211.webp"
+  },
+  {
+    "id": "32081",
+    "title": "日本美女金晖摩托自拍，街头风景",
+    "prompt": "{\n\"prompt\": \"Ultra-realistic smartphone selfie of a beautiful young Japanese woman sitting on a glossy lime-green sport motorcycle parked on a quiet residential street during golden hour. She has smooth fair skin, soft natural facial features, straight light brown shoulder-length hair gently flowing in the breeze, minimal Japanese makeup, glossy pink lips, and small pearl earrings. She wears a cropped black leather jacket over a white ribbed long-sleeve top, light blue ripped skinny jeans, and casual streetwear styling. She holds the phone high above her head with one arm fully extended, capturing a wide-angle top-down selfie that includes her face, upper body, the motorcycle's fuel tank, handlebars, and part of the empty road. She looks directly into the camera with a calm, confident expression. Warm sunset light creates soft highlights on her hair and jacket. The background shows an ordinary Japanese neighborhood street with parked cars, worn asphalt, sidewalks, and subtle urban details. The image should look exactly like it was casually taken using a flagship smartphone camera, featuring realistic HDR, slight lens distortion from the front camera, natural skin texture, mild sensor noise, authentic exposure, tiny handheld imperfections, realistic shadows, and computational photography. No DSLR look, no cinematic lighting, no excessive sharpness, no artificial beauty filters, no unrealistic bokeh. Casual social media aesthetic, candid, authentic mobile phone selfie.\",\n\"negative_prompt\": \"DSLR, studio lighting, professional photography, CGI, 3D render, anime, cartoon, painting, unrealistic skin, plastic face, heavy makeup, overprocessed, excessive beauty filter, fake bokeh, oversaturated colors, blurry face, low quality, watermark, text, logo, extra fingers, extra arms, deformed hands, duplicate person, cropped face\",\n\"aspect_ratio\": \"3:4\",\n\"style\": \"Photorealistic\",\n\"camera\": {\n\"device\": \"Modern flagship smartphone\",\n\"lens\": \"24mm equivalent ultra-wide front camera\",\n\"angle\": \"High-angle handheld selfie\",\n\"lighting\": \"Natural golden hour daylight\",\n\"quality\": \"Real smartphone photo with authentic computational photography\"\n}\n}",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32081.webp"
+  },
+  {
+    "id": "19333",
+    "title": "雨巷蹲姿女性肖像，猫耳耳机，气泡环绕",
+    "prompt": "创作一张垂直构图的电影级写实时尚肖像，背景为雨中的城市小巷。画面中，一名 {argument name=\"character name\" default=\"年轻女性\"} 蹲在潮湿的柏油路面上，撑着一把布满雨滴的大型透明塑料伞。她留着湿润的 {argument name=\"hair color\" default=\"深棕色\"} 长发，配有直刘海，佩戴着带有黑色流线型猫耳装饰的超大号黑色耳机，面部刻意处理得柔和并隐没在阴影/模糊中，呈现出一种匿名化的编辑风格。她身穿一件 {argument name=\"outfit color\" default=\"灰蓝色\"} 短款连帽卫衣，带有做旧的露肩剪裁，搭配同色系短裤、黑色短袜以及紫、白、黑配色的未来感厚底运动鞋；其中一只运动鞋在前景中通过广角透视效果被夸张放大。她蹲姿前倾，双手紧握伞柄，一只灰色虎斑小猫蜷缩在她半拉拉链的卫衣胸口处，正注视着镜头。画面包含一把雨伞、一只小猫、一副猫耳耳机、一双厚底运动鞋，以及主体周围漂浮的五个透明气泡。地面散落着淡粉色的樱花花瓣，倒映着水洼，雨丝飘落，背景是模糊的灰色都市建筑，整体采用冷蓝灰色调，浅景深，呈现出光泽感的湿润质感，营造出忧郁的情绪氛围。光线柔和且漫射，雨伞上的雨滴细节丰富，织物纹理真实，构图采用低角度拍摄，呈现出梦幻般的高级街头摄影质感，比例为 9:16。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/19333.webp"
+  },
+  {
+    "id": "35281",
+    "title": "地下车库夜色东亚美女时尚肖像海报",
+    "prompt": "A cinematic streetwear fashion portrait of a beautiful young East Asian woman in an underground parking garage at night. She is captured in a graceful side profile while gently adjusting the brim of her burgundy baseball cap, creating a confident yet elegant pose. She has long, silky dark brown hair, flawless porcelain skin, soft natural makeup, defined brows, subtle eyeliner, warm brown eyes, and matte rosy lips. She wears an oversized burgundy hoodie featuring a large embroidered star design on the back, paired with a matching burgundy cap, a silver wristwatch, delicate chain bracelet, and small hoop earrings. The background is a dark industrial parking garage with dramatic shadows and minimal ambient lighting. A soft off-camera flash illuminates her face and outfit, creating strong contrast, crisp details, and a premium editorial look. Moody urban atmosphere, luxury streetwear aesthetic, shallow depth of field, ultra-realistic DSLR photography, cinematic lighting, 85mm lens, f/1.8, HDR, 8K, high-detail skin texture, realistic fabric folds, rich burgundy tones, Vogue-style fashion editorial, modern minimalist composition, premium color grading.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/35281.webp"
+  },
+  {
+    "id": "19849",
+    "title": "春夏窗边森林系法式轻复古闺房人像",
+    "prompt": "请根据用户上传的 1-3 张清晰个人照片，生成一张 3:4 竖构图的高端人像，主题为“{argument name=\"theme\" default=\"春夏窗边森林系法式轻复古闺房人像\"}”。\n\n[人物一致性]\n请严格保留用户真实的身体特征，包括脸型、面部比例、眼睛、鼻子、嘴唇、肤色、感知年龄、发型基础以及整体气质。最终效果必须明确是同一位真实女性，而非陌生人，不得过度西化或呈现网红感，严禁过度磨皮或出现人工 AI 脸。\n\n[核心风格]\n整体风格为春夏窗边、森林灵感、法式轻复古少女闺房摄影。氛围清新、柔和、宁静且空灵，带有一丝慵懒、羞涩、放松、沉思感，仿佛被自然光温柔包裹。画面应呈现出摄影师在春夏午后的真实卧室中，用相机捕捉到的抓拍瞬间。\n\n[图像质量与光影重点]\n请优先还原真实相机拍摄的柔和、朦胧、带有光晕的质感，而非标准的清晰 AI 人像。\n\n[妆容]\n妆容应为“{argument name=\"makeup\" default=\"非常清透的裸妆，接近素颜感\"}”。底妆应轻薄自然，保留真实的皮肤纹理和自然阴影。\n\n[服装]\n服装应为“{argument name=\"clothing\" default=\"白色、米白色或米色法式轻闺房服饰\"}”，例如蕾丝睡裙、透视吊带裙、露肩薄纱上衣或柔软的层叠短裙。材质应侧重于蕾丝、薄纱、细棉布和柔软的褶皱。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/19849.webp"
+  },
+  {
+    "id": "28195",
+    "title": "超逼真自拍：东亚女性手机镜头视角",
+    "prompt": "创作一张超逼真的竖屏自拍照片，画面中 {argument name=\"subject\" default=\"一位年轻东亚女性\"} 单手持手机自拍，视角完全来自距离她伸出的手臂仅几英寸远的手机镜头，使用 14mm 超广角镜头以夸大透视效果。她站在极简主义的无缝 {argument name=\"background\" default=\"浅灰色影棚\"} 中，从高处俯拍她的面部和全身。她留着深色长发，自然垂落并带有轻微中分，头顶架着一副粉色太阳镜，佩戴小巧的圆环耳环，伸出的手腕上戴着珍珠手链，穿着修身的罗纹 {argument name=\"top color\" default=\"粉色\"} 无袖短款上衣、宽松浅蓝色牛仔裤和白色运动鞋。她微微一笑并对着镜头眨眼，呈现出俏皮自然的表情。她伸出的前臂占据了左下角前景，带有自然的镜头畸变和浅景深效果，面部清晰，身体向下延伸至鞋子处。使用柔和的漫反射影棚灯光，呈现自然的皮肤质感、逼真的织物细节、真实的手机自拍构图，带有轻微的边缘畸变，画面中不出现手机、文字、水印，无美颜滤镜感，无其他人物。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28195.webp"
+  },
+  {
+    "id": "37015",
+    "title": "哈苏X2D摄影，红砖拱门时尚照",
+    "prompt": "A high-quality, fashion-forward editorial portrait captured on a Hasselblad X2D 100C with an XCD 90mm f/2.5 lens. A beautiful young East Asian woman with long, flowing dark hair styled in soft waves stands within a crumbling red brick archway. She wears a dramatic, floor-length crimson silk gown with a high slit, the fabric catching the soft breeze.\n\nHer pose is dynamic and asymmetrical one hand pressed against the rough brick, the other elegantly extended behind her. Her expression is serene and dreamy, eyes gazing upward. A single, vibrant green ivy vine crawls up the brick beside her, adding a touch of organic life. \n\nSoft, diffused golden hour light filters through the arch. Realistic skin texture, visible pores, subtle moisture, no beauty filter. Slight film grain, subtle chromatic aberration at the edges. A stray cat tail curls around the ivy at the bottom left corner. High-fashion editorial, dutch angle, stray cat tail --ar 9:16",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37015.webp"
+  },
+  {
+    "id": "32119",
+    "title": "日系长发美女镜前自拍，日常简约浴室生活",
+    "prompt": "Beautiful young Japanese woman with long straight black hair and soft wispy bangs, wearing an oversized blue plaid flannel shirt over a black top and a modest black skirt. Standing in front of a bathroom mirror, holding a smartphone with a cute cartoon-style case, taking a casual mirror selfie. One hand lightly touching her hair, gentle smile and relaxed expression, natural everyday charm.\n\nModern minimalist bathroom with neutral-toned tiles, large clean mirror, soft warm indoor lighting, contemporary sink and subtle decor visible in the background. Captured as an authentic handheld smartphone mirror selfie, realistic reflection, natural skin texture, slight phone-camera softness, casual social media lifestyle aesthetic, unedited everyday snapshot, imperfect framing, realistic iPhone camera quality, natural indoor shadows, cozy atmosphere, no professional photography setup, no studio lighting, no cinematic color grading, photorealistic, highly detailed, high-quality mobile photography, spontaneous everyday moment, realistic proportions, natural pose, wholesome and family-friendly content.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32119.webp"
+  },
+  {
+    "id": "17522",
+    "title": "超写实自拍人像，光影下的自然美",
+    "prompt": "一张超写实的特写人像，主体为 {argument name=\"subject\" default=\"年轻女性（使用我的脸）\"}，配以温暖柔和的室内光线。构图为半身照（胸部至头部），采用略微低角度且倾斜的相机视角，营造出随意的自拍感。焦点集中在面部和头发上。面部呈现出明亮、如玻璃般通透的皮肤，具有真实的纹理（无过度磨皮）。棕色眼睛带有 {argument name=\"expression\" default=\"平静、略带忧郁的表情\"}，直视镜头。嘴唇呈自然的粉色，内侧带有浆果色调，微微张开，质感柔软湿润。妆容为自然的“伪素颜”风格。头发必须高度精确：{argument name=\"hair style\" default=\"肩部以上的短发（短波波头），采用不规则的碎剪和柔和的层次感\"}。自然的深棕色，带有微妙的暖色调。发质看起来柔软且略显凌乱，不会过于整齐。前额留有长刘海，不对称分开，几缕发丝落在眼睛和脸颊上。细碎的发丝散落在脸部周围，营造出随性自然的效果。发梢不规则地向内和向外弯曲，带来轻盈的蓬松感和空气感。头发不会过于厚重，但具有自然的动感，仿佛被微风轻轻吹拂。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/17522.webp"
+  },
+  {
+    "id": "19259",
+    "title": "Minecraft屋顶写实女性俯视航拍",
+    "prompt": "使用提供的面部作为主要身份特征。保留精确的面部结构、比例、眼睛、鼻子、嘴唇和自然的皮肤纹理。请勿更改身份。\n\n一张高度写实的照片，展示了一位 {argument name=\"subject\" default=\"年轻女性\"} 坐在 {argument name=\"structure\" default=\"Minecraft 风格房屋屋顶\"} 上，采用高空航拍视角。环境是一个广阔的 Minecraft 世界，下方有方块状的森林、河流和村庄，以正宗的 Minecraft 风格（像素化纹理、立方体几何结构）渲染。\n\n主体：\n- 女性随意地坐在屋顶边缘\n- 自然放松的姿势，身体微微后倾，一只手支撑身体\n- 抬头看向镜头（俯视无人机角度）\n- 表情微张，自然且俏皮\n\n服装：\n- 白色无袖上衣\n- 腰间系着长袖法兰绒衬衫\n- 黑色超大款长裤\n- 休闲街头风格\n\n风格与渲染：\n- 面部和身体必须是写实的（真实的人类皮肤，自然光照）\n- 环境完全采用 Minecraft 风格（方块、像素纹理）\n- 写实主体与游戏世界无缝融合\n- 柔和的日光，远处略带朦胧，电影级景深\n- 高细节，主体清晰对焦，背景略微模糊（景深效果）\n\n构图：\n- 主体位于屋顶中心\n- 屋顶清晰呈现 Minecraft 方块风格\n- 极高的高度感（地面在很下方）\n- 轻微的广角镜头效果\n\n质量：\n超写实，4k，高细节，电影级光效，写实皮肤纹理，无卡通脸，无畸变，无多余肢体",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/19259.webp"
+  },
+  {
+    "id": "28373",
+    "title": "手机自拍：东亚女性，自然光，真实视角",
+    "prompt": "超写实的智能手机自拍，看起来像是用手机真实拍摄，而非单反相机。一位美丽的 {argument name=\"subject\" default=\"年轻东亚女性\"}，拥有白皙如瓷的皮肤，柔顺的黑色长发扎成低双马尾，配有柔软的空气刘海，佩戴着 {argument name=\"accessories\" default=\"超大圆形银色眼镜\"}，身穿舒适的白色麻花针织毛衣，戴着精致的银色项链。她俏皮地笑着，微微吐舌，直视手机镜头。随意的室内环境，背景是木门和纯白墙壁，柔和的自然光从附近的窗户射入，轻微的手持角度，自然的手机 HDR，细腻的皮肤纹理，逼真的发丝，轻微的数字噪点，极浅的景深，真实的前置摄像头视角，随性的生活美学，Instagram 风格自拍，高细节，照片级真实感，由 iPhone/移动端相机拍摄，无影棚灯光，无 AI 生成感。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28373.webp"
+  },
+  {
+    "id": "24823",
+    "title": "罗马喷泉边哥特时尚街拍",
+    "prompt": "创作一张写实的时尚旅行照片，画面中一位年轻女性留着 {argument name=\"hair color\" default=\"波浪长卷发\"}，坐在罗马特雷维喷泉旁绿松石色的水池边石阶上。背景可见华丽的白色巴洛克式喷泉立面、雕像、圆柱、雕刻石饰以及周围狭窄的鹅卵石街道，天空湛蓝，点缀着朵朵白云。她单手向后撑地，双腿向镜头方向斜向伸展，呈现出广角街拍的视角。她的面部被刻意处理为平滑的矩形模糊效果，而场景其余部分保持清晰自然。服装：包含 7 个清晰可见的哥特时尚元素——1 件黑色泡泡袖蕾丝边褶皱上衣，胸前饰有银色十字架风格装饰；1 条黑色叠层颈圈；1 条带有十字架吊坠的长款黑色串珠项链；1 条带有绑带和金属环的黑色做旧牛仔短裤；1 个黑色铆钉腕带；1 双高筒黑色褶皱皮靴；以及另一侧手腕上的一套深色手镯。使用明亮的午后自然光，呈现清晰的建筑细节、逼真的皮肤和织物纹理，背景景深浅而清晰，高分辨率编辑类旅行风格，4:5 竖版构图，无文字，无水印，前景中无其他人物。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/24823.webp"
+  },
+  {
+    "id": "19439",
+    "title": "游戏少女直播画面，紫蓝霓虹梦境",
+    "prompt": "一张正面中景网络摄像头/直播镜头，画面中一位游戏少女坐在 {argument name=\"desk setting\" default=\"舒适的卧室书桌\"} 前，沐浴在柔和的 {argument name=\"lighting color\" default=\"紫蓝色霓虹\"} 灯光中。场景呈现出梦幻般的冷色调氛围，融合了薰衣草紫与深海军蓝，屏幕散发的微光柔和地照亮了她的脸庞。\n她留着一头黑色长波浪卷发，刘海带有醒目的银白色挑染，轻盈的发丝柔和地修饰着脸型。她佩戴着时尚的猫耳游戏耳机，并带有外接麦克风。\n她的妆容柔和而吸睛：大而有神的双眼、精致的粉色腮红、脸颊上淡淡的雀斑、精致的眼线以及平滑的渐变唇色。她身穿一件浅灰色大码毛衣，叠戴着一条精致的银色项链，搭配黑色针织手套和修长的亮面黑色美甲。\n她手中拿着一个 {argument name=\"controller color\" default=\"淡紫色\"} 游戏手柄，另一只手轻轻触碰耳机或拨弄头发。她双唇微张，眼神平静、梦幻且略带倦意地直视镜头。背景通过柔和的 LED 灯、摆放整齐的可爱架上装饰、海报、发光的心形装饰以及淡色系游戏元素，增强了舒适的赛博美学感。画面中还加入了带有聊天评论和发光“LIVE”指示器的直播叠加层，增添了真实感，营造出一种亲密且极具美感的直播氛围。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/19439.webp"
+  },
+  {
+    "id": "32075",
+    "title": "镜中自拍肖像：阳光卧室美少女，白手机遮面",
+    "prompt": "Ultra-realistic mirror selfie portrait of a beautiful young woman in a cozy sunlit bedroom, holding a white smartphone that partially covers her face, long voluminous dark brown hair with soft layers and curtain bangs, gentle smile, warm glowing skin, natural makeup, delicate earrings, floral pendant necklace, elegant wristwatch. Wearing a cream-white vintage blouse with puff sleeves and blue high-waisted denim jeans. Golden hour sunlight streaming through a window, creating soft shadows of leaves on the wall, indoor plants and aesthetic wall prints in the background, warm beige tones, dreamy cottagecore aesthetic, cozy lifestyle photography, soft natural lighting, realistic skin texture, detailed hair strands, shallow depth of field, cinematic color grading, photorealistic, editorial fashion style, DSLR quality, 85mm lens, f/1.8, ultra-detailed, 8k masterpiece.\nNegative\nblurry, low quality, pixelated, overexposed, underexposed, bad anatomy, extra fingers, distorted hands, duplicate person, unrealistic face, plastic skin, cartoon, anime, CGI, watermark, text, logo, noise, grain, motion blur, harsh shadows, oversaturated colors, cropped body, poor composition, messy background.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32075.webp"
+  },
+  {
+    "id": "37142",
+    "title": "自拍诱惑：东亚美腿女神，现代公寓光影",
+    "prompt": "一位年轻漂亮的东亚女性，长直深棕色长发，跪坐在光滑大理石地板上，用iPhone自拍，一只手举着手机挡住半边脸，微微诱人微笑，身材高挑修长，极致长腿视觉比例，大长腿又细又直，腿部线条优美修长，从膝盖到脚踝视觉拉长，模特般黄金腿部比例，穿着紧身浅紫色短袖低胸上衣，紧身紫色超短裙，肉色透明丝袜上带有精致的紫色蝴蝶和漩涡图案，黑色的亮面高跟凉鞋，露出红色脚趾甲，强调腿部长度和曲线美感，低角度拍摄突出长腿视觉冲击，真实皮肤质感带细微光泽，柔和自然室内灯光，现代豪华公寓背景，摄影级真实，超高细节，8k，锐利对焦，电影感构图",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/37142.webp"
+  },
+  {
+    "id": "24770",
+    "title": "深夜湖畔街拍人像",
+    "prompt": "风格：CCD 柔光胶片摄影\n概念：城市深夜情绪街拍人像\n场景：夜晚湖畔木栈道、路灯微光、水面波光倒影、栏杆步道\n穿搭：{argument name=\"dress\" default=\"修身黑色长袖连衣裙\"}、银色耳环、小巧链条包\n氛围：清冷疏离、深夜气息、克制优雅、高级质感、抓拍纪实\n面部：电影叙事感五官\n身形：{argument name=\"silhouette\" default=\"清晰的 S 型曲线轮廓\"}\n线条定义：中等",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/24770.webp"
+  },
+  {
+    "id": "26669",
+    "title": "日本女孩街头生活抓拍",
+    "prompt": "{argument name=\"character description\" default=\"留着黑色长直发、带有柔和刘海，佩戴可爱黑色猫耳发箍的年轻日本女孩\"}，身穿 {argument name=\"outfit\" default=\"白色短袖衬衫、条纹领带和米色格子百褶裙\"}。站在 {argument name=\"setting\" default=\"充满霓虹灯招牌、美食摊位和熙熙攘攘人群的热闹亚洲夜市\"} 中。一只手若有所思地托在下巴旁，背着挂有小型毛绒挂件的背包。以朋友随手拍摄的智能手机街拍视角呈现，自然的手持构图，明亮的店铺灯光与霓虹光影交织，真实的皮肤质感，弱光环境下轻微的手机噪点，真实的手机 HDR 处理效果，繁忙的城市夜生活氛围，随性的旅行抓拍，日常社交媒体照片审美，非专业摄影，无电影级调色，无影棚灯光，真实的人群动态，鲜艳的城市色彩，自发的夜晚出行氛围，照片级真实感，高质量手机摄影，真实的街头生活瞬间。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/26669.webp"
+  },
+  {
+    "id": "15926",
+    "title": "雨夜公交站，等待的少女",
+    "prompt": "在雨夜的城市公交车站，一位 {argument name=\"person\" default=\"年轻女性\"} 独自站在昏暗的黄色路灯和公交站灯箱下，微微低头看着手机，没有看向镜头，呈现出自然的等待状态。她穿着 {argument name=\"clothing\" default=\"一件轻薄外套、深色裙子和白色运动鞋\"}，长发自然垂落，一手拿着手机，另一手撑着一把透明雨伞。人物位于画面的右三分之一处，左侧有模糊的前景遮挡，仿佛是从街头人群中或车窗边缘偶然捕捉到的瞬间。公交站牌、广告灯箱、灯柱和伞缘形成了清晰的垂直和对角线，引导视觉焦点。地面上有雨水倒影，远处的车灯和霓虹灯模糊成柔和的光斑。整体光影是冷色调雨夜环境与暖黄色路灯的真实城市光影混合，带有柔和的顶部和侧面光，没有强烈的摆拍感。浅景深使主体清晰而背景略微虚化；图像具有真实的相机噪点、轻微的动态模糊和不完美的构图，呈现出随手抓拍的真实瞬间。照片风格真实自然，非摄影棚拍摄或商业大片，无任何文字水印。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/15926.webp"
+  },
+  {
+    "id": "14996",
+    "title": "极简卧室自拍，镜中深棕长发女",
+    "prompt": "一张逼真的第一人称视角照片，场景设定在夜晚光线柔和的极简主义卧室中，仿佛观看者正站在落地镜前注视着自己的倒影。前景中，长长的深色发丝从画面顶部和两侧垂下，部分遮挡了视线；一只手抬起靠近脸部左侧，仿佛正在触碰脸颊或头发。在镜中倒影里，一位留着 {argument name=\"hair color\" default=\"深棕色\"} 直长发的年轻女性位于画面中心，身穿一件宽松的象牙白或米白色长袖睡衣，睡衣带有精致的微小花卉纹理，袖口宽大。她害羞地摆出姿势，双手托在下巴下方，手肘内收，营造出一种柔和、亲密且略带羞涩的氛围。她的面部被隐藏或遮挡，营造出一种匿名视角的自拍感。镜子配有简约的白色边框，放置在白色的梳妆台面上。镜中映出的背景是一个布置整洁的暖米色卧室，内有 1 张铺着白色床品的凌乱床铺、1 个小型木制床头柜或矮架、1 盏带有方形白色灯罩的暖光台灯，以及台灯旁 2 个微小的装饰物。梳妆台右侧放有 2 个透明护肤品或化妆品瓶和 1 个小型圆形白色容器。采用温暖的环境光、奶油色中性色调、浅景深、柔和的写实感、智能手机摄影构图、舒适的日式公寓美学、随性的家居氛围，并保留微妙的瑕疵而非影棚级的精修质感。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/14996.webp"
+  },
+  {
+    "id": "26271",
+    "title": "粉色女仆Cosplay肖像，甜点咖啡厅中景",
+    "prompt": "创作一张柔和、梦幻的生活方式肖像，描绘一位身着粉色系女仆/洛丽塔 Cosplay 服装的年轻女性坐在可爱的甜点咖啡厅中。她留着 {argument name=\"hair color\" default=\"深棕色\"} 的头发，梳成两个松散的麻花辫，辫子上系着粉色小蝴蝶结，佩戴着蕾丝花边女仆发箍，身穿淡粉色泡泡袖连衣裙，配有白色蕾丝边、珍珠质感前扣、白色腰围围裙、粉色颈部蝴蝶结以及精致的蕾丝手腕饰。她的面部应被一个位于中央的暖中棕色正方形色块刻意遮挡，覆盖整个面部区域，同时保持头发、服装和姿势可见。她坐在粉色卡座桌旁，一只手举在脸侧，做出可爱的姿势。她面前有且仅有 1 杯高大的草莓芭菲，盛放在透明高脚杯中，顶部装饰着鲜奶油、草莓块和 1 个粉色小爱心装饰；芭菲杯放置在 1 个透明玻璃盘上。在桌子左侧放置 1 把粉色勺子。咖啡厅内部装饰极具女性化且华丽，以淡粉色、奶油色、蕾丝质感和暖光为主：粉色软包长椅、蕾丝图案桌布、装裱的柔和色调墙面艺术、装饰线条、玻璃甜点展示柜，背景中吊灯和闪烁的光点呈现柔焦效果。使用浅景深、温暖的室内自然光、高调柔和色调分级、写实摄影风格、4:5 竖构图、从略高于桌面高度拍摄的中景。整体氛围保持可爱、优雅且具有日式可爱咖啡厅 Cosplay 的风格，除连衣裙上可能出现的 {argument name=\"badge text\" default=\"L'oeuf\"} 小装饰名牌外，不应有任何可读文字。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/26271.webp"
+  },
+  {
+    "id": "29073",
+    "title": "夜拍街头东亚女性，真实手机摄影风格",
+    "prompt": "超写实智能手机照片，看起来就像是用手机随手拍摄的，而非单反相机或 AI 渲染。一位美丽的东亚年轻女性，拥有白皙如瓷的皮肤、精致的 V 字脸、深邃柔和的棕色大眼睛，妆容是清透的韩系风格，唇色淡粉，留着 {argument name=\"hair color\" default=\"长款丝滑铂银色秀发\"}，平直的刘海自然地垂落在肩头。\n她站在夜晚安静的城市街道上，背景是现代咖啡馆和商业建筑，霓虹灯招牌闪烁，玻璃窗、黑色围栏、黄黑相间的安全警示带以及背景中柔和模糊的城市灯光。她身穿 {argument name=\"outfit\" default=\"超大款黑灰白格纹针织斗篷\"}，内搭 {argument name=\"shirt\" default=\"挺括的白色翻领衬衫\"}，袖口宽松，营造出舒适的韩系街头时尚感。\n她正对着镜头，表情平静且略带羞涩，双肩放松，双手自然地处于画面之外。构图为腰部以上，采用略高的手持拍摄角度，仿佛是朋友用智能手机快速抓拍的。柔和的环境路灯和附近的店铺灯光自然地照亮了她的面部，呈现出真实的皮肤纹理、轻微的手机拍摄噪点、柔和的 HDR 处理、细微的动态模糊、真实的夜间曝光、浅景深计算效果以及自然的色彩平衡。\n无专业布光，无影棚设置，无过分锐利的 AI 感，无美颜滤镜，无夸张的焦外虚化。构图自然随性、真实抓拍，充满不经意的美感，就像在社交媒体上分享的真实旗舰智能手机夜景模式照片。\n长宽比：3:4\n风格：超写实摄影、自然手机摄影、街头抓拍人像、韩系美学、真实智能手机镜头、高细节、真实夜间照明。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/29073.webp"
+  },
+  {
+    "id": "32061",
+    "title": "陶艺生活照：黑衣女性捏制兔子花器",
+    "prompt": "以上传人物照片作为唯一身份与面部参考，生成一组真实自然的陶艺体验生活照。成年女性，长黑发，轻薄空气刘海，部分头发松散垂落在脸侧，发型在低盘发、侧边麻花辫和自然披发之间变化。五官精致柔和，真实皮肤纹理，淡妆，微微粉色腮红，自然水润唇色，眼神温柔清澈，带一点恋爱感的浅笑。\n\n人物穿黑色方领吊带上衣，外搭黑色半透明薄纱开衫，下身浅蓝色牛仔裤，佩戴小巧金色吊坠、彩色串珠手链和红绳手链。服装、首饰和人物身份在整组图片中保持一致。\n\n场景为温馨的小型陶艺工作室，米白色颗粒质感墙面，原木桌椅，木纹地板，桌面散落陶泥碎屑、雕刻笔、画笔、转盘、纸巾、胶水和饮料杯，环境真实而略显杂乱，保留生活感。背景偶尔出现另一位正在制作陶艺的女生，但保持虚化或只露出局部，不抢主体。\n\n人物正在亲手制作一个原创可爱兔子造型陶泥花器：灰褐色陶土，圆润兔子身体，浅蓝色衣服，怀里抱着一只小熊装饰，头顶是夸张的大型不规则花盆，内部带几根陶泥支撑结构。作品从未完成的灰色泥胚逐渐变成完成后的彩色陶艺成品。\n\n手机前置摄像头拍摄，近距离自拍，略带广角透视，高机位俯拍与侧上方自拍交替出现。人物有时拿着陶艺转盘展示作品，有时低头专注捏陶泥，有时双手比出剪刀手，有时靠近镜头温柔微笑。动作自然随意，不刻意摆拍，像朋友在陶艺体验课中记录的真实照片。\n\n室内暖白色灯光，柔和均匀照亮人物面部，肤色自然通透，轻微手机HDR效果，画面清晰但不过度锐化。真实摄影质感，生活方式摄影，轻微日系氛围，温暖、可爱、安静、治愈，高清细节，竖版构图，3:4或4:5比例。\n\n动作分镜补充\n\n人物单手举起陶艺转盘，将完成后的兔子花器靠近镜头展示，另一只手自然托住底座，正面温柔微笑。\n人物坐在桌前自拍，未完成的灰色陶泥作品放在转盘上，眼神看向镜头，侧边麻花辫自然垂落。\n人物低头专注捏制花器内部结构，双手沾有少量陶泥，神情认真温柔。\n人物双手捧着未上色的陶泥作品展示，身体微微侧向镜头，露出自然浅笑。\n高角度近距离自拍，人物手里拿着陶艺工具，桌面完整呈现转盘、纸巾、画笔和饮料杯。\n人物趴在桌边，对镜头比出双手剪刀手，完成后的兔子陶艺摆放在前景。\n人物抱着未完成作品，背景加入少量可爱的云朵和兔子表情贴纸，保持真实手机照片质感。\n人物自然披发坐在桌前，双手摊开，面前只有刚开始塑形的陶泥胚，像记录制作过程的第一张照片。\n\n负面提示词\n\n脸部变形，五官不一致，过度磨皮，假脸，塑料皮肤，僵硬表情，诡异眼神，夸张大眼，过浓妆容，错误手指，多余手指，手掌畸形，身体比例错误，陶艺作品融化，陶泥结构混乱，物体悬浮，背景过度整洁，专业影棚光，电影级打光，过强景深，过度虚化，动漫风，插画风，水印，品牌标志，乱码文字，低清晰度，过度锐化。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32061.webp"
+  },
+  {
+    "id": "35279",
+    "title": "梦幻写实东亚美女春日漫步植物园",
+    "prompt": "A dreamy photorealistic portrait of a beautiful young East Asian woman walking through a lush botanical garden on a bright spring afternoon. She has long, silky dark brown hair with soft wispy bangs, adorned with a black ribbon bow, glowing porcelain skin, soft brown eyes, naturally defined brows, rosy cheeks, and coral-pink lips. She wears a loose pastel floral sleeveless sundress with delicate ruffled trim, a pearl choker necklace, small pearl earrings, and a sheer beige organza scrunchie. In one hand, she carries a charming woven wicker handbag with pearl-beaded handles and white lace detailing. She gently tucks her hair behind her ear while gazing thoughtfully into the distance with a calm, elegant expression. The background features rolling green lawns, blooming wildflowers, tall pine trees, lush hills, and a soft blue sky, creating a peaceful countryside atmosphere. Warm natural daylight, soft breeze moving her hair, cinematic composition, shallow depth of field, creamy bokeh, ultra-realistic DSLR photography, Korean cottagecore aesthetic, luxury lifestyle editorial, Vogue-inspired fashion portrait, 85mm lens, f/1.4, HDR, 8K, highly detailed skin texture, pastel color grading, serene spring ambiance, magazine-quality photography.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/35279.webp"
+  },
+  {
+    "id": "24742",
+    "title": "夜色高层浴室肖像摄影",
+    "prompt": "超写实电影感夜间肖像摄影，拍摄了一位美丽的 {argument name=\"subject\" default=\"年轻女性\"}，她站在高层顶层公寓的豪华大理石浴室洗手台前，俯瞰着夜晚璀璨的城市天际线。她身穿 {argument name=\"outfit\" default=\"一件亮面深红色露肩缎面吊带衫和宽松的奶油色休闲裤\"}。乌黑的长发自然地垂落在脸颊一侧，营造出一种神秘而随性的美感。她身体前倾，双手撑在大理石台面上，眼神温柔地注视着镜子，表情自信且亲密。\n画面通过镜面反射捕捉，同时呈现了她镜中的面容以及前景中她肩部的背影。落地窗外展示了令人惊叹的城市景观，满是发光的摩天大楼、绚丽的霓虹灯和闪烁的城市光斑。温暖的室内灯光与冷色调的城市灯光交织，营造出丰富的对比度和深度感。\n大理石洗手台上散落着奢华的护肤瓶、香水、化妆品和鲜花，增添了高端生活方式的氛围。玻璃上隐约可见闪光灯的反射，产生了梦幻般的星芒光效，提升了社交媒体风格的真实感。\n超写实皮肤纹理、自然妆容、柔和的面部特征、电影感阴影、浅景深、逼真的反射、高端时尚编辑风格、奢华生活方式摄影、情绪化氛围、高细节、超清晰对焦、专业全画幅相机、50mm 镜头、f/1.8、HDR、杂志级画质、Instagram 网红审美、精致的都市优雅、竖构图、3:4 纵横比、8K 分辨率。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/24742.webp"
+  },
+  {
+    "id": "17546",
+    "title": "自然草地肖像：温柔少女托腮望镜头",
+    "prompt": "一张柔和、自然的肖像，主角是 {argument name=\"subject\" default=\"一位年轻女性\"}，她正坐在 {argument name=\"environment\" default=\"一片开满小白雏菊的郁郁葱葱的草地\"} 上。她抬头看向镜头，有着 {argument name=\"eye details\" default=\"明亮的大眼睛\"} 和温柔平静的表情。她棕色的长发自然地垂落在肩头。她双手托腮，手肘内收，姿态放松而亲密。她穿着一件宽松的米色露肩毛衣，毛衣微微滑落，露出里面浅蓝色的肩带。光线为自然日光，柔和均匀，没有强烈的阴影。视角略微俯拍，营造出一种梦幻、奇妙的感觉。背景中密布着雏菊和绿草，营造出充满活力的清新春日氛围。高细节，浅景深，柔焦，照片级真实感，电影级调色。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/17546.webp"
+  },
+  {
+    "id": "28361",
+    "title": "斯堪的纳维亚风格晨光肖像",
+    "prompt": "梦幻般的阳光肖像，一位留着柔顺浅棕色长发的年轻女性，五官精致，皮肤白皙透亮，嘴唇自然红润，榛绿色双眸充满神采。身穿米白色大廓形针织毛衣，坐在大窗户旁，温暖的金色晨光倾泻而入。窗框投下的柔和阴影落在她的脸庞和衣物上，营造出舒适而亲密的氛围。微风轻轻拂动她的秀发，姿态放松，一只手轻抚脸庞，淡妆，自然美，斯堪的纳维亚风格美学，柔和的粉彩色调，浅景深，奶油般虚化，电影级布光，超写实皮肤纹理，时尚杂志摄影，情感叙事，宁静优雅的意境，照片级真实，大师级品质，8K HDR，85mm 镜头，f/1.4。增强电影版：黄金时刻室内肖像，美丽的年轻女性沐浴在温暖的阳光下，宁静地坐在阳光明媚的窗边，飘逸的浅棕色长发在逆光中闪耀，舒适的大廓形针织毛衣，淡淡的雀斑，容光焕发的皮肤，梦幻般凝视镜头，精致的面部对称，温暖的象牙色和米色调，奢华生活方式摄影，通透的氛围，自然光杰作，电影级深度，柔和高光，高端时尚杂志，Vogue 风格肖像，超细节双眼，逼真纹理，高端摄影，浅景深，暖光，照片级真实，8K。负面提示词：低质量，模糊，高光过曝，阴影欠曝，解剖结构错误，脸部扭曲，多余的手指，多余的肢体，眼睛不对称，塑料感皮肤，浓妆，色彩过饱和，噪点，颗粒感，水印，文字，Logo，运动模糊，CGI，卡通，动漫，比例不协调，低分辨率，伪影。风格关键词：黄金时刻，舒适美学，柔和阳光，梦幻肖像，暖光，米色毛衣，杂志摄影，斯堪的纳维亚极简主义，通透氛围，自然美，电影级写实，奢华生活方式",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28361.webp"
+  },
+  {
+    "id": "20787",
+    "title": "复古划艇湖畔慵懒女性，倒影天鹅柳枝幕",
+    "prompt": "一位成年女性慵懒地斜倚在平静湖面上一艘复古木制划艇内，皮肤白皙，淡蓝色双眸，一头 {argument name=\"hair\" default=\"铜金色红发\"} 自然垂落，身穿一件 {argument name=\"dress\" default=\"奶油白色空灵雪纺裙\"}，露肩领口，柔和的泡泡袖，精致的褶皱设计与飘逸的层叠裙摆。她慵懒地靠在船边，静静地凝视远方，神情宁静而梦幻。一束白色与淡蓝色的花束放在她身旁。背景中，一只 {argument name=\"animal\" default=\"白天鹅\"} 在深邃且富有倒影的湖面上滑行，周围垂下的柳枝形成了一道郁郁葱葱的绿色帷幕。黄金时刻的阳光，温暖的逆光透过她的发丝与裙摆，水面泛起柔和的倒影，充满浪漫的田园童话氛围。\n\n超写实摄影，电影级自然光，柔和的金色日落，浅景深，真实的皮肤质感，可见的织物纹理与褶皱，胶片摄影质感，温暖的高光，略带冷调的绿色阴影，自然的镜头柔焦，50mm 镜头，竖向 3:4 构图，高细节，梦幻浪漫氛围",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/20787.webp"
+  },
+  {
+    "id": "31915",
+    "title": "蓝花裙少女坐姿，俏皮侧颜",
+    "prompt": "{\"subject\":{\"description\":\"Asian female in blue floral dress, puffed cheeks, sitting cross-legged outdoors\",\"mirror_rules\":\"\",\"age\":\"early 20s\",\"expression\":{\"eyes\":{\"look\":\"sideways\",\"energy\":\"playful\",\"direction\":\"right\"},\"mouth\":{\"position\":\"puffed cheeks\",\"energy\":\"whimsical\"},\"overall\":\"cute, pouting\"},\"face\":{\"preserve_original\":true,\"makeup\":\"natural peach style\"},\"hair\":{\"color\":\"brown\",\"style\":\"short bob, see-through bangs\",\"effect\":\"neat, silky\"},\"body\":{\"frame\":\"slender\",\"waist\":\"slim\",\"chest\":\"small\",\"legs\":\"crossed\",\"skin\":{\"visible_areas\":\"chest, shoulders, arms, legs\",\"tone\":\"fair\",\"texture\":\"dewy, warm and velvety\",\"lighting_effect\":\"bright diffused sunlight, high key\"}},\"pose\":{\"position\":\"sitting cross-legged\",\"base\":\"wooden bench\",\"overall\":\"relaxed, playful posture\"},\"clothing\":{\"top\":{\"type\":\"sundress\",\"color\":\"light blue\",\"details\":\"white floral print, spaghetti straps\",\"effect\":\"airy\"},\"bottom\":{\"type\":\"skirt\",\"color\":\"light blue\",\"details\":\"flared, mini length\"}}},\"accessories\":{\"prop\":\"blue teardrop earrings, white sneakers\"},\"photography\":{\"camera_style\":\"digital portrait\",\"angle\":\"eye level\",\"shot_type\":\"full shot\",\"aspect_ratio\":\"2:3\",\"texture\":\"clean, sharp\",\"lighting\":\"natural golden hour sun, soft backlight\",\"depth_of_field\":\"shallow\"},\"background\":{\"setting\":\"park with cherry blossoms\",\"wall_color\":\"none\",\"elements\":[\"cherry blossom trees\",\"distant hills\",\"wildflowers\",\"wooden bench\"],\"atmosphere\":\"dreamy\",\"lighting\":\"bright, sunny\"},\"the_vibe\":{\"energy\":\"youthful\",\"mood\":\"cheerful\",\"aesthetic\":\"spring core\",\"authenticity\":\"high, lifestyle photography\",\"intimacy\":\"medium\",\"story\":\"spring afternoon outing\",\"caption_energy\":\"blooming\"},\"constraints\":{\"must_keep\":[\"puffed cheeks\",\"blue floral sundress\",\"cherry blossoms\",\"short bob\"],\"avoid\":[\"dark shadows\",\"urban setting\",\"heavy makeup\"]},\"negative_prompt\":[\"dark\",\"gloomy\",\"urban\",\"indoor\",\"heavy makeup\",\"messy hair\",\"angry\",\"serious\"],\"prompt\":\"Digital portrait, bright natural sunlight. Young Asian woman, early 20s, short brown bob with see-through bangs. Fair skin feeling dewy, warm and velvety to touch, visible on shoulders, arms, and crossed legs. Playful puffed cheeks, eyes looking sideways, natural peach-style makeup. Wearing a light blue spaghetti strap sundress with white floral print and white sneakers. Sitting cross-legged on a wooden bench. Background of blooming cherry blossom trees, distant soft hills, and green grass with wildflowers. High-key lighting, dreamy spring aesthetic, shallow depth of field, soft golden hour glow.\"}",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/31915.webp"
+  },
+  {
+    "id": "26244",
+    "title": "山顶剪刀手少女，超现实探险摄影",
+    "prompt": "极高角度鸟瞰视角，{argument name=\"subject\" default=\"全身拍摄的女性\"} 自信地站在崎岖山峰的顶端。她抬头看向镜头，目光明亮友好，笑容开朗俏皮。她的右手举在眼睛附近，清晰地比出剪刀手（V 字手势 / YA 手势），手指清晰可见。她的肩膀略微下垂，产生了一种从上往下的透视缩短效果，使头部看起来比脚部更大，并带有强烈的广角畸变。\n\n她穿着一套独特的服装，包括内搭上衣和配套长裤，以及特定的鞋子——所有细节均从参考图中精确复制颜色和设计。她的发型、长度、颜色和质感也与参考图完全一致，未佩戴头饰。\n\n环境是布满嶙峋怪石和悬崖边缘的高山之巅。背景中，远方的天空呈现出戏剧性的云层排列，清晰地拼写出悬浮在下方山脉之上的单词 \"{argument name=\"text\" default=\"BeautyVerse\"}\"。明亮的自然日光，山峰下方云雾缭绕，充满雄伟和冒险气息的高海拔氛围，并带有超现实元素。\n\n风格：带有超现实元素的户外探险摄影。从上方拍摄的超广角镜头，以强调山峰的高度。8K 分辨率，超写实的岩石纹理和织物纹理。长宽比 {argument name=\"aspect ratio\" default=\"3:4\"}。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/26244.webp"
+  },
+  {
+    "id": "25349",
+    "title": "日式旗袍美女侧身回眸照",
+    "prompt": "美丽的日本美女，侧身回眸，整齐的黑色波波头短发微微内扣，齐刘海，五官精致立体，表情温柔自信。{argument name=\"outfit\" default=\"黑色旗袍风格迷你连衣裙\"}，光泽感反光材质，领口、袖口和下摆饰有白色蕾丝，修身剪裁勾勒出优雅曲线，黑色丝袜，双手自然置于身后，腰部微微扭转。真实的皮肤质感，高细节表现，浅景深，全身照。CCD 闪光灯摄影，数码相机美学。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/25349.webp"
+  },
+  {
+    "id": "21655",
+    "title": "东亚少女庭院走廊摄影",
+    "prompt": "一张中景真实日常生活摄影，捕捉自然的抓拍瞬间，画面中是一位 {argument name=\"subject\" default=\"东亚年轻女性\"} 站在通往小型庭院花园的室内长廊内。85mm 镜头，腰部以上构图，浅景深。开放式框架外的花园：灰色岩石、一棵光秃秃的树，柔和的户外环境光。她站在走廊内，身后的花园处于虚化状态。\n{argument name=\"subject\" default=\"东亚年轻女性\"}，20 岁出头。杏仁眼望向花园，眼神放松——没有聚焦，被空间带向远方。鼻梁挺拔精致。肤色为白皙的米色，被从走廊开放侧射入的漫射户外光照亮。在定向光线下可见皮肤的次表面散射，颧骨和鼻梁上有细微的镜面高光，可见细腻的粉底质感。\n她身着 {argument name=\"outfit\" default=\"月白色丝绸旗袍，饰有淡银灰色丝线绣制的梅花\"} ——白色带有淡淡的冷蓝色调，梅花稀疏地散落在面料上，如同真实的落花。立领，短袖，丝绸在户外漫射光下呈现出柔和的光泽。她侧身对着开放的花园一侧站立，双臂自然下垂。走廊内没有陈设。两三根碎发被微风吹乱，呈现出自然的非预期不完美感，而非几何对称。\n凉爽的漫射户外光从走廊开放侧射入——阴天的北方日光，均匀且无阴影。月白色旗袍反射出陈年丝绸特有的质感：非高光，非哑光，介于两者之间。远处的花园：灰色的柔和感。氛围：内心世界向外窥探，却未曾跨越。阴影区域有细微的 ISO 400 胶片颗粒感，具有摄影噪点质感，而非 CG 渲染的平滑感。纵横比 9:16。无水印，无文字覆盖，非卡通，非数字绘画，非插画，非动漫。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/21655.webp"
+  },
+  {
+    "id": "14314",
+    "title": "日系富士胶片人像，清新偶像日常",
+    "prompt": "{argument name=\"aspect ratio\" default=\"9:16\"} 竖屏 — {argument name=\"subject\" default=\"日系富士胶片风格人像，单人主体\"} 富士胶片模拟美学（Pro 400H / Superia 质感），柔和的粉彩色调，轻微的绿-洋红偏移，低对比度，柔和的高光过渡，细腻的胶片颗粒，微妙的光晕，轻微暗角；明亮的自然日光，透过窗户的漫射阳光，柔和的阴影，通透的氛围；年轻的日本女性偶像，自然淡妆，清新透亮的皮肤，写实的质感，细微的瑕疵；服装：日式校服（水手服或西装制服），整洁，不暴露，青春且干净；发型：自然的深色头发，直发或柔顺飘逸，几缕碎发；姿势：正对或微侧向镜头，放松的姿态；一只手轻轻拿着草莓靠近嘴边，仿佛正要咬下去的瞬间；肩膀放松，自然的身体曲线；表情：柔和俏皮的目光，轻微的微笑或自然唇形，与镜头进行温柔的眼神交流；场景：窗边简约室内或简单的户外角落，干净的背景，日常氛围；构图：略微偏心的构图，亲密的距离，抓拍感；情绪：清新、青春、甜蜜的日常瞬间，低调的魅力；画质：超写实，模拟胶片感，自然的瑕疵，柔和梦幻的质感",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/14314.webp"
+  },
+  {
+    "id": "28976",
+    "title": "晨光窗前少女静望",
+    "prompt": "中景肖像，85mm f/1.8 镜头，一位 {argument name=\"subject\" default=\"20 出头的东亚年轻女性\"}\n站在公寓窗前，沐浴在黎明前的微光中，双手捧着 {argument name=\"object\" default=\"一杯热饮\"}\n，并未饮用，只是望着天空逐渐泛白，\n真实的日常生活摄影，自然的抓拍瞬间。\n\n杏仁眼望向窗外天空 —— 并非在寻找什么，只是静静地注视。\n面部表情平静而放空，仿佛已卸下夜晚的沉重。黑色直发自然垂落，\n未经打理，几缕发丝贴在玻璃上。在黎明前寒冷的灰光下，皮肤白皙，\n色调中所有的暖意都被抽离。平淡冷光下可见次表面散射，肤色苍白且略带冷灰色调。\n\n她穿着一件 {argument name=\"clothing\" default=\"超大款米色针织毛衣\"} ，袖口宽松地盖住捧着杯子的双手。玻璃上隐约可见冷凝水汽。\n窗外可见黎明前灰蒙蒙的城市建筑，没有色彩，只有轮廓。一两根\n零散的发丝贴在玻璃上或随风飘动。\n\n来自窗户的黎明前冷灰光线 —— 没有暖意，没有色彩，只有光亮出现前的微光。调色板：窗外是苍白的灰白色，室内阴影为冷蓝灰色，米色毛衣是唯一的暖色元素 —— 即便如此也显得饱和度极低。\n莫兰迪黎明前色调，极度清冷。中调和阴影处带有细腻的 ISO 400 胶片颗粒感，呈现摄影质感而非 CG 渲染的平滑感。\n\n长宽比 9:16。无水印，无文字覆盖，非卡通，非数字绘画，非插画，非动漫。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28976.webp"
+  },
+  {
+    "id": "21049",
+    "title": "韩女时尚人像，浅灰影棚背景",
+    "prompt": "超写实的影棚时尚人像，拍摄对象为 {argument name=\"ethnicity\" default=\"美丽的韩国女性\"}，背景为干净的浅灰色影棚墙面，她微微转向镜头，表情柔和自信，姿态优雅放松。一只手轻轻放在发间，身体轻倚墙面。身着修身的 {argument name=\"outfit\" default=\"黑色长款罗纹露肩上衣\"}，完全覆盖腰部和臀部，搭配深色水洗牛仔裤，营造出简约现代的时尚美感。黑色长发如丝绸般自然垂落，双眸明亮，精致的韩式自然妆容，细腻真实的皮肤质感，展现年轻的韩式美学。\n\n专业的影棚环境，背景中隐约可见模糊的柔光箱照明设备，无缝白色影棚地面，极简中性色调背景，柔和的电影级光影，带有逼真的阴影和高光。具备编辑类时尚摄影的质感，对比度微妙，构图简洁。\n\n极简韩式时尚美学，氛围沉静优雅，模特姿态自然，浅景深，高细节，照片级影棚人像，奢华生活方式杂志质感，柔和光晕，逼真的 DSLR 摄影效果，现代影棚造型。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/21049.webp"
+  },
+  {
+    "id": "19543",
+    "title": "卧室自拍：黑发少女柔美瞬间",
+    "prompt": "创作一张超逼真的竖屏智能手机自拍照片，展示一位可爱的年轻女性在温馨且光线柔和的卧室中，以略微向下的高角度拍摄，双臂向镜头伸展，仿佛正在自拍。她留着 {argument name=\"hair color\" default=\"长而有光泽的黑色秀发\"}，发型为自然微卷，左侧别着一个黑色丝带蝴蝶结发夹，皮肤白皙，气质柔美；她的脸部被一个位于画面中心、呈柔和棕灰色的像素化方形隐私遮挡块遮住。她穿着一件 {argument name=\"outfit color\" default=\"白色\"} 蕾丝边修身吊带背心，外搭一件蓬松柔软的开衫，并佩戴一条精致的珍珠吊坠项链。构图紧凑亲密，突显其上半身和手臂。背景是一个整洁且色调温暖的卧室，左侧是一张未整理的米色床铺，小架子或梳妆台上摆放着化妆品和发光的蜡烛或台灯，墙上挂着两幅淡雅的装饰画，右侧是高大的米色衣柜门，挂钩上挂着一个米色手提包。采用自然室内光线，柔和的阴影，逼真的皮肤和织物纹理，日系社交媒体自拍美学，浅景深，9:16 竖屏构图，呈现高分辨率手机摄影的真实感。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/19543.webp"
+  },
+  {
+    "id": "31918",
+    "title": "梦幻侧影：黑发短波少女，光影交错",
+    "prompt": "{\"subject\":{\"description\":\"Asian female, profile view, head tilted back, bare shoulders\",\"mirror_rules\":\"none\",\"age\":\"early 20s\",\"expression\":{\"eyes\":{\"look\":\"closed\",\"energy\":\"dreamy\",\"direction\":\"upward\"},\"mouth\":{\"position\":\"slightly parted\",\"energy\":\"alluring\"},\"overall\":\"pensive, ethereal\"},\"face\":{\"preserve_original\":true,\"makeup\":\"natural dewy style\"},\"hair\":{\"color\":\"black\",\"style\":\"short bob\",\"effect\":\"wispy, wind-swept\"},\"body\":{\"frame\":\"slender\",\"waist\":\"hidden\",\"chest\":\"hidden\",\"legs\":\"hidden\",\"skin\":{\"visible_areas\":\"neck, jawline, shoulders, upper back\",\"tone\":\"warm ivory\",\"texture\":\"dewy, warm and velvety\",\"lighting_effect\":\"caustic light streaks, sharp shadows\"}},\"pose\":{\"position\":\"head thrown back\",\"base\":\"kneeling\",\"overall\":\"dynamic profile stretch\"},\"clothing\":{\"top\":{\"type\":\"none\",\"color\":\"n/a\",\"details\":\"bare skin\",\"effect\":\"minimalist\"},\"bottom\":{\"type\":\"hidden\",\"color\":\"n/a\",\"details\":\"out of frame\"}}},\"accessories\":{\"prop\":\"none\"},\"photography\":{\"camera_style\":\"cinematic film\",\"angle\":\"low angle profile\",\"shot_type\":\"close-up\",\"aspect_ratio\":\"2:3\",\"texture\":\"fine film grain\",\"lighting\":\"direct sunlight through glass, caustic refractions\",\"depth_of_field\":\"shallow\"},\"background\":{\"setting\":\"minimalist studio\",\"wall_color\":\"muted grey\",\"elements\":[\"refracted light patterns\",\"stark shadows\"],\"atmosphere\":\"quiet\",\"lighting\":\"high contrast\"},\"the_vibe\":{\"energy\":\"still\",\"mood\":\"melancholic\",\"aesthetic\":\"sensual minimalism\",\"authenticity\":\"high, artistic portrait\",\"intimacy\":\"high\",\"story\":\"morning sunlight\",\"caption_energy\":\"ethereal\"},\"constraints\":{\"must_keep\":[\"head tilted back\",\"caustic light streaks\",\"bare shoulders\",\"short black bob\"],\"avoid\":[\"smiling\",\"eye contact\",\"clothing\",\"busy background\"]},\"negative_prompt\":[\"clothed\",\"smiling\",\"looking at camera\",\"jewelry\",\"vibrant colors\",\"messy background\"],\"prompt\":\"Cinematic film portrait, fine grain. Young Asian woman, early 20s, short wispy black bob hair. Warm ivory skin feeling dewy and velvety, visible on long neck, elegant jawline, and bare shoulders. Head tilted back in profile, eyes closed, dreamy expression, slightly parted lips, natural dewy makeup. Sharp caustic light streaks and refractions across skin and neck. Minimalist muted grey background with stark shadows. Direct sunlight through glass, high contrast, sensual minimalist aesthetic, ethereal quiet mood, shallow depth of field.\"}",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/31918.webp"
+  },
+  {
+    "id": "35277",
+    "title": "金辉街拍：长发美女招手图",
+    "prompt": "A candid golden hour street portrait of a beautiful young woman with long straight dark brown hair, wearing a stylish black wool coat and a soft gray floral bow scarf around her neck, smiling gently while extending her hand toward the camera as if inviting the viewer to walk with her. She carries a luxurious black quilted leather shoulder bag with a silver chain strap and a small teddy bear charm. The composition is shot from a first-person perspective with the viewer's hand reaching toward hers in the foreground, creating a romantic cinematic feel. Warm sunset light illuminates her face and hair with a soft golden glow. The background features a quiet tree-lined road with autumn foliage, dry leaves, and a peaceful park atmosphere, softly blurred with natural bokeh. Ultra-realistic, premium lifestyle photography, DSLR quality, 85mm lens, f/1.8, shallow depth of field, natural skin texture, warm color grading, high detail, 8K, timeless aesthetic, photorealistic.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/35277.webp"
+  },
+  {
+    "id": "22858",
+    "title": "韩式卧室慵懒人像，暖光写实风格",
+    "prompt": "写实风格的深夜温馨卧室人像，画面中 {argument name=\"subject\" default=\"一位迷人的韩国女性\"} 正慵懒地躺在床上，随意地面对镜头，神情平静而慵懒。头发梳成松散的凌乱发髻，几缕发丝轻柔地垂在脸颊旁，双眸明亮，妆容透着淡淡的腮红，皮肤细腻逼真，展现出梦幻般的年轻韩式美感。她穿着一件 {argument name=\"outfit\" default=\"米色超大款连帽衫\"}，长袖半掩着双手，营造出一种温暖的深夜氛围。姿态放松，身体微微前倾靠在床上，一只手轻轻托着脸颊，另一只手臂旁放着一本打开的笔记本和一支点燃的蜡烛。床头灯、串灯和烛光散发出温暖的环境光，在房间内投射出电影质感的金色高光和柔和逼真的阴影。现代 {argument name=\"setting\" default=\"韩式卧室\"} 风格，蓬松的米色寝具，柔软的毯子，温馨的装饰，小书架，美学海报，相框，花瓶里的鲜花，蜡烛，笔记本，咖啡杯，以及透过大窗户闪烁的城市灯光。浪漫的生活片段感，女性化的温馨美学，亲密的深夜氛围，浅景深，电影级构图，高度细节的写实感，柔和的暖光，单反相机摄影风格，奢华生活方式的编辑感，宁静的夜晚氛围。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/22858.webp"
+  },
+  {
+    "id": "32101",
+    "title": "手机自拍：东亚美女，素颜手机拍摄",
+    "prompt": "Ultra-realistic smartphone selfie, looks genuinely taken with a mobile phone, not a DSLR. A beautiful young East Asian woman with fair porcelain skin, long silky black hair in low twin ponytails with soft wispy bangs, wearing oversized round silver glasses, a cozy white cable-knit sweater, and a delicate silver necklace. She smiles playfully with her tongue slightly out while looking directly into the phone camera. Casual indoor setting with a wooden door and plain white wall in the background, soft natural daylight from a nearby window, slight handheld angle, natural phone HDR, subtle skin texture, realistic hair strands, gentle digital noise, minimal depth of field, authentic front-camera perspective, candid lifestyle aesthetic, Instagram-style selfie, high detail, photorealistic, captured on an iPhone/mobile camera, no studio lighting, no AI-generated look.",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/32101.webp"
+  },
+  {
+    "id": "22360",
+    "title": "超写实角色低角度仰拍，神秘梦幻",
+    "prompt": "[角色参考] {argument name=\"reference images\" default=\"图片 1, 图片 2\"} \n[关键词] 超写实\n[角色姿势与表情]\n\n低角度仰拍视角，嘴唇微张，表情神秘而梦幻。角色双眼约 70% 睁开。右手抬至肩部高度，轻柔地拿着一朵小野雏菊，上半身微微转动，展现出优雅且富有动态的腰部线条。\n\n[服装]\n\n角色穿着一件 [{argument name=\"top style\" default=\"淡粉色露肩\"}] 露脐上衣，搭配一条 [{argument name=\"bottom style\" default=\"淡蓝色\"}] 半身裙。\n\n[发型与妆容细节]\n\n自然盘起的黑色头发中，几缕刘海在风和水汽中飘动，微微遮住脸庞。妆容侧重于通透干净的底妆，自然提亮双眼，并以湿润的红唇增添活力。\n\n[光影与光线方向]\n\n完美的背光从角色身后强烈照射。这种强光创造出耀眼的光晕效果和发丝边缘的轮廓光，使空气中飘浮的细小水滴和肥皂泡呈现出白色光泽。角色正面通过柔和的反射光进行微妙的呈现。\n\n[质感与色彩氛围]\n\n神秘的电影感氛围，冷淡的浅蓝色与白色调服装同深色石质背景形成对比。上衣的织物纹理与空气中破碎水滴的立体质感，营造出艺术且戏剧化的氛围。\n\n[电影与相机镜头景深、角度]\n\n低角度仰拍构图，采用浅景深拍摄。角色的面部和服装的褶皱细节清晰对焦，而前景中的肥皂泡和背景中哥特式拱窗则处于柔焦状态，营造出空间深度。采用中景镜头（Cowboy shot）拍摄。\n\n[背景元素（可选）]\n\n背景是让人联想到古老哥特式大教堂内部的深灰色石墙。角色下方后方隐约可见透光的拱窗，空气中充满了透明闪耀的肥皂泡和向四周喷洒的细小水滴。\n\n[签名] 右下角有小型的 Meta 旗下 Threads 标志，标志上方用白色草书小字写着“CHAse”作为签名。图片比例为 2:3。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/22360.webp"
+  },
+  {
+    "id": "28159",
+    "title": "写实肖像：夏日果园中的东亚女性",
+    "prompt": "创作一张 2:3 的竖版写实肖像，画面主体为一位站在郁郁葱葱的果园或花园中的年轻东亚女性，采用腰部以上的中景构图，人物居中。她留着 {argument name=\"hair color\" default=\"深棕黑色\"} 的头发，配有柔软的空气刘海，右肩垂下一条粗麻花辫，头部右侧（观众视角）别着一个小巧的银色星形发夹。她直视镜头，表情平静且略带一丝忧郁，皮肤白皙透亮，妆容自然柔和，双眸温柔明亮。她身穿一件无袖的淡雅格纹夏装，色调为柔和的奶油色、绿色、蓝色和粉色，腰部采用简约的收腰设计。双手置于胸前，轻轻捧着两颗并排的浅绿色苹果，每颗苹果上都带有清晰可见的小果梗。背景是茂密且洒满阳光的枝叶，景深较浅，呈现出梦幻般的圆形光斑，左上方有温暖的逆光；头发和肩膀周围环绕着强烈的金色轮廓光，带有柔和的镜头光晕，呈现出怀旧的胶片摄影质感。采用自然户外光线，模拟 35mm 或 50mm 人像镜头效果，皮肤纹理细腻，高光柔和，带有细微颗粒感，高动态范围，营造出宁静的夏日氛围。保持构图简洁，画面中不得出现其他人、多余的水果、文字叠加、标志或水印。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28159.webp"
+  },
+  {
+    "id": "24813",
+    "title": "日式空间跪坐女性，光影掩面浴衣照",
+    "prompt": "创作一张竖构图的写实风格手机摄影照片，画面为一名成年女性跪坐在日式房间的软垫沙发或床上，室内光线温暖柔和。她留着 {argument name=\"hair color\" default=\"浅金色齐肩发，发根颜色较深\"}，头发略显凌乱地垂在脸庞周围，其面部中心（眼鼻区域）被一个大型不透明米灰色方形遮挡块刻意遮盖。她身穿一件宽松的 {argument name=\"robe color and pattern\" default=\"淡粉色花卉浴衣式长袍，带有黑色花朵印花\"}，袖口宽大，腰间系着深紫色腰带，长袍自然垂坠，真实地展现出领口细节。让她身体前倾，双臂向前伸展，仿佛正向观众伸手；双手靠近镜头并因透视产生模糊效果，一只手从左下角前景伸入，另一只手从右上角前景伸入。采用从她正前方拍摄的亲密低角度广角透视，强调手臂的透视缩短效果、前景中的膝盖以及随手拍的真实感。背景应包含米色墙壁或推拉门，左侧有一盏发着暖光的落地灯，伴有柔和的阴影和柔和的棕绿色家具装饰。风格：写实真人摄影、自然的皮肤纹理、浅景深、温暖的室内环境光、轻微的手机摄影压缩感、9:16 竖构图、无恐怖元素、无额外人物、无文字、无水印。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/24813.webp"
+  },
+  {
+    "id": "23164",
+    "title": "写实侧脸特写，水润光影氛围",
+    "prompt": "仅将上传的肖像作为身份参考。保留人物真实的五官、脸型、肤色、眼型、唇形、鼻部结构以及可辨识的发型。请勿复制上传肖像中的原始服装、背景、光影、姿势或画质。\n\n创作一张写实的竖构图面部特写照片，以倾斜的侧面角度拍摄，仿佛相机透过清澈的水面或湿润的玻璃近距离捕捉面部。面部占据画面的大部分，一只眼睛更靠近相机，表情柔和宁静，双唇微张，自然地注视着镜头。头部轻微转动，营造出亲密的电影感构图，避免颈部出现不自然的扭曲。\n\n发型设置为 {argument name=\"hair style\" default=\"湿润、深色且略显凌乱\"}，细碎的发丝漂浮在额头和眼睛周围。添加细小的水滴、皮肤上的柔和湿润感、细微的漂浮颗粒以及梦幻般的水下氛围。皮肤应呈现出苍白、水润且写实的状态，具有可见的自然纹理、柔和的高光，且无塑料感磨皮。\n\n使用 {argument name=\"lighting\" default=\"冷蓝灰色调光影\"}，柔和的漫反射高光，浅景深，电影级虚化，细腻的胶片颗粒感，真实的镜头柔焦，高细节的面部写实度，静谧的情绪氛围，精致的时尚编辑摄影风格。选择一套最适合人物外貌的 {argument name=\"outfit style\" default=\"简约优雅的服装\"}，例如极简浅色无袖上衣或柔软的中性面料，仅在画面边缘隐约可见。无文字，无 Logo，无水印。\n\n负面提示词：\n\n水印，Logo，文字，签名，AI 生成文字，模糊的面部，扭曲的面部，身份改变，错误的五官，不自然的颈部扭曲，破碎的解剖结构，塑料感皮肤，过度磨皮，玩偶脸，动漫风格，卡通风格，浓妆，强烈的滤镜，多余的眼睛，畸形的眼睛，不对称的眼睛，糟糕的瞳孔，凌乱的牙齿，面部过曝，低分辨率，噪点伪影，重复的面部，裁剪的五官，不自然的发型，干枯的头发，僵硬的姿势，不真实的水体，随机服装，参考图水印。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/23164.webp"
+  },
+  {
+    "id": "14419",
+    "title": "现代公寓镜面自拍，女性修身裙摆",
+    "prompt": "一张写实的室内镜面自拍，画面中一位身材苗条的年轻女性站在光线温馨的现代公寓客厅里，身穿一件修身的象牙白单肩紧身中长裙，躯干和臀部带有褶皱设计。她留着深棕色中分齐肩直发，佩戴极简首饰，包括 2 枚戒指、一只银色手镯和一对精致的小耳环。她用一只手举着手机自拍，手机壳为黑色，饰有红色云纹，遮住了她的脸部。她身体微微侧转，姿态放松，一只手臂自然下垂，展现出自然的女性轮廓。画面采用竖构图，呈现出休闲社交媒体穿搭镜面自拍的视角。她身后是一张米色布艺沙发，上面放着 1 个灰色几何图案靠垫和 1 个灰褐色皮质手提包。背景包括一面质感十足的古铜棕色装饰墙、光亮的奶油色瓷砖地面、左侧昏暗的走廊（挂有 3 幅装裱艺术画）以及温暖的嵌入式天花板射灯。柔和的傍晚环境光，自然的肤色，写实的织物张力和褶皱，镜面中细腻的反射，整洁的高档公寓美学，高写实度，照片级皮肤纹理，智能手机拍摄视角。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/14419.webp"
+  },
+  {
+    "id": "35440",
+    "title": "极简工业风咖啡馆写真：东亚女性时尚记录",
+    "prompt": "使用上传图片作为人物身份、服装造型、场景氛围与摄影风格参考，生成一组真实自然的成年东亚女性时尚写真。\n\n人物为二十多岁的成年东亚女性，严格保持参考图中的面部特征、五官比例、脸型、自然肤色和长发造型。深棕黑色蓬松长发，轻薄碎刘海，发丝略微凌乱，妆容清淡，眼下带一点自然红晕，嘴唇呈低饱和豆沙色。表情松弛、有灵气，略带疏离、疲惫和俏皮感，避免面部僵硬、假笑和空洞眼神。\n\n服装保持统一：\n复古水洗蓝色牛仔短外套，带棕色皮革拼接与夸张搭扣；白色修身交叉绑带上衣；黑色低腰百褶短裙；灰色堆堆袜；黑色复古厚底玛丽珍鞋。搭配银色戒指、棕色豹纹美甲、黑色皮质大包以及包上的小型毛绒玩偶挂件。\n\n场景是一间正在改造中的极简工业风咖啡馆：斑驳脱落的灰白水泥墙、裸露砖块、粗糙混凝土地面、不锈钢桌面、旧木板、狭窄楼梯、简单镜面和冷白色日光灯。环境带有废墟感，但保持干净、真实、有生活气息。\n\n画面表现为随手拍摄的私人时尚记录，而不是商业广告。使用手机主摄或轻便数码相机拍摄，24mm—35mm广角视角，自然环境光，轻微高光溢出，低饱和灰棕色调，真实皮肤纹理、毛孔、发丝、布料褶皱与墙面颗粒。加入少量数码噪点、细腻胶片颗粒和轻微曝光不稳定感，不要过度磨皮，不要塑料皮肤。\n\n人物动作与镜头需要自然变化，例如：\n\n坐在小桌边，交叠双腿，手里拿着眼镜，安静看向镜头\n双手捧着柠檬饮料，视线望向画面外\n戴细框眼镜进行近距离自拍，饮料吸管进入前景\n靠在斑驳墙边，一只手拿饮料，另一只手整理外套\n坐在镜子前自拍，一只眼睛俏皮地眨起\n站在昏暗楼梯中，身体略微侧转，抬头看向镜头\n蜷缩坐在旧椅子上，闭眼休息，呈现自然疲惫感\n拍摄美甲、毛绒挂件、皮包、鞋子和柠檬饮料等生活化细节特写\n\n每张照片的表情、视线、动作和构图都必须不同，包含直视镜头、侧看、低头、闭眼、轻微眨眼和若有所思等状态。人体比例真实自然，四肢完整，手指结构准确，不要夸张长腿或异常纤细身材。\n\n在墙壁、金属桌面或画面留白处加入少量暗黑哥特式英文排版，字体像手写刮痕、细长尖刺、褪色油墨和轻微故障线条，排版克制，不遮挡人物面部。可随机使用：\n\n“DON’T STARE”\n“LEMON GAZE”\n“FALSE CHARM”\n“PALE AFTERTASTE”\n“ONLY STATIC”\n“STAIR HUSH”\n“GLASS SPELL”\n“SHADOW SMILE”\n\n文字需要自然融入墙面纹理，像原本就印刷或涂写在环境中，不要现代商业字体，不要品牌名称、真实姓名、Logo或水印。\n\n生成 8张互相独立的竖版照片，每张单独完整输出，建议比例为3:4或4:5。不是拼图、不是九宫格、不是上下分屏、不是连续画格，严禁把多张画面组合在同一张图片中。整体风格：废墟咖啡馆、暗黑甜酷、千禧年时尚、自然手机抓拍、低饱和编辑写真、真实而略带颓废感。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/35440.webp"
+  },
+  {
+    "id": "28921",
+    "title": "写实街头东亚女性人像，晴空巷弄沉思姿态",
+    "prompt": "创作一张写实风格的竖版街头人像，画面主体为 {argument name=\"subject\" default=\"一位年轻的东亚女性\"}，她站在一个明媚晴天的狭窄古老巷弄中。她轻靠在画面右侧粗糙、风化的灰色灰泥墙上，采用 2:3 的竖构图，展示从大腿中部以上的身体。她留着非常长的直发，{argument name=\"hair color\" default=\"深棕黑色头发\"} 垂落在肩头并延伸至腰部以下，皮肤白皙，妆容精致自然，神情平静沉思，抬头望向阳光。她的右手抬起遮在额头前以遮挡阳光，左臂自然垂在身侧。为她穿上一套柔和的休闲装：一件修身的浅灰色吊带背心，一件袖子推至肘部的米色薄开衫，以及一条飘逸的米白色长裙；在臀部后方隐约可见一个小巧的编织草编单肩包。背景是一个铺着石板路的古老步行巷，墙边摆放着盆栽绿植，远处是古老的建筑外墙，模糊的背景中挂着一个红灯笼，强烈的正午阳光投射出清晰的高光和阴影。使用自然色彩、浅景深、真实的皮肤纹理、柔和的电影级虚化效果，高细节，35mm 纪实时尚摄影风格，无文字，无水印，无无关人员。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28921.webp"
+  },
+  {
+    "id": "21616",
+    "title": "夜拍自拍：秋夜城市人行道，黑发女性身影",
+    "prompt": "创作一张逼真的夜间手机自拍照片，画面中一位成年女性靠在城市人行道的红砖墙上，正值秋季。她留着黑色长波浪卷发，肤色中等偏白，身材苗条，面部被一个位于正中央的深棕色不透明方形隐私遮挡块刻意遮盖。她身穿深炭灰色罗纹无袖短款背心，搭配黑色高腰牛仔短裤，单肩背着一个亮面黑色单肩包。让她以略微倾斜的角度站立，一只手臂伸向镜头，仿佛正在自拍，另一只手放在短裤口袋附近，画面截取范围从头部上方到大腿中部。背景展现了夜间的城市街道，有高大的树木、人行道上散落的黄色落叶、温暖的路灯、模糊的车前灯以及远处景深较浅的城市灯光。使用逼真的手机闪光灯照明、自然的阴影、细腻的砖块纹理，营造出抓拍的街头时尚氛围，采用 2:3 竖版构图，无文字，无水印。可自定义上衣颜色为 {argument name=\"top color\" default=\"dark charcoal\"}，发型为 {argument name=\"hair style\" default=\"long wavy black hair\"}，场景为 {argument name=\"street setting\" default=\"autumn nighttime city sidewalk\"}，以及隐私遮挡块颜色为 {argument name=\"face block color\" default=\"dark brown skin-tone\"}。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/21616.webp"
+  },
+  {
+    "id": "28944",
+    "title": "电影级人像修复：湿发黑衣站台，忧郁氛围再现",
+    "prompt": "使用提供的参考图像进行修复与增强，将其转化为清晰、逼真的电影级人像，同时保留原有的主体、姿势、构图、湿发造型、黑色无袖服装、背光地铁站台背景以及忧郁的氛围。去除参考图中的脏污玻璃/反射遮罩、污渍、雾霾及视觉噪点。自然地重构模糊的面部与身体细节，使面部、皮肤、发丝、肩部、背部及衣物更加清晰逼真，且不改变人物身份或画面构图。对图像进行轻微锐化，提升对比度，并应用自然的色彩校正，呈现温暖的金色背光与柔和的青黑色阴影。保持背景的柔焦与氛围感，使站台灯光与远处的剪影保持虚化状态。最终效果应呈现为一张经过真实修复的高质量编辑级照片，而非过度处理的图像。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/28944.webp"
+  },
+  {
+    "id": "25149",
+    "title": "韩国少女棕发青柠夹，纯白墙前黑衣摆姿",
+    "prompt": "生成一张图片，主角是一位年轻的 {argument name=\"ethnicity\" default=\"韩国\"} 女性，留着中长款 {argument name=\"hair color\" default=\"棕色\"} 头发，两侧别着 {argument name=\"accent color\" default=\"青柠绿\"} 发夹。她以纯白墙面为背景摆出姿势，身穿黑色短款长袖上衣和黑色高腰裤，肩上斜挎着一个鲜艳的青柠绿蛇纹马鞍包。",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/25149.webp"
+  },
+  {
+    "id": "23201",
+    "title": "婚纱照：新娘侧首望镜，白纱马蹄莲",
+    "prompt": "[人物] 参考图 1、图 2、图 3。\n\n[姿势与表情]\n坐在 {argument name=\"sofa color\" default=\"米色\"} 沙发上，微微侧头，带着俏皮的表情看向镜头。双手轻提白色头纱边缘，怀中自然放置着一束 {argument name=\"bouquet\" default=\"白色马蹄莲\"}。\n\n[服装]\n身着精致的 {argument name=\"dress style\" default=\"白色心形褶皱露肩婚纱\"}。丝绸腰带勾勒出腰线，奢华的丝绸质感包裹全身。\n\n[发型与妆容]\n整洁的低发髻，几缕发丝沿脸部线条自然垂落。佩戴蓬松的白色薄纱头纱，精致的新娘妆容，带有细腻的高光和玫瑰色调唇妆。\n\n[光影]\n柔和的室内光营造出温暖明亮的空间，呈现出如同真实手机拍摄的照片质感，具有自然的纹理与对比度。\n\n[质感与氛围]\n纯白婚纱质感与哑光天鹅绒沙发的和谐统一。整体以白色、金色和浅米色调为主，营造出干净、优雅且浪漫的婚礼氛围。\n\n[相机与角度]\n高角度俯拍，稳定地捕捉人物轮廓与花束。焦点清晰地对准人物，背景装饰呈现柔和的虚化效果。\n\n[背景]\n大理石地面上的奢华米色天鹅绒沙发，配有条纹靠垫。背景可见窗框与室内绿植，营造出异国情调的婚礼大厅感。右下角带有小巧的 Meta Threads 标志及白色手写签名“CHAse”。9:16 比例",
+    "category": "随手拍",
+    "tags": [
+      "随手拍"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/sanhua696/pet-prompt-gallery/main/images/snapshot/23201.webp"
+  }
+]
