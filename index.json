@@ -1,0 +1,83 @@
+{
+  "total": 1628,
+  "categories": [
+    {
+      "id": "poster",
+      "name": "海报设计",
+      "count": 150,
+      "path": "categories/poster.json"
+    },
+    {
+      "id": "anime",
+      "name": "动漫二次元",
+      "count": 150,
+      "path": "categories/anime.json"
+    },
+    {
+      "id": "illustration",
+      "name": "插画艺术",
+      "count": 150,
+      "path": "categories/illustration.json"
+    },
+    {
+      "id": "portrait",
+      "name": "人像写真",
+      "count": 150,
+      "path": "categories/portrait.json"
+    },
+    {
+      "id": "sexy",
+      "name": "性感写真",
+      "count": 150,
+      "path": "categories/sexy.json"
+    },
+    {
+      "id": "product",
+      "name": "产品电商",
+      "count": 137,
+      "path": "categories/product.json"
+    },
+    {
+      "id": "architecture",
+      "name": "建筑空间",
+      "count": 64,
+      "path": "categories/architecture.json"
+    },
+    {
+      "id": "vehicle",
+      "name": "车辆机械",
+      "count": 107,
+      "path": "categories/vehicle.json"
+    },
+    {
+      "id": "game",
+      "name": "游戏原画",
+      "count": 88,
+      "path": "categories/game.json"
+    },
+    {
+      "id": "styles",
+      "name": "画风图鉴",
+      "count": 32,
+      "path": "categories/styles.json"
+    },
+    {
+      "id": "snapshot",
+      "name": "随手拍",
+      "count": 150,
+      "path": "categories/snapshot.json"
+    },
+    {
+      "id": "cookbook",
+      "name": "视觉风格食谱",
+      "count": 150,
+      "path": "categories/cookbook.json"
+    },
+    {
+      "id": "nanobanana",
+      "name": "NanoBanana精选",
+      "count": 150,
+      "path": "categories/nanobanana.json"
+    }
+  ]
+}

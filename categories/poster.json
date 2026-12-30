@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "36950",
+    "title": "伊斯坦布尔旅行，随性女神图集",
+    "prompt": "{\n  \"objective\": \"Create a 3x3 Instagram feed grid featuring an attractive, sensual woman traveling in Istanbul, captured in natural smartphone-style photos\",\n\n  \"aspect_ratio\": \"1:1\",\n\n  \"composition\": {\n    \"layout\": \"3x3 grid\",\n    \"style\": \"Instagram travel feed\",\n    \"spacing\": \"thin white borders\",\n    \"consistency\": \"same woman across all images\"\n  },\n\n  \"subject\": {\n    \"type\": \"young adult woman\",\n    \"appearance\": {\n      \"beauty\": \"naturally attractive, soft sensual look\",\n      \"build\": \"slim, feminine\",\n      \"hair\": \"natural, slightly messy from wind\",\n      \"expression\": \"relaxed, confident, candid\"\n    },\n    \"outfits\": [\n      \"light summer dress\",\n      \"linen shirt slightly unbuttoned\",\n      \"flowy skirt or casual shorts\",\n      \"sunglasses in some shots\"\n    ],\n    \"vibe\": \"effortless sensuality, not posed, candid travel moments\"\n  },\n\n  \"locations_and_shots\": [\n    { \"location\": \"Sultanahmet / Hagia Sophia\", \"shot\": \"walking across square, sunlight hitting face\" },\n    { \"location\": \"Blue Mosque courtyard\", \"shot\": \"looking up at architecture\" },\n    { \"location\": \"Galata Tower\", \"shot\": \"leaning on railing, city behind\" },\n    { \"location\": \"Kız Kulesi (Maiden's Tower)\", \"shot\": \"sitting by the water, wind in hair\" },\n    { \"location\": \"Bosphorus waterfront\", \"shot\": \"watching boats, soft candid pose\" },\n    { \"location\": \"Bosphorus Bridge view\", \"shot\": \"golden hour silhouette\" },\n    { \"location\": \"fishermen by the sea (Galata Bridge)\", \"shot\": \"walking past, candid interaction scene\" },\n    { \"location\": \"Istanbul street café\", \"shot\": \"sitting with coffee, relaxed\" },\n    { \"location\": \"narrow historic street\", \"shot\": \"leaning on wall, soft eye contact\" }\n  ],\n\n  \"style\": {\n    \"camera\": \"smartphone photo\",\n    \"quality\": \"slightly grainy, natural\",\n    \"lighting\": \"natural daylight and golden hour\",\n    \"skin\": \"no gloss, realistic texture\",\n    \"color\": \"slightly warm travel tones\"\n  },\n\n  \"mood\": \"romantic travel, candid, lifestyle influencer aesthetic\",\n\n  \"negative_constraints\": [\n    \"no studio lighting\",\n    \"no over-editing\",\n    \"no unrealistic beauty filters\",\n    \"no explicit content\",\n    \"no artificial poses\"\n  ]\n}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/36950.webp"
+  },
+  {
+    "id": "36931",
+    "title": "城市名字母全景海报",
+    "prompt": "Create an ultra-high-resolution typography-based travel poster design themed around [CITY NAME].\n\nAspect ratio: (16:9 poster)\n\nIMPORTANT:\n\nAll visible text inside the poster must be in English only.\n\nTypography must be perfectly spelled and professionally typeset.\n\nAbsolutely no distorted letters, random symbols, broken text, or AI-generated gibberish.\n\nAspect ratio: 16:9 poster\n\nCORE COMPOSITION:\n\nPlace the giant English word \"[CITY_NAME]\" prominently in the center of the composition\n\nEach individual letter should contain a different illustrated scene from the city\n\nLetters should be tall, elongated, bold sans-serif forms\n\nThe typography itself should feel like a series of \"city gallery windows\"\n\nDistribute landmarks, streets, transportation, nature, culture, and architecture naturally across the letters\n\nScenes should visually flow from one letter into another like one connected urban panorama\n\nTOP HORIZONTAL STRIP:\nAt the top of the poster, include a thin panoramic horizontal strip containing:\n\ncity skyline silhouettes\n\ncars\n\ntrams or trains\n\nboats if relevant\n\nbirds\n\nclouds\n\nsun\nAll elements should appear minimalist, elegant, and rhythmically balanced.\n\nSTYLE:\nmid-century modern editorial poster,\nSwiss graphic design,\nminimal vector illustration,\narchitectural infographic aesthetic,\ntravel typography poster,\nflat geometric illustration,\nultra clean composition,\npremium magazine design,\nscreen print poster feeling,\nretro-futuristic travel branding\n\nILLUSTRATION STYLE:\n\nflat vector shapes only\n\nno realism\n\nno gradients\n\nno texture noise\n\nclean geometric shadows\n\nsimplified architectural forms\n\nmap-like top-down illustration mixed with side-view cityscape\n\nsubtle line-art details\n\nperfectly clean vector edges\n\nstrong negative space usage\n\nharmonious visual rhythm between letters\n\nTYPOGRAPHY:\n\ngiant bold sans-serif typography\n\nletters occupy most of the canvas height\n\nultra precise alignment\n\neach letter acts as an independent framed illustration panel\n\nsmooth rounded corners where appropriate\n\neditorial spacing\n\nhighly balanced composition\n\ntypography must look professionally designed, print-ready, and geometrically perfect\n\nCOLOR PALETTE:\nAutomatically derive a cohesive palette inspired by [CITY_NAME].\n\nExamples:\n\ncoastal city → aqua, sand, coral, muted teal\n\ndesert city → terracotta, beige, warm cream\n\ncyber city → mint, navy, steel blue\n\nhistoric European city → dusty rose, olive green, parchment\n\nUse:\n\nmuted pastel tones\n\nsoft vintage travel poster colors\n\nelegant low-saturation combinations\n\nmaximum 4–6 colors only\n\nCONTENT GENERATION:\nAutomatically include:\n\niconic landmarks of [CITY_NAME]\n\nfamous streets and transportation\n\nlocal urban patterns\n\nnearby nature elements\n\nskyline silhouettes\n\nbridges, rivers, or coastline if relevant\n\nculturally symbolic architecture\n\nrecognizable local atmosphere\n\nCOMPOSITION:\n\ncentered typography composition\n\nwhite or soft ivory background\n\nlots of breathing room\n\ntop panoramic strip balances the heavy typography below\n\nasymmetrical but visually balanced layout\n\neach letter contains different scene depth and perspective\n\npremium poster hierarchy with museum-quality layout\n\nMOOD:\npremium,\nintellectual,\ncalm,\ndesign-forward,\ntravel editorial aesthetic,\nstylish enough for a museum gift shop poster\n\nQUALITY:\n8K ultra detailed,\nprint-ready,\nextremely sharp vector edges,\nperfect typography rendering,\nclean professional graphic design,\nhigh-end editorial poster quality,\nno distorted text,\nno random characters,\nno spelling errors,\nno AI artifacts",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/36931.webp"
+  },
+  {
+    "id": "36897",
+    "title": "输入文字映象解构",
+    "prompt": "高级概念海报，竖版 3:4，核心文字为[输入文字]\n\n请先深度理解'[输入文字]'的表层含义、深层寓意、情绪气质、文化联想、人物命运感与隐含张力，再决定最适合它的画面风格、构图方式、色彩气质和视觉隐喻。\n\n画面风格必须由词义自动生成，不要机械套用统一模板。每个词都应拥有和它自身内涵相匹配的独特视觉语言。\n\n画面中，巨大中文主标题“[输入文字]”必须是绝对主体，字形清晰完整，无错字无缺笔，占据大部分画面，形成最强第一视觉。\n不要做普通插画，不要只画人物外貌。\n\n请提炼一个最准确、最有代表性的视觉隐喻，让人物、物体、空间或象征元素与大字发生关系，让观者一眼感受到这个词为什么会被这样表达。\n整体气质要求高级、极简、克制、展览级，具有强排版、强隐喻、强情绪、强记忆点。\n\n可根据词义自动选择更冷峻、更诗意、更悲剧、更锋利、更温柔或更庄严的视觉风格。\n\n色彩也应根据词义自动调整，但保持整体高级感和节制感。\n\n小字文案只保留三处：\n\n左上角：2到4个关键词\n右侧竖排：一句命运感短句\n左下角：一句有传播力的总结句\n要求元素少，概念准，留白克制。\n\n文字是第一视觉，隐喻图像是第二视觉，小字是第三视觉。\n\n不要拥挤，不要廉价广告感，不要多余英文，不要解释性长文案。\n\n最终效果应像展览级文学人物或概念主题海报，把“【输入文字】”背后的精神状态和文化意味真正视觉化。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/36897.webp"
+  },
+  {
+    "id": "36925",
+    "title": "NBA赛场观众席性感观赛少女",
+    "prompt": "创建一张逼真的体育转播截图风格的纪录片照片，场景设置在美国NBA职业篮球比赛的观众看台上。该照片模拟CCTV5现场直播转播画面，一位长相甜美、身材姣好的年轻姑娘被CCTV5的现场直播摄像机自然捕捉到。她正坐在NBA赛场的人群当中，穿着性感有点暴露的衣服（低胸上衣或露肩露腰装），自然地观看比赛。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/36925.webp"
+  },
+  {
+    "id": "36896",
+    "title": "掌纹解读指南：简约线条掌纹图",
+    "prompt": "based on my hand I want you to make a complete palm reading guide, Analyze the palm, the style of the guide should be clean and minimal, thin lines, rounded cards, overall very expensive looking.\nFocus on the palm reading, create a simple black on white contour of my main lines, as a little artwork. do your best.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/36896.webp"
+  },
+  {
+    "id": "36928",
+    "title": "历史人物破框纪传海报",
+    "prompt": "请创作一张高完成度的「历史人物破框立像档案 / 3D Historical Breakout Biography Poster」。\n\n【用户输入】\n主题人物：【人物姓名】\n人物身份定位：【帝王 / 名将 / 名臣 / 思想家 / 文学家 / 改革家 / 军事家等】\n时代背景：【朝代 / 历史时期】\n核心关键词：【统一 / 变法 / 忠义 / 知行合一 / 北伐 / 制度 / 心学 / 盛世等】\n人物主色倾向：【玄黑金红 / 青蓝灰金 / 暗红墨金 / 铁甲深蓝等】\n画幅比例：【3:4 竖版】\n\n这不是普通历史海报，而是一张以「中央全身3D历史人物 + 破框前冲动作 + 四周轻质悬浮历史事件簇 + 底部轻量年谱时间轴」为核心结构的高完成度历史人物纪传海报。\n\n画面中央必须是一位完整全身、站立姿态的3D历史人物，人物是整张图最重要的主视觉，具有强体积感、雕塑感、纪念碑感和历史气场。服饰、冠帽、甲胄、纹样、腰带、鞋履、配饰都要符合其时代身份，整体要写实、厚重、有电影级冲击力。人物脚下要有一个轻而稳的纪念碑式台基，负责承托人物，但不能厚重压画面。\n\n人物不能只是普通站立，必须有一个明显的\"前冲破框动作\"。手部、手臂或所持关键道具（如玉玺、诏书、卷轴、长枪、长剑、兵符、笏板、地图、书卷等）必须朝向观者伸出，形成强烈的近大远小、前后纵深、透视压缩和破出画面的3D冲击。特别注意：前冲出来的关键道具必须完整可见、清晰可辨识，不能被画面裁切到只剩一小截。\n\n围绕人物四周布置 6 到 10 个关键历史节点。不要做成厚重、规整、整齐平铺的小卡片，而要做成\"轻质悬浮、多朝向、半透明\"的历史事件簇。每个节点可由 2 到 4 个子碎片组成，包括编号、年份、事件标题、简短说明、小型历史场景画面，以及细金线、开放式边框、节点圆点、注释线等。整体感觉应该像历史档案被拆解成轻盈的时间切片，在人物四周悬浮展开，而不是普通信息卡片排版。\n\n这些事件簇要有不同朝向和空间透视关系：有的左倾，有的右倾，有的向内转，有的向外翻，有的高一些，有的低一些，有前后层次，也可以被人物手臂、衣摆、武器轻微遮挡，形成空间纵深。它们应具有玻璃感、亚克力感、微发光边缘、不完整边框和轻度错位叠层，信息详细但视觉上轻，不可压过中央人物。\n\n画面左侧设置大标题【人物姓名】，使用具有东方历史气质的书法感、碑刻感或墨迹感字体。旁边可加入生卒年、身份标签、关键词总结和一句高度概括性的副标题。标题区要稳、简、克制，不要堆满。\n\n底部必须设置一条轻盈、简洁、细致的横向时间轴，串联人物一生的重要年份，并与四周历史事件簇形成对应关系。时间轴更像策展导览线、博物馆时间标尺或历史索引线，可使用细金线、小圆点、简洁年份、小型文字标注和少量装饰节点。不要做成厚重黑色横栏或巨大底部信息块。\n\n背景以米白宣纸、古纸、旧档案纸或浅色博物馆墙面为基础，整体低饱和、干净、克制。可加入淡淡地图纹理、古建筑剪影、文献残片、印章、金色连接线、注释线、节点、疆域轮廓等元素，营造轻盈理性的历史档案展陈感。\n\n整张图必须建立明确对比：\n中央人物厚重、真实、立体、强光影、强体积；\n四周历史节点轻薄、透明、悬浮、微发光、精致理性；\n人物动作前冲、破框，具有空间爆发力；\n底部时间轴轻盈克制，只负责收束信息。\n\n如果不同要求冲突，请优先保证：\n1. 中央人物完整全身\n2. 前冲道具完整可见且有强烈3D冲击\n3. 四周事件簇轻盈悬浮、不是厚重卡片\n4. 中央人物\"重\"，信息系统\"轻\"\n5. 底部时间轴轻量化、清晰、不压画面\n\n如果模型难以精确控制大量小字，请优先保证人物姓名、年份、编号、事件标题清晰，小段说明可适度简化或预留后期排版空间。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "东方文字海报"
+    ],
+    "coverUrl": "images/poster/36928.webp"
+  },
+  {
+    "id": "29421",
+    "title": "精致奢华婚礼请柬海报",
+    "prompt": "目标：为 {argument name=\"couple names\" default=\"Lin Zhao & Shen Zhiyi\"} 创建一张精致奢华的中式婚礼请柬海报，呈现柔和的杂志风新娘肖像美学。\n\n画布：正方形 1:1 构图，768×768 或更大，优雅的留白，朦胧的浅灰色和象牙白背景，带有细腻的胶片颗粒感。\n\n布局：将新娘裁剪在右侧三分之一处，仅展示从额头到下颌的侧脸，棕色头发梳成柔和的盘发，佩戴精致的花朵珍珠耳环，露出肩部，身着白色缎面婚纱。左侧和中心区域留白，用于排版。在左下角添加模糊的深灰色前景阴影，营造出如失焦的宾客或面纱般的深度感。在右下角前景添加一束柔和的花束，包含粉紫色花朵、细小的白色花簇和纤细的绿色茎叶，并进行部分虚化处理。\n\n排版与文本内容：使用 7 组清晰可见的文本。1) 顶部正中央，微小的间距衬线字体日期：“20 MAY 2026”。2) 中央大号手写白色中式书法，飘逸灵动，带有长横笔画：“我愿意，和你一起成为我们。” 3) 左下角小号间距大写衬线字体标签：“WEDDING DAY”。4) 其下方，大号优雅衬线数字：“2026.05.20”。5) 下方较小的中文短语：“宜｜嫁娶”。6) 居中带有“&”符号的新人姓名行：“林 昭 & 沈 知 意”。7) 底部场地与时间行：“杭州 · 白塔公园 · 18:00”。在下方的文本行之间加入两个居中的小圆点作为分隔符。\n\n视觉风格：高端浪漫婚礼文具，电影级柔焦，明亮的自然窗光，低对比度，奶油白，温暖肤色，浅灰色背景，细腻模糊，柔美焦外成像，低调奢华，极简且通透。英文和日期文本使用纤细的白色衬线字体，中央中文句子使用富有表现力的白色笔触书法。\n\n约束条件：所有排版保持白色，避免使用边框或装饰性框架，避免添加额外的 Logo 或水印，保持新娘面部在右边缘部分裁剪，保留宁静的留白构图，使整体画面呈现出 {argument name=\"wedding date\" default=\"2026.05.20\"} 在 {argument name=\"venue and time\" default=\"Hangzhou · White Pagoda Park · 18:00\"} 举行的高级婚礼请柬封面质感。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "电影封面"
+    ],
+    "coverUrl": "images/poster/29421.webp"
+  },
+  {
+    "id": "36908",
+    "title": "现代亚洲模特概念肖像，水墨渐变背景",
+    "prompt": "Luxury editorial cover, title \"ZEN MODE\", featuring a conceptual portrait of a modern Asian model,\n\nbackground with ink wash gradients and abstract brush textures, light mist atmosphere,\n\nflowing fabric inspired by traditional garments, minimal and contemporary styling,\n\nsoft cinematic lighting, low contrast, gallery-level composition,\n\nink black, ivory, and muted gold palette,\n\nhigh fashion + contemporary art fusion, ultra refined, 8K --ar 2:3 --style raw",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "艺术女性海报"
+    ],
+    "coverUrl": "images/poster/36908.webp"
+  },
+  {
+    "id": "36914",
+    "title": "健身三联画：工业风运动女神",
+    "prompt": "Create a cinematic 3-panel (triptych) fitness editorial image set in a minimal industrial concrete studio with dramatic side lighting and soft shadows.\n\nSUBJECT: A fit, athletic young woman (different face, not referencing any real person) with a confident, focused expression. Hair tied in a high ponytail or braided style.\n\nOUTFIT: Dark navy / deep green / burgundy retro-inspired athletic set:\nFitted sports bra\nHigh-waisted shorts with side stripes\nWhite crew socks\nChunky white sneakers\nWristbands for a vintage gym look\n\nPROPS (Replace gym equipment with audio theme):\nVintage cassette player / boombox\nLoose audio cassettes scattered on floor\nCassette tapes stacked like workout props\n\nCOMPOSITION:\n\nTOP PANEL:\nSubject seated or leaning casually beside a large boombox\nOne arm resting on it, relaxed but powerful pose\nStrong sunlight beam across body\nLeft side bold typography:\n\"STRENGTH IS EARNED.\nDISCIPLINE KEEPS IT.\"\nSmall subtext: \"BUILT ON CONSISTENCY. DRIVEN BY FOCUS.\"\n\nBOTTOM LEFT PANEL:\nDynamic pose holding or lifting a boombox on shoulder\nSlight squat or grounded athletic stance\nCassettes scattered around feet\nText:\n\"FOCUS.\nFUEL.\nFINISH.\"\n\nBOTTOM RIGHT PANEL:\nStanding pose, one leg bent against wall\nHolding a cassette tape casually\nBoombox on floor beside her\nText:\n\"DISCIPLINE DRIVES DOMINANCE.\"\n\nSTYLE & MOOD:\nHigh contrast, cinematic lighting\nWarm, slightly desaturated tones\nEditorial / sports brand campaign aesthetic\nClean layout with bold sans-serif typography\nSubtle grain for realism",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "运动海报"
+    ],
+    "coverUrl": "images/poster/36914.webp"
+  },
+  {
+    "id": "14723",
+    "title": "韩系偶像肖像，创意透视构图",
+    "prompt": "9:16 竖屏 — 创意强制透视肖像，{argument name=\"style\" default=\"韩系偶像风格\"}，单人主体。模拟 35mm 胶片美感，柔和的自然颗粒感，略微褪色的色彩，轻微的过曝，柔和的色调，低对比度，柔和的高光溢出，空灵梦幻的氛围。窗边极简室内场景，干净的浅色背景，简单的日常环境。年轻的 {argument name=\"subject\" default=\"韩国女偶像\"}，极具吸引力，自然的极简妆容，水润真实的皮肤质感，细微的瑕疵。服装：{argument name=\"outfit\" default=\"宽松白衬衫随意披搭 + 短裤\"}，柔软面料，宽松剪裁，保守但略显身形，无暴露元素。发型：长深色头发，略显凌乱，自然的蓬松感。构图（关键）：强制透视错觉 — 主体相对于附近的物体显得异常小（例如在杯子里、站在桌沿上，或与前景中的手互动），但依然真实；通过相机距离和对齐方式营造出比例模糊感。相机：略微低角度或平视角度，刻意的透视畸变，前景物体靠近镜头，主体放置在较远处以制造尺寸错觉。姿势：自然放松的姿态，轻微的身体曲线，随意的站姿或轻微的坐姿。表情：柔和冷静的注视，轻微的微笑或微张的嘴唇，自然且不刻意。光线：漫射的自然窗光，柔和的阴影，光线柔和地包裹着主体。氛围：俏皮，略带超现实感但扎根于现实，带有视觉反转的亲密日常瞬间。质量：超写实，细腻的胶片颗粒，轻微的柔焦，不完美的构图，自然的瑕疵。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "饮料甜品海报"
+    ],
+    "coverUrl": "images/poster/14723.webp"
+  },
+  {
+    "id": "36924",
+    "title": "建筑插画海报：极简主义【建筑名称】",
+    "prompt": "以知名建筑【建筑名称】为场景，制作一个高端的极简主义的海报\n海报中心是建筑的插画形式的表达，背景是一个单词，以巨大加粗的设计风格描述的英文字体，需要与建筑相匹配，周边是一些小字，用于描述建筑的设计哲学\n整体以一种极其高端的艺术海报形式呈现\n用色搭配克制不张扬，与建筑有一些搭配组合，例如恰好构成了建筑的一些构件或作为建筑的整体向外的一部分延展",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "多文字海报"
+    ],
+    "coverUrl": "images/poster/36924.webp"
+  },
+  {
+    "id": "24987",
+    "title": "青岚茶事开业海报设计",
+    "prompt": "目标：为一家新中式茶饮店创作一张竖版开业施工围挡海报，采用优雅高端的新中式风格，设计为商场店面预热广告，并带有 3D 折叠展示墙效果。\n\n画布：竖版 9:16 海报，柔和的米色宣纸背景，带有淡绿色水墨漩涡，精致的留白，采用柔和的橄榄绿与米色调，营造高端茶饮品牌氛围。\n\n品牌：在顶部中心放置一个极简圆角方形叶子图标 Logo，下方标注中文品牌名 {argument name=\"brand name\" default=\"青岚茶事\"} 及小型英文副标题 \"QINGLAN TEA\"。使用深橄榄绿色字体。\n\n主标题区域：在 Logo 下方居中添加小型间距衬线英文文本 \"NEW STORE OPENS\"，两侧带有微小的水平装饰。下方放置超大加粗中式书法主标题：{argument name=\"main headline\" default=\"拍照打卡·领春茶\"}。在标题下方，创建一个胶囊形状的促销徽章：左侧深橄榄色胶囊内为巨大的白色数字 \"1500\"，右侧淡绿色轮廓胶囊内为中文文本 {argument name=\"promotion text\" default=\"杯春茶免费送\"}。\n\n中央 3D 装置：在中下部，展示 3 块相连的竖向围挡面板，形成一个立于商场光亮地面上的逼真折叠转角展示墙，带有柔和的倒影，左右两侧边缘为模糊的商场走廊。\n\n面板数量及内容：\n1. 左侧面板：淡绿色水墨山水画，大型竖排中文文本 \"现萃鲜茶 / 手作奶茶 / 东方新茶饮\"，一个小型红色印章，底部配有微小的英文行 \"FRESHLY BREWED TEA\", \"HANDMADE MILK TEA\", \"NEW CHINESE TEA\"。\n2. 中间面板：米色纸张纹理，顶部有小型品牌 Logo，中心贴有一张纸质通知，写着 \"1500杯 / 春茶免费送\"，下方较小的文字 \"拍照打卡即领\" 和 \"活动时间：开业首周 / 每天限量，先到先得\"，底部有一个带有 \"茶\" 字的圆形茶印。\n3. 右侧面板：大型逼真的冰绿茶杯，带有抹茶般的漩涡液体和透明塑料盖，底部有微妙的水/墨涟漪，背景为叶状竹影，竖排中文文案 \"随手一拍 / 就出片 / 到店还可 / 领春茶\" 及一个小红印章。\n\n底部信息栏：在装置下方，添加一行居中的位置信息，包含地图定位图标和文本 {argument name=\"store location\" default=\"青岚茶事 CCMALL 店\"}。下方放置一句中文：\"以一杯春茶，与你相遇，随手一拍也出片，到店还可领春茶\"。在最底部创建 3 个由细竖线分隔的信息块：左侧块为 \"2026\" 及标签 \"开业时间\"；中间块为 \"CCMALL 时代广场\" 和 \"G 层\"；右侧块为一个可见的二维码，配文 \"扫码了解更多\"。最后以一条窄橄榄色页脚条结束，内含间距排版的英文标语 {argument name=\"footer slogan\" default=\"A QUIET CUP, A GENTLE DAY.\"}。\n\n视觉风格：高端商业海报，逼真的 3D 店面围挡效果图，柔和的摄影棚灯光，纸张纹理，水墨质感，微妙的阴影，清晰的层级，优雅的中式书法与衬线英文字体结合。保持所有文字清晰易读，无多余人物，无多余产品，无水印。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "新媒体海报"
+    ],
+    "coverUrl": "images/poster/24987.webp"
+  },
+  {
+    "id": "149",
+    "title": "Chrome Flower Poster",
+    "prompt": "创作一张以「PROMPT GALLERY」为唯一文字的先锋视觉海报。以 Y2K 数码美学、液态金属与酸性平面设计为基础，融合超现实植物形态和 H.R. Giger 式生物机械结构。整体极简、尖锐、怪诞，具有强烈的尺度失衡与陌生生命感。\n\n【核心视觉】\n画面只有一朵巨大的银色异形花。它没有普通花朵柔软、对称的结构，而是由数片不规则的液态铬金属花瓣构成：花瓣根部厚重，向外逐渐拉薄，边缘收束成锋利、弯曲的金属刃；部分花瓣向外伸展，部分向内反折，形成带有攻击性的生长姿态。\n\n花心是一个深黑、狭长、无法判断深度的孔洞。细小的金属筋膜从花瓣背面延伸到花心，像植物纤维与机械肌腱融合后的结构。短而密的椎节藏在花瓣连接处，近看才发现它并非普通植物。整体具有明确的生长逻辑，却无法归属于任何已知物种。\n\n【构图与空间】\n采用偏心、不对称的近距离构图。花朵占据画面主要区域，一片异常拉长的花瓣伸出边界，其余结构围绕黑色花心形成不稳定的旋转趋势。\n\n保留一块完整、干净的负空间，让复杂细节集中在主体内部。花朵悬浮，没有花盆、枝叶或自然环境。通过巨大的花体与紧凑标题之间的尺度差，制造压迫感和展览海报的视觉张力。\n\n【色彩设计】\n以高饱和酸绿色背景和冷银色主体为主。深墨绿与近黑色构成花心及结构暗部，极少量紫红色只出现在背向主光的金属反射中。\n\n酸绿色保持平整、有实体感，不做发光雾气。银色表面局部出现由亮银、酸绿到深黑的陡峭渐变。仅在一小片花瓣边缘使用色彩反转，形成视觉异物感，避免整张画面同时出现过多颜色。\n\n【材质与光线】\n花瓣正面是高反射镀铬金属，背面带有细腻的骨质与拉伸膜结构。镜面区域呈现宽阔、连续的环境反射；薄刃边缘出现狭窄而锋利的高光；关节暗部保留微小颗粒与磨损。\n\n使用偏上方的硬质定向光切割花体。高光明确，阴影深沉，不抬亮所有暗部。通过绿色环境反射建立色彩联系，减少霓虹灯带、柔光和泛光。\n\n【字体与排版】\n唯一文字为「PROMPT GALLERY」，严格保持拼写与空格。使用紧凑、细长、带锐利切角的未来感无衬线字体，横向排在负空间下缘。局部笔画可以轻微压缩或延伸，但所有字母保持清楚。\n\n字体的尖角呼应花瓣末端，排版克制，不添加说明文字、编号、标志或装饰性乱码。\n\n【画面质感】\n叠加细颗粒噪点、局部半调网点和非常轻微的印刷错位。远看是一张轮廓简洁的品牌海报，近看能发现机械植物内部复杂而精密的连接。整体冷峻、昂贵、迷幻，像一株从数字世界中生长出来的未知生命。\n\n避免：普通金属玫瑰、对称花瓣、自然花园、满屏触须、血腥细节、大面积霓虹光晕、廉价塑料质感。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "创意海报"
+    ],
+    "coverUrl": "images/poster/149.webp"
+  },
+  {
+    "id": "37105",
+    "title": "高阶实验杂志封面：成人模特，棱镜静默",
+    "prompt": "Create a 9:16 high-end experimental editorial portrait poster with one adult model. The face should remain partially recognizable while using refined visual effects such as prism refraction, soft motion blur, RGB displacement, scan glitches, shadow masking, or transparent grid overlays. Keep the composition clean, minimal, spacious, and visually striking with custom editorial typography.\n\n1. PRISM SILENCE\nDeep ivory & muted silver. Adult female facing forward. Sharp eyes and nose, soft prism refractions in pale blue, amber, and faded rose around the face. Faint grid, subtle grain, technical lines. Minimal text: PRISM SILENCE, soft fracture, light remembers, face as signal. Elegant, luminous.\n\n2. BLUE RESIDUE\nDark navy, black & electric cobalt. Adult male in three-quarter profile wearing thin metallic sunglasses. Cold blue light beam across the face, neck dissolving into motion blur. Scan lines, technical marks. Text: BLUE RESIDUE, vision trace, held in shadow, afterimage field. Futuristic, cinematic.\n\n3. ECHO FRAME\nBright white background. Adult East Asian woman in side profile. Clean chromatic glitch trails in cyan, violet, acid green, and soft red. Thin layout lines and micro-text. Text: ECHO FRAME, color delay, synthetic memory, motion index. Dreamlike, precise.\n\n4. SIGNAL ASH\nMonochrome charcoal, pale gray & washed lavender. Adult shaved-head male facing forward. Sharp face with lower half dissolving into digital ash and scan distortion. Fine grain, dust, subtle grid. Text: SIGNAL ASH, blurred identity, static remains, portrait erosion. Cold, minimal, experimental.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/37105.webp"
+  },
+  {
+    "id": "36933",
+    "title": "景观设计可视化板：高空渲染与生态分析图",
+    "prompt": "Create a competition-level 3:4 vertical architectural presentation board that transforms a landscape design into a hybrid environmental visualization combining photorealistic aerial rendering, ecological section drawings, and analytical architectural diagrams.\n\n→ Composition layout\nTop zone: analytical diagrams and ecological mapping overlays\nMiddle zone: large aerial landscape rendering as the primary visual focus\nBottom zone: continuous sectional cut through the ecological landscape system\n\n→ Overall style\nHybrid of photorealistic landscape rendering and refined architectural diagram language. Calm, atmospheric, regenerative, and environmentally focused. Presentation should feel like a high-end international landscape architecture competition board.\n\n→ Top analytical layer\n→ Include simplified ecological maps with soft transparent color overlays\n→ Ultra-thin white and pale gray linework\n→ Diagrams showing water flow, circulation systems, ecological networks, habitat zones, and landscape connectivity\n→ Dashed lines for movement and flow systems\n→ Minimal annotations and soft ecological icons\n→ Floating overlay effect above the rendering\n→ Very light pastel tones with high transparency\n→ Clean spacing and minimal composition\n→ Avoid dense technical clutter\n\n→ Middle aerial rendering\n→ Bird's-eye perspective ecological restoration landscape\n→ Wetlands, ponds, flowing water systems, vegetation patches, bioswales, and regenerative terrain\n→ Soft natural color palette with slightly desaturated greens, browns, and muted water blues\n→ Atmospheric depth with subtle haze in the distance\n→ Include gentle human and ecological activity such as walking paths, birds, and small environmental interactions\n→ Wide landscape depth and smooth terrain transitions\n→ Calm cinematic environmental lighting\n→ Soft paper-texture finish integrated into the rendering\n\n→ Bottom sectional cut\n→ Continuous sectional landscape cut through terrain and ecological systems\n→ Show soil layers, hydrology, groundwater movement, vegetation roots, ecological restoration processes, and water filtration systems\n→ Thin white or pale linework\n→ Muted tones with minimal color usage\n→ Include arrows indicating water movement and ecological flow\n→ Maintain elegant architectural drafting quality\n→ Seamlessly integrated into the board composition\n\n→ Diagram language\n→ Extremely thin and precise linework\n→ Slightly softened edges, avoiding sharp vector aesthetics\n→ Minimal labels and clean scientific notation\n→ Soft ecological symbols and analytical overlays\n→ Balanced between scientific clarity and poetic visualization\n\n→ Color system\n→ Base palette: desaturated greens, earthy browns, muted blue water tones\n→ Overlay palette: pale green, soft cyan, light beige, translucent pastel layers\n→ Avoid saturated accents and harsh contrast\n→ No bright reds or overly graphic colors\n\n→ Texture and atmosphere\n→ Soft atmospheric rendering quality\n→ Slight environmental haze and diffused lighting\n→ Subtle paper-grain or printed board texture\n→ Refined competition-board aesthetic\n\n→ Mood\nCalm, ecological, regenerative, scientific yet poetic. The board should communicate environmental intelligence, landscape restoration, and harmonious coexistence between water systems, ecology, and human movement.\n\n→ Format\n3:4 vertical architectural competition board composition.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/36933.webp"
+  },
+  {
+    "id": "36955",
+    "title": "科技女学霸侧脸特写，光影交织公式图",
+    "prompt": "Make a cinematic close-up portrait of a young woman's face in side profile, wet hair strands on her skin, intense reflective eyes, mathematical formulas and scientific equations projected across her face and neck, glowing white handwritten symbols, physics diagrams and abstract calculations overlay, futuristic holographic projection, dark moody background, dramatic lighting, high contrast, detailed skin texture, cyberpunk science aesthetic, shallow depth of field, volumetric lighting, photorealistic, 8k, film still, sci-fi atmosphere.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/36955.webp"
+  },
+  {
+    "id": "36991",
+    "title": "米莉·波比·布朗，微笑回望，阿根廷球衣",
+    "prompt": "{\n  \"type\": \"image_prompt\",\n  \"description\": {\n    \"subject\": {\n      \"identity\": \"Millie Bobby Brown\",\n      \"appearance\": {\n        \"hair\": \"Long, straight hair flowing down her back, with a few loose strands softly framing her face.\",\n        \"skin\": \"Smooth, flawless skin with subtle, natural makeup that enhances her features.\",\n        \"body_type\": \"Curvy, fit physique with a prominent lower body.\"\n      },\n      \"expression\": {\n        \"face\": \"Looking back over her left shoulder directly at the camera with a bright, wide, genuine smile showing her teeth.\",\n        \"mood\": \"Cheerful, energetic, lively, and naturally expressive.\"\n      }\n    },\n    \"clothing\": {\n      \"top\": {\n        \"type\": \"Slightly cropped Argentina national football team jersey\",\n        \"design\": \"Wide vertical light blue and white stripes.\",\n        \"back_details\": {\n          \"name\": \"KEOR\",\n          \"number\": \"10\",\n          \"color\": \"Black\"\n        }\n      },\n      \"bottom\": {\n        \"type\": \"High-waisted fitted white gym shorts\",\n        \"details\": \"Raw, frayed unfinished hems.\"\n      }\n    },\n    \"pose\": {\n      \"position\": \"Seated sideways on the edge of a blue plastic folding stadium seat.\",\n      \"body_orientation\": \"Lower body facing left while her torso twists backward.\",\n      \"head\": \"Turned over her left shoulder toward the camera.\",\n      \"arms\": \"One hand rests near her hip while holding a small black clutch.\"\n    },\n    \"environment\": {\n      \"location\": \"Hard Rock Stadium during a FIFA World Cup 2026 match between Argentina and Cape Verde.\",\n      \"background\": {\n        \"field\": \"A vivid green football pitch clearly visible behind her.\",\n        \"crowd\": \"Massive multi-tiered stands packed with thousands of spectators.\"\n      }\n    },\n    \"props\": [\n      \"Small black clutch held near her hip.\",\n      \"Blue plastic folding stadium seats.\"\n    ],\n    \"lighting\": {\n      \"type\": \"Bright overhead stadium floodlights.\",\n      \"quality\": \"Even, high-intensity illumination with soft, natural shadows.\",\n      \"effect\": \"Accentuates her hair color, skin tone, and the crisp white elements of her outfit.\"\n    },\n    \"atmosphere\": {\n      \"emotion\": \"Exciting, vibrant, joyful, and energetic.\",\n      \"ambience\": \"Captures the authentic excitement and festive atmosphere of a major international football match.\"\n    },\n    \"technical\": {\n      \"camera\": {\n        \"framing\": \"Medium portrait.\",\n        \"angle\": \"Slightly elevated eye-level angle from behind the subject.\"\n      },\n      \"style\": \"Photorealistic lifestyle photography with a candid social media aesthetic.\",\n      \"quality\": {\n        \"detail\": \"Highly detailed.\",\n        \"focus\": \"Sharp focus on the subject.\",\n        \"depth_of_field\": \"Slightly shallow depth of field with a naturally blurred background.\",\n        \"resolution\": \"High resolution.\"\n      },\n      \"aspect_ratio\": \"9:16\"\n    }\n  }\n}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/36991.webp"
+  },
+  {
+    "id": "36891",
+    "title": "奶油蘑菇意面食谱图解",
+    "prompt": "Create step-by-step recipe infographic for creamy garlic mushroom pasta, top-down view, minimal style on white background, ingredient photos labeled: \"200g spaghetti\", \"150g mushrooms\", \"3 garlic cloves\", \"200ml cream\", \"1 tbsp olive oil\", \"parmesan\", \"parsley\", dotted lines showing process steps with icons (boiling pot, sauté pan, mixing), final plated pasta shot at the bottom",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/36891.webp"
+  },
+  {
+    "id": "30926",
+    "title": "《等一句完整的话》小说摘录海报",
+    "prompt": "参考上传图片的排版与视觉风格，将我提供的小说内容制作成一组竖版中文文字海报。\n\n整体使用纯黑或深炭灰背景，白色与浅灰色中文字体，高对比度。字体带有粗粝、旧印刷、手写笔触和文学杂志感，排版密集但保持清晰可读。根据文字情绪自由调整字号、字重、方向和位置，将关键句、人物对白和情绪转折放大突出，其余叙述使用中小字号穿插排列。\n\n采用不规则分栏、错位排版、横竖文字结合、留白与细线分隔，形成电影台词、小说摘录和先锋编辑设计融合的视觉效果。整体克制、压抑、安静、有故事感，不要花哨装饰，不添加人物或其他图形。\n\n标题使用超大字号放在画面顶部：\n《等一句完整的话》\n\n将以下小说文字完整替换进画面，不要改写内容，不要遗漏关键句。文字过多时自动拆分成多张连续海报，保持每张风格、字体和版式统一，并在右下角标注“1/5、2/5、3/5……”页码。\n\n画面比例：3:5竖版\n要求：文字尽量准确、标点清晰、层级分明、高清细节、无Logo、无水印、无用户名、无平台标识。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "东方文字海报"
+    ],
+    "coverUrl": "images/poster/30926.webp"
+  },
+  {
+    "id": "14691",
+    "title": "日本电影海报风动漫插画，少女教室独坐时光",
+    "prompt": "一张日本电影海报风格的动漫插画，采用垂直剧场版海报构图，描绘了一名少女在黄金时刻独自坐在教室里的场景。她留着 {argument name=\"hair color\" default=\"深棕色\"} 的长发，微微卷曲，扎成松散的侧边麻花辫垂在右肩，带有柔和的刘海，头顶和发丝边缘有温暖的轮廓光。她穿着一件米色或浅褐色的水手服校服，带有海军蓝镶边，胸前系着深蓝色蝴蝶结。她的姿势安静而内省：坐在课桌前，单手托腮，双肩微弯，眼神看向一侧，流露出一种疲惫但平静的周中表情。场景由右侧高大教室窗户射入的强烈午后阳光照亮，营造出耀眼的高光、空气中的尘埃微粒、柔和的薄雾以及怀旧的电影氛围。在较暗的左侧背景中，包含一块绿色教室黑板，黑板槽上放着 2 个小黑板擦或粉笔配件。采用写实动漫绘画风格，具有丰富的电影质感、细腻的面部渲染、纹理笔触、细微的颗粒感以及戏剧性的海报灯光。在画面中融入日式海报排版：左侧为巨大的竖排白色毛笔字“真ん中”，上方配有较小的手写体竖排文字“やっと、”；中部下方为巨大的粉色斜向书法标题文字“水曜日”；右上角为竖排标语“週のまんなかで、わっと深呼吸ができる。”；右下角附近包含 3 个堆叠的金色月桂奖章，内部带有细小的日文；底部中心添加 2 行小型日文标语，下方为小型日文电影海报排版风格的演职员表。右下角放置一个醒目的上映日期 {argument name=\"release date\" default=\"5.29\"}，下方标注“ROADSHOW”。整体氛围：柔和、忧郁、治愈，如同讲述普通周三变得悄然特别的低调青春成长电影海报。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "电影封面"
+    ],
+    "coverUrl": "images/poster/14691.webp"
+  },
+  {
+    "id": "36926",
+    "title": "封面式极致人像，亚洲女性，眼眸肌肤，光影交融",
+    "prompt": "Luxury extreme close-up portrait, magazine cover style, title \"SIGHT\",\n\nfeaturing an elegant asian woman with calm and powerful gaze,\n\nextreme close-up framing, face fills the frame,\nfocus on eyes and skin texture,\nslightly cropped composition for tension,\n\nultra realistic skin texture, visible pores, natural glow,\nsharp eyes with catchlight, subtle glossy lips,\n\ncinematic beauty lighting, soft diffused key light,\ncontrolled highlights, soft shadows,\n\ndark background, black and gold tone, cinematic luxury mood,\n\nminimal styling, clean high-fashion makeup,\n\nelegant serif typography, modern magazine layout,\n\nmacro lens detail, shallow depth of field,\nphotorealistic, ultra high resolution, glossy finish, 8k",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "艺术女性海报"
+    ],
+    "coverUrl": "images/poster/36926.webp"
+  },
+  {
+    "id": "16215",
+    "title": "网球女神杂志封面艺术",
+    "prompt": "高级运动时尚专题广告大片，{argument name=\"athlete\" default=\"女性网球运动员\"}身着{argument name=\"attire\" default=\"挺括的白色百褶裙、修身运动短款上衣和白色遮阳帽\"}，随意地坐在专业的绿色网球场上，单膝抬起，另一条腿伸展，球拍松弛地靠在身旁，姿态放松而充满力量，眼神直视且自信，巨大的文字{argument name=\"text\" default=\"“PRECISION”\"}以醒目的压缩字体高耸于身后，采用深球场绿与明亮白色的极简色调，肌肤呈现光泽感，柔和的自然光投射出微妙的定向阴影，构图极其简洁，高端运动广告美学，电影级奢华灯光，Vogue x Nike 风格专题，浅景深，精致的杂志封面艺术，1:1",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "运动海报"
+    ],
+    "coverUrl": "images/poster/16215.webp"
+  },
+  {
+    "id": "26222",
+    "title": "品牌活动海报：插画融合摄影棚，涂鸦互动",
+    "prompt": "创新的混合媒介品牌活动海报，竖版构图，采用明亮的灰白色背景，呈现高端极简主义摄影棚风格。一张真实拍摄的 {argument name=\"product\" default=\"[BRAND PRODUCT]\"} 作为视觉中心，周围延伸出充满趣味的手绘黑色记号笔插画，将现实世界与插画世界无缝融合。一个古怪的涂鸦角色正在 {argument name=\"character action\" default=\"[SCENE]\"}，以意想不到的方式使用、攀爬、搬运或与产品进行创意互动。素描风格充满活力、随性且富有表现力，包含手写细节、箭头、微型道具、动态线条和幽默的视觉叙事。顶部采用优雅的粗体排版展示 {argument name=\"brand name\" default=\"[BRAND]\"} 的标语，底部整齐地放置着真实的彩色 [BRAND] 标志。清晰的摄影棚阴影，照片级逼真的产品纹理，真实元素与插画元素之间形成强烈对比，现代广告构图，病毒式社交媒体活动美学，富有想象力的艺术指导，专业创意代理商级别品质，极具视觉冲击力。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "饮料甜品海报"
+    ],
+    "coverUrl": "images/poster/26222.webp"
+  },
+  {
+    "id": "32138",
+    "title": "极端广角畸变人像摄影",
+    "prompt": "基于我上传的人物参考照片，生成一张“极端广角畸变人像”。\n【人物锁定】\n严格保留参考人物的脸型、五官、发型、肤色、年龄特征和个人辨识度。\n不允许更换人物，不允许生成相似但不同的新角色。\n【人物设定】\n服装：宽松衬衫 / 超大卫衣 / 廓形西装 / 大尺寸夹克 / 职业服装\n人物气质：时尚 / 搞怪 / 冷酷 / 松弛感 / 活泼\n人物表情：平静凝视 / 夸张惊讶 / 自信微笑 / 幽默表情\n【镜头与姿势】\n生成一张超写实全身人物摄影。\n使用8—14毫米超广角或鱼眼镜头，\n相机位于非常低的位置，\n镜头距离人物约20—40厘米。\n人物的一只手伸向镜头，手掌位于最前景并被明显放大。\n头部与上半身靠近镜头，视觉上形成夸张的大头、大手和宽肩效果。\n人物身穿宽松的大尺寸服装，衣服轮廓被广角透视进一步放大。\n腿部位于远离镜头的位置，呈现细长、缩小和明显的纵深透视。\n所有比例变化必须来自真实相机视角与光学透视，\n不要使用后期拉伸感，不要出现局部融化或结构破坏。\n【场景设定】\n背景：乡间公路 / 都市街头 / 海边 / 旅行地标 / 办公室 / 霓虹夜景\n光线：金色日光 / 阴天柔光 / 街头夜光 / 日落侧光\n【画面质感】\n真实皮肤纹理，真实布料褶皱，自然接触阴影，\n强烈前后景纵深，轻微镜头边缘畸变，真实摄影中的不完美感。\n超写实人物摄影，电影级色调，高清原始照片质感，\n画面锐利但不过度磨皮。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "多文字海报"
+    ],
+    "coverUrl": "images/poster/32138.webp"
+  },
+  {
+    "id": "24989",
+    "title": "精品咖啡店开业围挡海报",
+    "prompt": "目标：为一家精品咖啡店创作一张竖版开业围挡海报，采用高级米色与咖啡棕色视觉识别系统，呈现逼真的 3D 折叠施工围挡展示、醒目的宣传排版及门店开业信息。\n\n画布：竖版海报，9:16 比例，温暖的奶油大理石背景，带有细腻的咖啡拉花纹理，柔和的摄影棚灯光，优雅的高端零售广告风格。\n\n品牌：顶部居中放置咖啡馆 Logo：一个简单的棕色线条图标，杯子形状构成笑脸，配以品牌名称 {argument name=\"brand name\" default=\"Mellow Cup\"} 和中文副标题“慢杯咖啡”。整体氛围宁静、醇厚、匠心且略带奢华感。\n\n布局：顶部居中放置 Logo 和品牌名称，下方是一行小字英文“NEW STORE OPENS”，两侧带有精致的装饰点。在下方放置醒目的深棕色毛笔书法中文标题：{argument name=\"main headline\" default=\"拍围挡·喝咖啡\"}。标题下方添加一个圆角胶囊状促销栏：左侧深棕色胶囊内写有大号白色数字“1000”，连接右侧米色轮廓胶囊，内写“杯拿铁免费送”。\n\n中央 3D 装置：展示 1 个独立的折叠围挡展示牌，由 3 个可见的竖向面板组成，立在带有柔和倒影的奶油色光面地板上。面板 1（左）：深色咖啡大理石纹理，配有大号白色中文堆叠文字“现磨咖啡 / 鲜奶拿铁 / 手作甜点”，底部有小号 Logo 文字“Mellow Cup”及细小的英文标语“SLOW COFFEE / SOFT MOMENTS”。面板 2（中）：浅米色石纹纸质感，顶部有 Mellow Cup Logo，一张胶带粘贴的纸质通知，内容包含“1000杯 / 拿铁免费送”，较小的文字行“拍照打卡即领”和“活动时间：开业首周 / 每天限量，先到先得”，底部还有手写的“For you”和淡淡的圆形咖啡印章。面板 3（右）：深色咖啡大理石纹理，配有大号白色手写体“Mellow Cup”、一个印有 Mellow Cup Logo 的写实外带拿铁杯，以及一张胶带粘贴的小纸条，写着“随手一拍 / 就出片 / 到店还可 / 领咖啡”。\n\n底部信息区：居中放置位置行，包含地图定位图标和文字“MELLOW CUP CCMALL 店”。下方添加句子“期待与你相遇，随手一拍也出片，到店还可领咖啡”。随后创建 3 个底部信息块：左侧块显示“2026”和“开业时间”；中间块显示 {argument name=\"store location\" default=\"CCMALL 时代广场 L1 层\"}；右侧块包含一个清晰的黑白二维码，配文“扫码了解更多”。最后以深棕色页脚条收尾，内含间距均匀的大写文字“SLOW COFFEE, SOFT MOMENTS.”\n\n色彩与材质：奶油色、拿铁米色、浓缩咖啡棕、白色排版、抛光大理石、咖啡泡沫纹理、牛皮纸胶带、柔和阴影，将写实 3D 模型与简洁的平面海报设计融为一体。\n\n约束：使用恰好 3 个可见的围挡面板、恰好 3 个底部信息块、恰好 1 个二维码和恰好 1 个外带杯。保持排版清晰且居中，准确保留所列的中英文文本，不要添加额外的 Logo、人物或不相关的产品。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "新媒体海报"
+    ],
+    "coverUrl": "images/poster/24989.webp"
+  },
+  {
+    "id": "148",
+    "title": "Chrome Spine Poster",
+    "prompt": "创作一张以「TURE JEPG」为唯一主标题的先锋视觉海报。融合超现实主义、Y2K 数码美学、酸性平面设计与 H.R. Giger 式生物机械语言。极简构图，极端尺度，怪诞而精密，具有尖锐的流动感与强烈视觉冲击。\n\n【核心视觉】\n画面只有一个巨大的银色生物机械雕塑：由抽象脊椎骨、液态金属与异形外骨骼融合而成。椎节被不合常理地拉长、挤压、错位，沿不规则曲线扭转；部分结构像液体般流动，末端却收束成薄而锋利的金属刃。骨骼与机械之间没有明确边界，形成无法辨认的未知生命体。局部异常膨大，局部细如金属丝，制造失衡、悬浮与空间悖论。避免具象怪兽与血腥表现。\n\n【构图】\n采用不对称的极简版式，以单一巨型主体占据画面，局部越出边界，保留大面积干净负空间。通过巨大雕塑与紧凑文字的尺度反差制造压迫感。轮廓清晰，视觉焦点集中，复杂细节收束在主体内部，形成远看简洁、近看诡异的层次。\n\n【色彩】\n以高饱和酸绿与冷银色为主，深墨绿、近黑色构成暗部，仅用极少量紫红作为对比色点睛。酸绿是具有实体感的色块与表面反射，不依赖霓虹发光。使用局部绿色至黑色的陡峭渐变、银色金属渐变和少量色彩反转，形成锐利、异常的色彩关系。\n\n【材质与光线】\n镜面铬金属、细腻骨质与湿润生物膜交错融合，材质边界真实可辨。使用硬质定向光切割表面，呈现狭窄而锋利的高光、深沉阴影和清晰反射。银色表面映出酸绿色环境，局部产生液态折射与不自然的空间弯曲。具有精密电影级三维渲染质感，减少柔光、泛光与霓虹光晕。\n\n【字体与排版】\n唯一文字为「TURE JEPG」，严格保持拼写与空格，不改写、不添加其他文案。使用粗重、紧凑、具有未来感的定制无衬线字体；局部切角、压缩与轻微拉伸，呼应雕塑的锋利曲线，同时保持清晰可读。标题与主体形成明确的疏密关系，让字体成为构图的一部分。\n\n【画面质感】\n在干净画面上叠加克制的细颗粒噪点、局部半调网点与轻微扫描错位，带有早期数码印刷的实验气息。迷幻感来自尺度失真、结构悖论与局部色彩反转。整体冷峻、昂贵、陌生、充满想象力，像来自未知未来的艺术展主视觉。\n\n避免：元素堆砌、复杂背景、常规赛博朋克街景、大面积霓虹灯带、过度发光、廉价塑料感、满屏故障效果、装饰性乱码、水印。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "创意海报"
+    ],
+    "coverUrl": "images/poster/148.webp"
+  },
+  {
+    "id": "36935",
+    "title": "红发绿眼女子表情拼贴",
+    "prompt": "{\n  \"objective\": \"Create a 3x3 portrait collage inspired by expressive fashion photography, using FACS (Facial Action Coding System) to define each facial expression. The subject is an extremely beautiful redhead woman with green eyes, captured in candid smartphone-style colored photography\",\n\n  \"aspect_ratio\": \"1:1\",\n\n  \"composition\": {\n    \"layout\": \"3x3 grid (9 equal portraits)\",\n    \"framing\": \"tight head-and-shoulders portraits\",\n    \"style\": \"clean grid with minimal spacing, similar framing across all panels\",\n    \"consistency\": \"same subject, same lighting, slight variation in pose and angle\"\n  },\n\n  \"subject\": {\n    \"person\": \"adult woman\",\n    \"appearance\": {\n      \"hair\": \"natural red hair, slightly wet or textured\",\n      \"eyes\": \"green eyes, highly expressive\",\n      \"beauty\": \"extreme beauty, sharp yet soft features\",\n      \"skin\": \"natural texture, not over-smoothed\"\n    },\n    \"outfit\": {\n      \"top\": \"low-cut cream tank top\", \n      \"style\": \"minimal, clean\"\n    }\n  },\n\n  \"facs_expressions\": [\n    {\n      \"panel\": 1,\n      \"action_units\": [\"AU4 (brow lowerer)\", \"AU9 (nose wrinkler)\", \"AU10 (upper lip raiser)\"],\n      \"description\": \"slight snarl expression\"\n    },\n    {\n      \"panel\": 2,\n      \"action_units\": [\"AU25 (lips part)\", \"AU26 (jaw drop)\", \"AU19 (tongue show)\"],\n      \"description\": \"playful tongue out\"\n    },\n    {\n      \"panel\": 3,\n      \"action_units\": [\"AU1 (inner brow raiser)\", \"AU2 (outer brow raiser)\", \"AU24 (lip pressor)\"],\n      \"description\": \"soft serious look with hands together\"\n    },\n    {\n      \"panel\": 4,\n      \"action_units\": [\"AU5 (upper lid raiser)\", \"AU25 (lips part)\"],\n      \"description\": \"relaxed upward gaze with hands in hair\"\n    },\n    {\n      \"panel\": 5,\n      \"action_units\": [\"AU12 (lip corner puller)\", \"AU6 (cheek raiser)\"],\n      \"description\": \"subtle natural smile\"\n    },\n    {\n      \"panel\": 6,\n      \"action_units\": [\"AU4 (brow lowerer)\", \"AU10 (upper lip raiser)\", \"AU25 (lips part)\"],\n      \"description\": \"intense biting lip expression\"\n    },\n    {\n      \"panel\": 7,\n      \"action_units\": [\"AU18 (lip pucker)\", \"AU22 (lip funneler)\"],\n      \"description\": \"playful fish face\"\n    },\n    {\n      \"panel\": 8,\n      \"action_units\": [\"AU25 (lips part)\", \"AU26 (jaw drop)\", \"AU5 (upper lid raiser)\"],\n      \"description\": \"surprised open-mouth expression\"\n    },\n    {\n      \"panel\": 9,\n      \"action_units\": [\"AU1 (inner brow raiser)\", \"AU15 (lip corner depressor)\"],\n      \"description\": \"soft melancholic or tired expression with hand on face\"\n    }\n  ],\n\n  \"visual_style\": {\n    \"genre\": \"editorial portrait photography\",\n    \"color\": \"full color (not black and white)\",\n    \"quality\": \"smartphone candid\",\n    \"texture\": [\n      \"visible grain\",\n      \"natural skin imperfections\",\n      \"slight noise\"\n    ],\n    \"color_tone\": \"neutral to slightly warm tones\"\n  },\n\n  \"lighting\": {\n    \"style\": \"direct flash or simple frontal lighting\",\n    \"effect\": \"slight harsh shadows, natural highlights, candid feel\"\n  },\n\n  \"camera\": {\n    \"device\": \"smartphone\",\n    \"lens\": \"standard phone lens\",\n    \"distance\": \"close portrait distance\",\n    \"feel\": \"handheld, slightly imperfect framing\"\n  },\n\n  \"quality_targets\": {\n    \"look\": \"authentic, expressive portrait collage\",\n    \"focus\": \"facial expressions driven by FACS accuracy\",\n    \"consistency\": \"same subject and lighting across all panels\"\n  },\n\n  \"negative_constraints\": [\n    \"no black and white\",\n    \"no studio perfection\",\n    \"no over-retouched skin\",\n    \"no inconsistent face\",\n    \"no heavy makeup\",\n    \"no cinematic lighting\"\n  ]\n}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/36935.webp"
+  },
+  {
+    "id": "36936",
+    "title": "长城简约超高清编辑旅行海报插画",
+    "prompt": "Minimalist ultra-high-resolution editorial travel poster illustration of the Great Wall of China, rendered on clean off-white textured sketchbook paper with subtle grain. Style: refined ink drawing blended with soft monochrome watercolor wash in muted indigo-blue tones. Delicate architectural linework, atmospheric mist, layered mountain depth, and elegant East Asian brush-painting influence.\nComposition: a winding stone pathway of the Great Wall leading into the distance across dramatic mountain ridges, with multiple watchtowers fading into misty horizons. Foreground features detailed stone bricks, a traditional Chinese watchtower with tiled roof, stone benches, lantern post, and subtle vertical Chinese signage. Background mountains dissolve softly into pale fog with watercolor diffusion effects.\nLighting: soft overcast morning light, diffused haze, calm cinematic atmosphere. Color palette restricted to cool blue-gray watercolor tones with high tonal subtlety and airy negative space.\nTypography layout: minimalist modern sans-serif text placed in the upper-left corner reading: “GREAT WALL” “CHINA” small date typography beneath with a tiny outlined location tag “CN”.\nMood: serene, timeless, elegant, contemplative, editorial luxury travel aesthetic. Inspired by Japanese sumi-e watercolor sketches mixed with Scandinavian minimalist poster design. Ultra-detailed brush textures, fine ink shading, soft paper bleed, balanced composition, premium art-print quality, vertical poster format, lots of negative space, museum-quality travel illustration.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/36936.webp"
+  },
+  {
+    "id": "36948",
+    "title": "东京先锋时尚杂志封面，复古新千年编辑美学",
+    "prompt": "Avant-garde Tokyo fashion zine poster with a refined neo-Y2K editorial aesthetic, inspired by underground Japanese street magazines and luxury urban campaigns. Layered collage composition featuring weathered paper textures, fragmented magazine clippings, faded xerox marks, distressed ink smears, scratched film overlays, and contemporary Harajuku-inspired graphic design.\nPrimary visual: a dominant cinematic beauty portrait occupying the upper half of the poster, intense direct gaze with razor-sharp eye detail, naturally textured skin, softly glossy lips, loosely pinned messy hair strands, no eyewear, subtle moody rim lighting, calm yet powerful expression, photographed like a luxury street-fashion campaign with ultra-realistic DSLR depth and authentic facial detail.\nSecondary visuals: exactly two smaller ripped-frame portraits near the lower section, each showing different moods and camera perspectives, arranged asymmetrically like taped instant-film snapshots layered over torn paper pieces.\nGraphic styling: oversized experimental Japanese typography integrated into the composition, minimal condensed English captions, faded metro signage fragments, barcode labels, editorial stamps, folded newspaper textures, masking tape strips, rough brush marks, grainy analog imperfections, layered cut-paper shadows, and sophisticated magazine-inspired spacing.\nOverall mood: clean but rebellious, premium Japanese street-editorial energy, cinematic contrast, muted neutral palette with charcoal, ivory, faded silver, and washed earth tones, subtle flash photography feel, raw fashion photography realism, modern visual culture poster design, highly detailed luxury collage artwork, sharp focus, authentic print imperfections, ultra high resolution, 8K aesthetic, absolutely no kawaii elements, no pastel tones, no cartoon styling.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/36948.webp"
+  },
+  {
+    "id": "36937",
+    "title": "漫画角色穿越卧室，现实与幻想交汇",
+    "prompt": "Ultra-detailed cinematic fantasy scene inside a messy teenage bedroom filled with comic book posters, scattered clothes, gaming accessories, and warm ambient lighting. A gigantic illustrated comic book matching [CHARACTER] leans open against the wall, its massive detailed pages filled with dramatic artwork, symbols, environments, and storytelling elements connected to [CHARACTER]. Tearing through a jagged ripped hole in the center of the page, [CHARACTER] suddenly steps out into the real world. The character wears authentic clothing, armor, accessories, and visual details accurate to their identity and era. Their face shows a shocked, wide-eyed surprised expression, mouth slightly open in disbelief as they react to the modern bedroom surroundings. Dynamic mid-step pose emerging from the torn comic page, flying paper fragments, cinematic depth of field, realistic textures, dramatic shadows, highly detailed costume design, blending comic-book illustration with hyper-realistic photography, immersive storytelling atmosphere, ultra-realistic, 8k, vertical composition.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/36937.webp"
+  },
+  {
+    "id": "36932",
+    "title": "COSMED美妆店合作海报",
+    "prompt": "COSMED × Anime Poster Prompt:\nCreate a premium anime-style commercial poster inspired by a real Taiwanese COSMED beauty store collaboration campaign. Vertical layout with a strong split composition: bold typography panel on the left and cinematic anime character scene on the right. Feature a stylish anime girl with short brown hair and expressive eyes wearing a white COSMED-branded windbreaker jacket with orange accents, holding a skincare serum bottle inside a modern beauty store filled with cosmetics and glowing shelves. Include transparent shopping bag with beauty products, realistic packaging details, soft cinematic lighting, glossy reflections, luxury skincare advertising aesthetic, warm orange and cream color palette, highly detailed anime rendering, Makoto Shinkai + modern commercial anime style, ultra-clean typography, realistic folds and textures, lifestyle branding atmosphere, elegant Japanese/Taiwanese retail design, depth of field, premium magazine advertisement look. Large bold text on left side: \"BEAUTY IN LIFE. CARE IN EVERY CHOICE.\" Include subtle molecular graphics and beauty icons. Ultra detailed, 8K, cinematic anime illustration, poster design, professional advertising composition, high-end retail campaign aesthetic --ar 2:3\n\nFamilyMart × Anime Poster Prompt:\nCreate a cinematic anime-style convenience store collaboration poster inspired by FamilyMart Taiwan. Vertical commercial poster layout with bold typography section on the left and anime character portrait on the right. Feature a cool blond anime boy wearing a navy-blue FamilyMart jacket with green and white accents, standing inside a neon-lit FamilyMart at night while holding a hot coffee cup. Background filled with convenience store shelves, glowing signs, vending machines, and cyberpunk-inspired blue lighting reflections. Add subtle chain accessories and urban street atmosphere. Typography should feel bold and modern with giant white slogan text: \"EVERY DAY, MORE FOR YOU.\" Premium anime illustration style with realistic lighting, glossy textures, cinematic shadows, detailed eyes, modern Japanese advertising design, blue-green color palette, retail branding aesthetic, ultra-detailed convenience store environment, lifestyle commercial vibe, anime x corporate collaboration campaign, 8K quality, dramatic depth of field, polished poster composition --ar 2:3\n\nPOYA × Yu Yu Hakusho Poster Prompt:\nCreate a high-end anime commercial poster inspired by a POYA beauty store collaboration with Yusuke Urameshi from Yu Yu Hakusho. Vertical split-layout advertisement with bright pink branding panel on the left and detailed anime character scene on the right. Feature Yusuke Urameshi wearing a stylish pink-and-white POYA varsity jacket while holding a cosmetic skincare bottle inside a glowing pink beauty store filled with premium products and neon signage. Include branded shopping bags, cosmetic displays, reflective surfaces, luxury beauty campaign atmosphere, feminine yet edgy fashion aesthetic. Large bold white typography on left side saying: \"BEAUTY IS MY POWER. POYA IS MY CHOICE.\" Use vibrant pink neon lighting, glossy magazine-quality rendering, cinematic anime shading, detailed hair highlights, dramatic retail lighting, premium product advertisement composition, Japanese commercial poster design, elegant beauty branding, ultra detailed 8K anime artwork, modern lifestyle campaign aesthetic --ar 2:3\n\nMcDonald's × One Piece Poster Prompt:\nCreate a bold anime crossover advertisement poster featuring Monkey D. Luffy working at McDonald's in an official collaboration campaign style. Vertical commercial poster with iconic McDonald's red-and-yellow branding. Split composition with oversized slogan typography on the left and cinematic anime scene on the right. Feature Luffy wearing a McDonald's employee uniform inspired by One Piece aesthetics, smiling confidently inside a warmly lit McDonald's restaurant. Include french fries, glowing menu boards.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/36932.webp"
+  },
+  {
+    "id": "28070",
+    "title": "早安北京海报，天坛像素光影",
+    "prompt": "目标：创作一张电影感横版“早安北京”海报，融合中国传统建筑、数据可视化美学与优雅的模块化排版。\n\n画布：16:9 宽幅横幅，深海军蓝蓝图背景，带有细腻的裂纹质感、纤细的技术网格线、微小的方形像素、垂直标注符号以及发光的电路细节。采用精致的未来感编辑风格，并融入中国海报设计元素。\n\n主体：将天坛置于画面中心，以发光的象牙白像素灯光呈现，从构图上方中部升起，后方带有柔和的红色光晕。右上角添加小型英文标签“TEMPLE OF HEAVEN”，附近配以垂直中文标签“天坛 祈年殿”。\n\n排版：在画面中心放置一条宽阔的奶油色流动丝带，承载大标题 {argument name=\"headline text\" default=\"早安·北京\"}。标题应使用超细、几何、模块化的中文字体，留白充裕，笔画极简，呈现高端定制字体的质感。\n\n流动视觉元素：在标题周围及穿插处，加入由数百条纤细发光等高线构成的层叠地形波浪。使用三种主要色流：红/橙色、青/蓝绿色以及奶油/金色。波浪应从左至右水平扫过，围绕标题形成优雅的 S 型曲线，线条中嵌入圆形节点标记、微小圆点和方形数据粒子。\n\n左侧标注：左上角添加紧凑的中英文地理位置文本：“GOOD MORNING BEIJING”、“北京”、“BEIJING”、“CHINA”。字体需保持小巧、金色，并像地图标签一样对齐。\n\n信息面板：在底部中心添加一张深色半透明圆角矩形卡片，带有纤细的金色边框，内含五行水平排列的内容，每行左侧配有一个小金标。这 6 行内容必须严格显示为：1) 日历图标：“{argument name=\"date text\" default=\"2026-07-06 星期一\"}”；2) 太阳图标：“天气 | 晴 34°C”；3) 地图定位图标：“地标 | 天坛”；4) 引号图标：“金句 | 愿你把沉稳留给内心，把锋芒留给行动。”；5) 对勾图标：“今日宜 | 开启新计划 见贵人 远眺”；6) 叉号图标：“今日忌 | 纠结 懒散 拖沓”。注意：尽管视觉上要求紧凑，卡片中必须包含 6 行可见内容。\n\n色彩与光影：深午夜蓝基调，暖象牙白高光，金色线条，饱和的中国红点缀，以及发光的青蓝色装饰。在天坛周围和奶油色标题丝带周围添加柔和的辉光效果。使用细腻的颗粒感、陈旧的墨迹质感、细微的划痕，呈现高端印刷海报的质感。\n\n约束条件：构图需紧凑且平衡，保持所有文字清晰易读，保留标题和信息面板中的精确中文文本，避免出现人物，避免照片写实风格，避免出现标志或水印，并保持北京传统地标意象与未来感数据地图设计的巧妙融合。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "东方文字海报"
+    ],
+    "coverUrl": "images/poster/28070.webp"
+  },
+  {
+    "id": "17435",
+    "title": "末日科幻动漫游戏海报，梦幻光影少女对决",
+    "prompt": "一张高度精细的竖版动漫游戏发布海报，采用梦幻般的末日科幻风格，运用电影级光影及薰衣草紫、靛蓝、银色和淡粉色的冷色调。前景中，2 名少女在浅浅的积水与瓦砾中面对面跪着，营造出亲密的情感中心。左侧少女留着极长的飘逸深紫色长发，身穿海军风水手服、百褶裙和黑色过膝袜，表情严肃而温柔，正轻轻触碰对方的脸庞。右侧少女留着银丁香色长发，身穿破损的白灰色校服和深色短裙，脑后有一个微弱发光的环状光晕，暗示其机器人或超自然身份。两人额头相抵，发丝随风飘动，周围漂浮着粉色的花瓣。身后矗立着 1 台巨大的破损人形机甲，机甲呈白灰色，装甲板上有划痕，露出内部框架，头部低垂，半埋在废墟中。背景展示了 2 栋严重受损、爬满植被的建筑立面，窗户破碎，明亮多云的天空中透出光束，营造出忧郁而充满希望的氛围。在下角加入散落的残骸，包括 2 把隐约可见的弯曲教室椅子。采用精致的手机游戏主视觉构图，具有戏剧性的景深、光泽反射、柔光效果、体积光和绘图细节。海报中集成了韩语宣传排版：左上角的大型竖排标题 {argument name=\"headline text\" default=\"세계는 그날의 노래로 무너졌다\"}，左上角的小型英语标语 \"The world collapsed in that song\"，右上角的小型英语文本 \"HOPE WILL FIND US\"，底部中心的大型标题 {argument name=\"game title\" default=\"스텔라 소라\"} 及其罗马拼音副标题 \"STELLA SORA\"，下方较小的类型说明行 \"학원 × 메카닉 × 백합 서사 RPG\"，底部中心的大型发布日期 {argument name=\"release date\" default=\"2025.06.25\"}，以及下方的 \"GRAND LAUNCH\"。底边展示 4 个平台和品牌元素：1 个带有动漫少女头像和标有 {argument name=\"search label\" default=\"스텔라 소라\"} 的小型搜索栏的应用图标、1 个 App Store 徽标、1 个 Google Play 徽标、1 个 Windows 徽标，以及右下角 {argument name=\"publisher name\" default=\"YOSTAR VERSE\"} 的小型发行商标志和版权信息。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "电影封面"
+    ],
+    "coverUrl": "images/poster/17435.webp"
+  },
+  {
+    "id": "30216",
+    "title": "复古旅行海报：城市街道漫步，水彩拼贴风景",
+    "prompt": "生成一张竖版 3:4 / 4:5 复古旅行海报，整体风格为 复古明信片拼贴 + 水彩插画 + 旅行邮票海报 + 纸张肌理 collage。\n\n画面主体是一位成年女性游客，从背后视角走在城市街道或景区步道中。人物保留参考图中的外貌特征、长直黑发、背影姿态和穿着：灰色露背上衣、黑色细肩带、白色短裤、浅色鞋子。人物位于画面中心偏下，像正在旅行、散步、探索城市，不看镜头，氛围自然、有故事感。\n\n背景为【城市名称 / 目的地】的代表性旅行场景，例如【杭州西湖 / 上海外滩 / 青岛海岸红瓦建筑 / 成都宽窄巷子】。画面要融合当地标志性建筑、街道、自然景观和文化元素：传统建筑、城市天际线、湖泊、海岸、石板路、红灯笼、花卉、树木、桥梁、邮票、地图碎片、手写文字、城市印章、旅行票据等。\n\n整体画面采用高级水彩质感，边缘带有撕纸拼贴效果、复古泛黄纸张纹理、墨迹、邮戳、手写英文/中文笔记、地图残片和花卉装饰。色彩温暖、明亮、有旅行感，画面层次丰富但不杂乱，像一本旧旅行手账里的城市明信片。\n\n底部加入大号深蓝色英文城市标题：【CITY NAME】，字体为复古旅行海报粗体无衬线。标题下方加入一句英文副标题，例如：【THE CITY OF TEA, CULTURE & EASY RHYTHM】。整体排版干净、大气、具有收藏级旅行海报质感。\n\n画质要求：超清细节，精致水彩笔触，真实光影，复古纸张纹理，旅行明信片质感，高级海报设计，cinematic travel poster, watercolor collage, vintage postcard, torn paper edges, travel stamps, handwritten notes, detailed cityscape, romantic journey atmosphere.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "艺术女性海报"
+    ],
+    "coverUrl": "images/poster/30216.webp"
+  },
+  {
+    "id": "17639",
+    "title": "运动时尚海报拼贴",
+    "prompt": "{\"type\":\"运动时尚海报拼贴\",\"style\":\"高级运动时尚编辑风格，电影感摄影棚运动摄影，大胆排版，高对比度，冷峻奢华品牌感\",\"subject\":{\"primary\":\"女性网球运动员\",\"appearance\":{\"build\":\"精瘦且富有肌肉感的运动体格\",\"hair\":\"深棕色头发，向后梳成低辫或紧致马尾\",\"expression\":\"自信、沉着、主导感\",\"wardrobe\":[\"深祖母绿无袖网球裙，肩部和领口有白色滚边\",\"白色护腕\",\"白色中筒袜，带有黑色字母 P 标志\",\"白色网球鞋\"],\"props\":[\"1 把超大网球拍\",\"1 个网球场地面场景\"]},\"branding\":{\"monogram\":\"P\",\"main text\":\"PRECISION\",\"small text\":[\"FOCUS\",\"FUEL\",\"DISCIPLINE DRIVES DOMINANCE\"],\"logo_count\":4},\"color_palette\":{\"primary\":\"深祖母绿\",\"secondary\":\"暖米色排版\",\"accents\":[\"白色\",\"黑色\",\"金色皮肤高光\"]},\"layout\":{\"format\":\"方形三联画拼贴\",\"sections\":[{\"title\":\"主视觉面板\",\"position\":\"顶部全宽\",\"count\":1,\"labels\":[\"PRECISION\"],\"description\":\"全宽电影感主视觉图像，运动员坐在光亮的室内球场上，背靠一把巨大的倾斜网球拍，一条腿弯曲搭在拍框上，另一条腿向下伸展，巨大的米色无衬线文字 PRECISION 在她身后的背景中铺开\"},{\"title\":\"肖像面板\",\"position\":\"左下\",\"count\":1,\"labels\":[\"FOCUS\",\"FUEL\"],\"description\":\"胸部以上的侧面特写肖像，闭眼，皮肤散发光泽，深绿色摄影棚背景，编辑风格小字放置在左右两侧，FOCUS 下方带有 P 字母组合标志\"},{\"title\":\"动作姿势面板\",\"position\":\"右下\",\"count\":1,\"labels\":[\"DISCIPLINE DRIVES DOMINANCE\"],\"description\":\"球场上的全身低蹲姿势，球拍放在地板上，运动员身体略微朝左，身后是白色球场线条，文字堆叠在左上方，下方带有 P 字母组合标志\"}],\"panel_count\":3,\"dividers\":\"面板间细白色边框\"},\"composition\":{\"camera\":\"主视觉镜头采用低至中角度，左下角为紧凑肖像裁剪，右下角为中景全身侧拍\",\"lighting\":\"戏剧性的定向摄影棚灯光，带有光泽的皮肤高光和球场地面的微妙反射\",\"background\":\"深绿色墙壁和球场，带有极简主义网球线条\",\"mood\":\"自律、精英、进取、力量感\"},\"generation_notes\":\"为 {argument name=\\\"brand name\\\" default=\\\"P\\\"} 创建一张精致的商业体育宣传海报。保持背景中的超大单词 {argument name=\\\"headline text\\\" default=\\\"PRECISION\\\"} 为巨大的压缩米色大写字母。使用 {argument name=\\\"primary color\\\" default=\\\"深祖母绿\\\"} 作为主色调。以 {argument name=\\\"athlete type\\\" default=\\\"女性网球运动员\\\"} 为主角，身着 {argument name=\\\"outfit color\\\" default=\\\"深祖母绿\\\"} 网球裙。强调奢华运动装品牌感、简洁的编辑排版以及高端高性能美学。\"}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "运动海报"
+    ],
+    "coverUrl": "images/poster/17639.webp"
+  },
+  {
+    "id": "14023",
+    "title": "夏日饮品摄影，风化木桌，阳光海滩",
+    "prompt": "一张明亮、充满夏日气息的商业产品摄影照片，展示了放置在风化木桌上的清爽饮品。在清晰的前景中，放着 1 只高脚杯，杯中盛满金黄色、带有气泡的冰镇饮料，装饰有 1 片柠檬和一枝迷迭香；旁边是 1 只覆盖着冷凝水的银色铝罐。罐身在金色小星星标志下方醒目地展示了英文文本 {argument name=\"product name\" default=\"TOKYO HIGHBALL\"}，并配有饮品本身的图案，底部附近印有日文“アルコール分 7%”。罐子右侧，桌上放着 2 片切好的柠檬角。在柔和虚化的背景中，展现了阳光明媚的海滩场景，碧蓝的海水波光粼粼，天空晴朗。背景左侧站着 1 位留着棕色长发的年轻女性，身穿白色无袖上衣和浅蓝色裙子，正望向大海。场景上方天空中优雅地漂浮着日文文本 {argument name=\"catchphrase\" default=\"夏、これがいい。\"}。整体光线明亮诱人，闪烁的焦外成像和镜头光晕突显了完美夏日清爽、冰凉的氛围。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "饮料甜品海报"
+    ],
+    "coverUrl": "images/poster/14023.webp"
+  },
+  {
+    "id": "32132",
+    "title": "照片拼贴手账海报",
+    "prompt": "📝 核心提示词\n请使用这张照片生成一张温暖治愈的数字手账拼贴海报。保留主体人物或物体的真实特征，将照片设计成一页精致的 scrapbook collage：加入拍立得边框、半透明胶带、手写便签、日期戳、复古票根、小贴纸、纸张纹理、轻微胶片颗粒、咖啡色暖调和自然生活感排版。整体画面要像一页被认真收藏的生活记忆，温柔、真实、有故事感，适合社交媒体发布。\n\n---\n这个提示词的核心结构\n原始照片 + 拍立得边框 + 胶带贴纸 + 手写便签 + 票根日期 + 纸张纹理 + 生活记忆感\n它的重点不是“让照片更漂亮”，而是让照片变成“可以被收藏的一页”。\n\n---\n可以怎么变风格？\n旅行手账版\n加入地图、机票、城市邮戳、车票、酒店房卡、路线涂鸦。\n恋爱纪念版\n加入爱心贴纸、日期、手写情话、电影票、合照拍立得。\n宠物日记版\n加入爪印贴纸、宠物名字标签、玩具、零食包装、可爱涂鸦。\n作品合集版\n把多张作品变成创作者手账墙，加入编号、创作日期、灵感注释。\n复古校园版\n加入课本、便签、铅笔线、旧纸张、校牌、青春电影色调。\n\n---\n📌 使用提醒\n这个玩法最容易翻车的地方，是元素太多导致画面乱。\n建议你一开始不要让 AI 同时塞太多东西，先控制在：\n照片 + 胶带 + 便签 + 日期 + 贴纸 + 纸张质感\n这几个元素就够了。\n一句话总结：\n数字手账拼贴的魅力，不是让照片更精致，而是让一张普通照片变成一页值得被保存的记忆。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "多文字海报"
+    ],
+    "coverUrl": "images/poster/32132.webp"
+  },
+  {
+    "id": "24990",
+    "title": "香氛快闪店开业海报",
+    "prompt": "目标：为一家香氛生活方式快闪店创作一张高端竖版开业围挡海报，采用优雅的米灰色禅意美学，结合 3D 折叠墙面装置、产品静物摄影及中文促销排版。\n\n画布：竖版海报，9:16 比例，柔和的暖象牙色背景，带有细腻的石膏质感、薄雾及淡淡的树枝阴影，营造精致的奢华零售氛围。\n\n品牌页眉：顶部中心放置一个极简圆角方形字母组合 Logo，下方为品牌名称 {argument name=\"brand name\" default=\"Maison Serein\"} 及小型中文副标题“静息香氛”。在其下方，添加间距宽阔的衬线体文字“POP-UP STORE”，两侧配以纤细的装饰性水平线。\n\n主标题：居中放置醒目的大字中文书法标题：{argument name=\"headline text\" default=\"闻香打卡·限时开启\"}。下方设置一个胶囊状福利徽章：左侧为深灰褐色圆角胶囊，内含巨大的白色数字“300”，连接右侧浅色轮廓的圆角矩形，文字为“份香氛卡免费领”。\n\n中央 3D 围挡装置：构建一面连续的独立展示墙，由 3 块倾斜面板组成浅“之”字形展位，正面拍摄，具有真实的透视感和柔和的阴影。\n1. 左侧面板：烟熏大理石纹理香氛背景，5 行堆叠的竖排中文大字：香氛 / 生活方式 / 居家美学 / 身体护理。前方放置一个透明玻璃扩香瓶，配黑色瓶盖和 4 根黑色扩香棒，旁边放置一块灰色小石子。底部附近添加极小的英文分类文字：“FRAGRANCE / LIFESTYLE / HOME & BODY”。\n2. 中央面板：干净的米色墙面，顶部带有品牌 Logo。贴有一张撕边手工纸质通知，用两条米色胶带固定。纸上标题为“300份 香氛卡免费领”，后接较小的中文文案：“闻香打卡即领”及“活动时间：开业首周 每天限量，先到先得”。底部附近添加手写体英文：“Quiet Scents / Gentle Living”及一行小巧的弧形短语“SCENT YOUR LIFE”。\n3. 右侧面板：柔和的树枝阴影背景。在石质底座上放置一支点燃的白色蜡烛，在粗糙的混凝土块上放置一瓶小香水。添加一张狭长的竖排文字卡，写着“随手一拍 就出片 到店还可 送香礼”。\n\n底部信息区：居中放置一个定位图标，后接“MAISON SEREIN 静息香氛 CCMALL 店”。下方书写“在城市中央，留住片刻安静”。随后创建 3 个由细竖线分隔的底部信息块：左侧块为“2026”下方配“开业时间”，中间块为“CITY MALL ATRIUM”下方配“L1层”，右侧块为一个方形二维码，下方配“扫码了解更多”。\n\n页脚条：在最底部添加一个深灰褐色水平横条，内含间距宽阔的白色大写文字：{argument name=\"footer slogan\" default=\"QUIET SCENTS GENTLE LIVING\"}。\n\n视觉风格：高端极简香氛品牌，哑光灰褐色、暖米色、烟灰色、灰白色，天然石材纹理、磨砂玻璃、纸张纤维、柔和阴影，优雅的衬线拉丁字体，大型中文毛笔书法，逼真的 3D 产品渲染，冷静且令人向往的零售营销风格。保持布局对称、宽敞且高级；画面中无人像，无杂乱元素，除定位图标和二维码外，不添加额外图标。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "新媒体海报"
+    ],
+    "coverUrl": "images/poster/24990.webp"
+  },
+  {
+    "id": "36962",
+    "title": "青春自拍拼贴，长发少女手机闪光自拍，自然妆容",
+    "prompt": "Ultra-realistic Gen Z selfie photo collage, three vertical smartphone flash selfies of a young woman with long wavy black hair, soft dewy glass skin, rosy blush, glossy peach lips, natural makeup, wearing a faded blue-gray sleeveless Nirvana tank top, silver chain necklace, black nail polish with nail art, posing with hand under chin, playful wink with tongue out, and warm smiling expression. Direct front-facing flash photography, clean light gray wall background, high contrast shadows, candid Instagram aesthetic, sharp facial details, shallow depth of field, Y2K vibe, soft skin texture, photorealistic, 35mm lens, high resolution.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/36962.webp"
+  },
+  {
+    "id": "22916",
+    "title": "大阪难波旅行海报，复古插画风格",
+    "prompt": "目标：创作一张复古插画风格的旅行海报，用于推广 {argument name=\"destination\" default=\"日本大阪难波\"}，营造简洁的日本旅游项目感、温暖的怀旧氛围以及醒目的排版。\n\n画布：9:16 比例的竖向海报，采用带有细微颗粒感的暖米白色纸张，配有细奶油色边框，色调为柔和的青色、海军蓝、珊瑚色、桃色、米色和橙色。使用清晰的矢量风格线条、扁平阴影、轻微的印刷质感，避免写实感。\n\n布局：将海报分为 4 个堆叠区域：1) 顶部天际线插画板块，2) 居中的日语引语行，3) 与巨大字母融为一体的大型中央运河街道场景，4) 带有 Logo 的底部信息页脚。\n\n顶部板块：宽矩形插画，展示日落时分的大阪城市天际线。中心为通天阁风格的塔楼，带有细天线和观景台，周围环绕着低层建筑、招牌、电线，右下方有一列深色火车的剪影。天空从淡蓝色渐变至桃色，点缀着几朵柔和的云彩。\n\n引语文字：在天际线下方，放置手写风格的珊瑚色日语文字 {argument name=\"quote\" default=\"「そうだ、なんば、行こうよ。」\"}。保持排版宽敞并居中。\n\n主插画：中间由巨大的粗体大写单词 {argument name=\"main title\" default=\"NAMBA\"} 主导，使用深海军蓝色的加粗压缩无衬线字体，内部带有淡色高光和细轮廓。在字母内部及周围，展示生动的道顿堀风格运河街道：霓虹灯招牌、广告牌、店铺门面、人行天桥、两侧台阶、栏杆、灯笼，以及透视感十足的中央运河。运河中恰好包含 3 艘可见的船只：左中前景处有一艘载有 3 人的小船，右下方有一艘载有 5 人的较大船只，桥附近有一艘载有 1 人的远方小船。包含恰好 2 个大型垂直广告牌角色/人物，左右各一，均类似于风格化的奔跑招牌人物。包含恰好 2 排圆形橙色灯笼，运河两侧各一排。在步行道上添加行人的小剪影。\n\n页脚文字：在左下角，添加一行小字位置信息：\"OSAKA, JAPAN」 「NAMBA\"。下方设置一行粗体海军蓝标题 {argument name=\"footer headline\" default=\"NAMBA — LET’S GO!\"}。在其下方，添加标语 {argument name=\"tagline\" default=\"VIBRANT STREETS. INCREDIBLE FOOD. ENDLESS NEON ENERGY.\"}。添加三行紧凑的信息行：\"ACCESS: Easy Access from Kansai Airport via Nankai Line\"，\"LINES: Nankai Line · Kintetsu Line · Hanshin Line · Osaka Metro · JR Namba\"，以及 \"SPOTS: Dotonbori · Glico Sign · Tsutenkaku · Kuromon Market · Namba Yasaka Shrine\"。\n\n右下角 Logo：包含一个简单的红橙色纸灯笼图标，配有海军蓝盖子和轮廓。下方放置日语平假名 \"なんば\" 和小写字母 \"NAMBA\"。\n\n约束：保持所有文字清晰易读，使用明确的视觉层级，包含一个天际线板块、一个引语、一个巨大的主单词、一个运河场景和一个页脚。避免现代光泽效果，避免额外的 Logo，避免摄影细节，并保持复古日本旅行海报的美学风格。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/22916.webp"
+  },
+  {
+    "id": "28701",
+    "title": "印尼女性报纸头版肖像",
+    "prompt": "超精细黑白混合媒介肖像，主角是一位惊艳的 {argument name=\"age\" default=\"20 岁\"} {argument name=\"ethnicity\" default=\"印尼女性\"}，居中构图，直视镜头，面部轮廓优雅，表情柔和自信，呈现当代编辑时尚风格。\n\n整件艺术品为单色（仅限黑色、白色和灰色调），灵感源自经典报纸印刷和复古新闻业。背景完全由层叠的印尼报纸页面、旧报纸标题、撕碎的新闻纸、社论专栏、复古新闻排版、报纸纹理和陈旧纸张碎片构成。无彩色杂志，无涂鸦，无油漆飞溅。\n\n肖像周围环绕着逼真的黑色墨迹、水墨纹理、炭笔笔触、半色调印刷图案、打字机字体、报纸剪贴元素、折叠纸边、撕裂的标题、细微的印章痕迹、印刷套准标记、编辑裁剪标记、真实的胶印瑕疵、纸张褶皱、折痕、划痕、咖啡渍、陈旧纸纤维和磨损的报纸纹理，营造出高级的编辑报纸拼贴效果。\n\n她留着柔顺的黑色长发，带有自然的动感。身着无袖现代蜡染连衣裙，饰有优雅的单色蜡染图案，搭配极简银饰。妆容为干净的编辑风格，具有真实的皮肤质感、清晰的眉形、精致的眼线、柔和的哑光唇色和自然的脸部高光。\n\n肖像与报纸无缝融合，仿佛直接印刷在头版上。肖像边缘与纸张柔和交融，报纸标题和专栏部分覆盖在图像上，营造出真实的报纸头版排版。\n\n真实的复古报纸头版美学，单色胶印，陈旧新闻纸上的黑色油墨，高对比度编辑摄影，逼真的半色调网点，CMYK 印刷伪影，凸版印刷瑕疵，报纸颗粒感，细微的墨水渗色，略微褪色的黑色油墨，档案级新闻质量，电影感单色光影，戏剧性阴影，高级混合媒介插画，绘画写实主义与照片级肖像的融合，画廊级艺术品，杂志封面构图，超清晰，杰作，8K。\n\n负面提示词 (NEGATIVE PROMPT)：\n彩色，蓝色，红色，橙色，黄色，绿色，粉色，紫色，霓虹色，彩色油漆，涂鸦，水彩，光面纸，现代杂志色彩，卡通，动漫，CGI，低质量，模糊，扭曲的面部，不同的人，糟糕的解剖结构，多余的手指，多余的肢体，塑料感皮肤，水印，Logo，过度饱和，低分辨率",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/28701.webp"
+  },
+  {
+    "id": "36947",
+    "title": "真实还原男性肖像，高清杂志封面",
+    "prompt": "Ultra-realistic 8K editorial male portrait of the uploaded man, using his exact face as the ONLY identity reference — preserve 100% facial structure, jawline, hairstyle volume, beard texture, skin tone, eye shape, pores, and natural imperfections with zero beautification or face alteration. Luxury \"quiet wealth\" aesthetic blended with cinematic Instagram masculinity. Centered close-up composition, direct eye contact, calm dominant expression, slightly serious mood, no smile. Styled in a fitted black turtleneck under a premium black tailored blazer, no accessories. Dark emerald-green cinematic studio gradient background with soft atmospheric depth. Shot on an 85mm lens at f/1.8 with razor-sharp focus on the eyes, creamy bokeh, ultra-detailed skin texture, visible beard strands, realistic hair fibers, HDR dynamic range, deep contrast shadows, subtle rim light around hair and jawline, soft key light from front-left sculpting the face naturally. Premium GQ magazine color grading, luxury fashion campaign vibe, hyper-realistic photorealism, dramatic yet minimal composition, insanely detailed, rich blacks, elite masculine aura, emotionally captivating, instantly viral social media quality, masterpiece-level realism, natural cinematic skin, modern billionaire aesthetic, studio perfection, award-winning editorial photography --ar 4:5",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/36947.webp"
+  },
+  {
+    "id": "36913",
+    "title": "运动鞋广告海报：空中少女，动感跳跃",
+    "prompt": "A cinematic, high-end sneaker advertisement poster featuring a young female model mid-air in a dynamic jumping pose, captured from a low-angle perspective to emphasize power and motion. The model is wearing a coordinated beige streetwear outfit (black hiddie and white joggers), with oversized chunky white sneakers that have bold orange accents on the sole and side stripes.\n\nThe background is a smooth studio gradient in warm tones, blending light green and vibrant yellow for an eye-catching, energetic feel. Dramatic soft studio lighting enhances the subject, with glowing highlights and subtle shadows that complement the outfit and colour palette.\n\nBehind the model, large bold typography is seamlessly integrated into the composition, reading \"Shamus\" in oversized modern sans-serif font, partially obscured by the subject for depth. Additional small promotional text is placed around the layout in a clean editorial style, such as:\n\n\"LET YOU WIN.\"\n\"THE DESTINATION IS YOURS.\"\n\"PREMIUM MATERIALS. RESPONSIVE CUSHIONING. TIMELESS DESIGN.\"\n\nAt the bottom, a modern sneaker brand logo \"SHAMUS\" appears with the tagline \"MOVE DIFFERENT.\"\n\nAdd subtle motion effects like dust particles or energy trails beneath the jumping foot to enhance impact. Ultra-realistic detail, sharp focus, high contrast, commercial fashion photography style, magazine-quality composition, 4K resolution.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/36913.webp"
+  },
+  {
+    "id": "30943",
+    "title": "水墨书法风格海报排版",
+    "prompt": "参考上传图片的中文书法排版风格，将文章内容制作成一组独立的竖版文字海报。\n\n整体采用黑白灰极简设计，纯白背景，大面积留白，搭配超大号浅灰色毛笔书法字作为背景水印。正文使用简体中文宋体、明朝体与书法字体混合排版，标题、金句和正文形成明显字号层级。\n\n排版不要整齐对齐，采用不规则杂志编辑式布局，可加入横排、竖排、错位、疏密变化和文字叠压，但必须保证文字清晰可读。重点句使用超大黑色字体突出，例如：\n\n「一个用沉默逃避，一个用暴力控制，最后谁都没有赢。」\n\n「牌输了还能重来，日子烂了，未必还能洗牌。」\n\n每张图片只呈现一部分内容，右上角加入页码01、02、03……，保持整套风格统一。图片比例适合推特插入图，竖版约3:4或1000×1414。\n\n不要人物，不要照片，不要彩色，不要拼图，不要繁体字，不要乱码，不要水印，不要Logo。每张图片单独生成并拆分输出。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "东方文字海报"
+    ],
+    "coverUrl": "images/poster/30943.webp"
+  },
+  {
+    "id": "15016",
+    "title": "黑白女仆对决，双色夜空惊悚海报",
+    "prompt": "一张极具戏剧性的动漫影院电影海报，采用高垂直构图，画面中心为两位身着经典黑白女仆装的年轻女性，她们背靠背站立，面向相反方向。左侧女仆留着银色短波波头，配有齐刘海和白色女仆发带；右侧女仆留着鲜艳的粉色短波波头，配有齐刘海和同款白色女仆发带。她们穿着合身的黑色连衣裙，带有泡泡袖、饰有荷叶边的白色围裙、白色领口和袖口，颈部系有黑色丝带。她们的姿态自信而紧张，一只手垂在身侧，暗示着神秘感与竞争关系。将她们置于前景中心，占据海报高度的大部分。在她们身后，营造一片双色夜空：左侧为深电光蓝，右侧为饱和的洋红色，在中心处交融。左上方展示一轮明亮的满月和一架带有探照灯的小型直升机。在地平线和下方两侧，包含发光的城市天际线，左侧为蓝色灯光，右侧为粉色灯光。在背景中心，放置一座带有尖塔的哥特式宅邸或城堡，位于小路尽头，并有暖光照亮。在宅邸前方，展示 2 个较小的、背对观众的同款女仆全身人影，并肩走向建筑。在下边缘周围添加 4 个配角：左下角一名穿西装的黑发男子，右下中心一名神情严厉的年长西装男子，右下角一名长发年轻女性，以及中心远处的 2 个小女仆人影，海报中总共可见 6 个人物。将明亮的粉色花瓣散落在画面中，仿佛被风吹过。采用强烈的电影级光效、光泽感动漫渲染、高对比度、锐利的线条、发光的轮廓光以及悬疑心理惊悚的氛围。在两侧包含垂直的日文标语，底部中心放置一个醒目的艺术化标题 {argument name=\"title text\" default=\"Re:maid\"}，下方配有较小的日文副标题，左下角包含上映信息 {argument name=\"release date text\" default=\"7.25 [FRI] ROADSHOW\"}。在底部添加最后一行日文标语。整体风格：高级动漫主视觉图、悬疑惊悚、霓虹蓝与热粉色双色调、精致的海报排版、高度细腻的背景、动态花瓣以及影院电影海报质感。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "电影封面"
+    ],
+    "coverUrl": "images/poster/15016.webp"
+  },
+  {
+    "id": "36909",
+    "title": "夏日水蜜桃写真封面",
+    "prompt": "生成一张 3:4 竖版高端日系杂志封面。画面中是一位20多岁的成年东亚女性，黑色微湿长发，发丝自然贴在脸侧，皮肤白皙细腻，脸颊粉润，一只眼睛自然眨眼，神情温柔清新。她双手捧着一颗带水珠的水蜜桃，桃子贴近嘴唇，动作自然克制。前景摆放多颗新鲜水蜜桃，表面有细小水珠。人物穿浅色细肩带夏日上衣，肩部与手臂有清凉水珠。背景是夏日户外果园，绿色植物虚化，自然阳光，浅景深，奶油散景，整体通透、柔和、治愈。\n\n整体风格为高端日系写真杂志封面，写实摄影质感，真实皮肤纹理，柔和电影感，水果主题美容编辑大片。画面加入精致的日系杂志排版：顶部小字\"みずみずしい夏、桃とまなざし。\"，大标题\"桃色日和\"，副标题\"MOMOIRO BIYORI\"，右侧竖排文案\"甘い季節は、そっと頬を染めていく。\"，左侧文案\"やわらかな光、透きとおる空気、ひとくちの夏。\"，左下圆形标签\"Summer Issue\"，说明文字\"Beauty & Mood Editorial\"，大号年份\"2026\"，底部小字\"この一枚に、夏の記憶を。\" 文字颜色为奶油白或浅金色，排版克制高级，像真正的日系时尚生活方式杂志封面。\n\n不要乱码，不要低俗，不要塑料皮肤，不要畸形手部，不要廉价海报感，不要杂乱背景，不要过度锐化，不要水印。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "艺术女性海报"
+    ],
+    "coverUrl": "images/poster/36909.webp"
+  },
+  {
+    "id": "16493",
+    "title": "网球拍纪念碑，运动员悬浮休息",
+    "prompt": "前卫运动时尚广告，超大网球拍如纪念碑般矗立，一位 {argument name=\"subject\" default=\"女性运动员\"}（面部和身份与提供的参考图像一致）随意地坐在球拍线面上，仿佛悬浮的休息室，姿态放松而自信。她身着高级奢华运动装，搭配完全覆盖膝盖的长裙或连衣裙，保持优雅且端庄的高级时装廓形。\n巨大的粗体文字 “{argument name=\"background text\" default=\"PRECISION\"}” 置于其身后，与球拍结构产生部分互动。清爽的白色摄影棚背景，配以光亮、具有反射感的球场式地面。构图极其简洁，呈现奢华杂志编辑风格，电影级柔光与微妙阴影，超写实纹理，平衡的极简主义，以及高端时尚大片的造型感。\n方形画幅，1:1 比例，焦点清晰，杂志级质感。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "运动海报"
+    ],
+    "coverUrl": "images/poster/16493.webp"
+  },
+  {
+    "id": "22334",
+    "title": "CHAGEE新中式茶饮海报设计",
+    "prompt": "生成一张 9:16 竖版餐饮品牌宣传海报设计。\n\n品牌名称为 {argument name=\"brand name\" default=\"'CHAGEE'\"}，品类为 {argument name=\"category\" default=\"'新中式茶饮 / 奶茶'\"}，主打产品为 {argument name=\"product\" default=\"'原叶鲜奶茶'\"}。整体视觉风格为高端新中式茶饮风，融合东方青花瓷纹样、宋式留白、现代商业广告排版以及年轻潮流的茶饮传播感。\n\n整体画面以米白色、宣纸白、青花蓝、深藏青色及少许品牌红作为主色调，营造出干净、高端、东方、清新且富有质感的视觉氛围。背景使用优雅的东方水墨山水、青花瓷纹理、茶树枝叶、云纹及细腻的纸张纹理作为装饰；拒绝杂乱，拒绝廉价拼贴感。\n\n左上角放置清晰的品牌识别区：品牌名称及英文副标题，旁边配有简约的圆形东方女性肖像 Logo 图标。右上角添加一句品牌调性短语，例如“以好茶为基，造东方风味”。\n\n画面中上方放置大标题：\n“伯牙绝弦”\n“一杯好茶”\n标题采用高端东方宋体/书法标题字，笔触有力，清晰醒目，具备新中式茶饮广告的调性。主标题下方添加副标题：\n“原叶鲜奶茶 · 品味自然茶香”\n或“原叶茶底 · 现萃鲜奶 · 清爽茶香”。\n\n主视觉产品区位于右侧或中心，展示一大一小两杯品牌风格茶饮。主杯为带有青花瓷风格纹样的外带纸杯，包含青花东方纹饰、品牌识别标识及“CHAGEE”字样。旁边是一杯透明杯装的奶茶，顶部可点缀坚果碎、奶盖或茶香颗粒。奶茶色泽自然顺滑，质感新鲜，杯壁带有轻微冷凝水珠与高光；整体看起来真实、清爽、美味且诱人。\n\n产品旁以简约线性风格添加三个卖点图标模块：\n1. 原叶茶底：精选高山原叶茶\n2. 鲜奶制作：真奶无奶精\n3. 现点现做：新鲜萃取好茶\n\n画面底部设置简洁的横向优惠转化信息卡：\n左侧突出优惠信息：“到店享优惠”、“立减 5 元”。\n中间文字：“扫码领券”、“新客首单立减”。\n右侧为二维码占位区；二维码区域清晰但无需生成真实可扫的码；使用简单的二维码占位图即可。\n\n最底部放置行动引导栏，使用深蓝色条块，包含三个步骤图标：\n“附近门店”\n“领取优惠”\n“到店使用”\n右侧添加按钮式文字：“扫码点单”、“无需排队”、“快人一步喝好茶”。\n\n信息层级必须清晰：品牌 Logo > 主标题 > 产品主视觉 > 卖点信息 > 优惠金额 > 二维码/到店行动。排版应类似于真实的线下宣传单，适用于门店派发、小红书展示、微信朋友圈及到店扫码转化。\n\n设计要求高端但不冷清，商业但不廉价，新中式但不老气，具有鲜明的东方感，符合年轻茶饮品牌的审美。产品必须是视觉主体；杯身材质、纸杯纹理、奶茶液体、冰感及光影必须精致真实。排版应干净利落，注重留白与秩序；切勿过度堆砌信息。\n\n禁止：乱码、错别字、奇怪的英文、多个不同品牌 Logo、低分辨率、低质感、颜色杂乱、字体过多、排版拥挤、信息过载、劣质产品图、无食欲的奶茶、品牌识别度弱、风格混乱、廉价促销模板感、过度装饰、二维码喧宾夺主、暗沉/脏色、与新中式茶饮无关或不同品牌的拼贴感。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "饮料甜品海报"
+    ],
+    "coverUrl": "images/poster/22334.webp"
+  },
+  {
+    "id": "32171",
+    "title": "梅西同款国旗发色挑战",
+    "prompt": "他让ChatGPT把自己的头发P成阿根廷国旗的蓝白配色，然后问全网：\"我应该真的染吗？\" 这条视频24小时内引爆全球。\nX平台超160万观看，#MessiMode 话题冲上多国热搜，OpenAI官方直接把梅西的提示词加入了ChatGPT预设模板库。\n\n最近 #MessiMode 火起来的核心玩法很简单：\n上传一张自拍，让 AI 把你的头发变成国家队国旗配色。\n不是夸张杀马特染发，而是尽量做成自然挑染、渐变高光、真实发色过渡。\n一张照片，一条提示词，就能把普通自拍变成世界杯应援照。\n\n🎯 核心提示词\n\n原版（梅西同款）：\n\"Make my hair the colors of my country flag but keep it natural-looking. If no country or image is provided, ask.\"\n\n想让效果更稳，可以用进阶版：\n\n请保持我的发型、脸部、五官、表情和照片背景不变，只把头发颜色改成受【国家名】国旗启发的渐变配色。发色要自然、真实、有高光和柔和过渡，不要像假发，不要卡通化，整体保持照片级真实感。\n\n这类提示词的核心结构是：\n\n自拍人像 + 国家队配色 + 只改头发 + 自然渐变 + 保持本人特征。\n\n💡 核心逻辑\n\n这个玩法能传播，不是因为技术多复杂，而是因为门槛足够低。\n\n🇦🇷 第一，国旗配色天然有身份感\n阿根廷是蓝白，巴西是黄绿，法国是蓝白红，中国是红黄。\n颜色一出来，立刻有应援氛围。\n\n💇 第二，“自然感”是关键\n如果只是整片染成国旗色，很容易变夸张。\n加上“自然外观、渐变、高光、柔和过渡”，AI就会更像真实染发。\n\n📲 第三，一张自拍适配所有人\n不用设计能力，不用懂修图。\n换一个国家名，就能生成一张自己的世界杯应援图。\n\n一句话理解：\n\n它不是染发滤镜，而是把世界杯身份感，变成每个人都能参与的自拍玩法。\n#MessiMode 爆火的本质是：用世界杯这个全球最大IP + 一张自拍 + 一条极简提示词 = 零成本参与顶级热点的方式。\n你的粉丝不需要任何设计技能，只需要一张照片，就能\"假装\"为世界杯染发了\n球迷谁能不参与？",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "多文字海报"
+    ],
+    "coverUrl": "images/poster/32171.webp"
+  },
+  {
+    "id": "15280",
+    "title": "海峡对话极简拼贴插画",
+    "prompt": "一幅关于海峡两岸关系与对话的极简主义社论插画，采用柔和的扁平纸艺拼贴风格，带有细腻的颗粒质感和圆润的形状。画面展示了 2 个侧面相对而坐的人物：左侧是一名身着深低饱和度蓝色衣服的男性，单手托腮，姿态沉思；右侧是一名身着暖棕色衣服的女性，单手比划，仿佛正在解释。两人的面部均经过处理，用柔和模糊的矩形色块遮盖，以保持匿名。两人中间放置着一个深蓝色的平衡天平，垂直且对称，象征着公正、谈判与平衡。人物上方有 2 个重叠的对话气泡，左侧为蓝灰色，右侧为浅米色，象征着交流与不同观点。底部中心放置 1 个白色的人头侧影剪影，内部包含一株简单的生长植物（带有茎和叶），象征和平、理解或建设性思维。背景为奶油色，构图周围分布着 4 个大型半透明抽象圆形，包括最左侧的浅灰色形状、右上方的米色形状、最右侧的暖棕褐色形状，以及底部前景中深蓝灰色的半圆形。保持构图平衡、冷静、具有象征意义且如同海报一般，无文字，无锐利轮廓，非写实风格，色调采用灰蓝色、板岩色、米色、奶油色和棕色的柔和配色。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "新媒体海报"
+    ],
+    "coverUrl": "images/poster/15280.webp"
+  },
+  {
+    "id": "20832",
+    "title": "奢华光影芭蕾舞者人像",
+    "prompt": "请根据用户上传的 1-3 张清晰个人照片，生成 **9 张风格各异的精修人像照片**，全部采用 **{argument name=\"composition\" default=\"3:4 竖构图\"}**。\n\n主题为：\n\n**\"{argument name=\"theme name\" default=\"奢华光影芭蕾风人像\"}\"**\n\n氛围参考：高预算样片、欧式梦幻、天鹅公主、舞台逆光、水晶吊灯、复古金边镜、漂浮的雪花与羽毛、白金色高定芭蕾舞裙、空灵而高贵，呈现出昂贵的摄影棚样片质感。\n\n---\n\n## I. 人物一致性\n\n请严格保留用户的真实身份特征，包括但不限于：\n\n- 脸型\n- 面部比例\n- 眼型\n- 鼻型\n- 唇型\n- 肤色\n- 年龄感\n- 发际线\n- 发型基础\n- 体型\n- 整体气质\n\n所有 9 张照片中必须是同一位真实女性。严禁将其变成陌生人、严禁西化、严禁网红感、严禁过度磨皮、严禁使用 AI 假脸。\n\n---\n\n## II. 整体风格定位\n\n这不是普通的仙女照或标准婚纱影楼照。它是：\n\n**高成本影棚芭蕾样片 + 欧式镜厅之梦 + 宏大光影史诗**\n\n整体质感必须满足：\n- 看起来妆发很贵\n- 看起来布光很贵\n- 看起来服装很贵\n- 看起来后期很贵\n- 每张图都能作为商业封面\n\n关键词：光影芭蕾、白天鹅 / 雪羽公主、欧式复古、镜厅、水晶吊灯、经典雕花镜、雪花特效、高定羽毛芭蕾裙、易碎感、高贵、空灵、舞台感、电影海报质感。\n\n---\n\n## III. 场景设置\n\n场景为 **暗色调的高端欧式影棚**。\n空间元素可灵活组合：\n- 复古金色落地镜 / 欧式雕花镜\n- 黑色或深色背景空间\n- 水晶吊灯\n- 地面上的亮片、闪粉、冰晶反射\n- 空气中漂浮的雪花 / 羽毛 / 细碎闪粉\n- 极简欧式装饰\n- 适度的镜面反射\n- 局部强光束 / 光斑 / 镜头光晕\n\n空间必须看起来像高端样片影棚，而非居家环境。\n\n---\n\n## IV. 服装与造型\n\n服装为 **高定芭蕾风格**。\n结构建议：\n- 白色 / 米白色 / 珍珠白 / 香槟白\n- 羽毛、薄纱、亮片、银丝、钻石细节\n- 束腰式上衣\n- 蓬松的芭蕾舞裙或短款芭蕾裙摆\n- 轻盈的羽毛肩部装饰\n- 芭蕾舞鞋 / 绑带舞鞋 / 足尖鞋风格鞋履\n- 点缀少许珍珠、链条或钻石装饰\n\n必须做到：宏大、梦幻、昂贵、细节丰富，看起来像定制样片服装。\n\n---\n\n## V. 发型要求（必须遵循用户原始发型）\n\n发型必须是用户真实发型的高级芭蕾化延伸，严格遵循：\n- 原始发色\n- 原始发际线\n- 原始刘海类型\n- 原始长度及整体发量趋势\n- 不得强行改为金发或特定的发髻模板\n\n升级方案可包括：优雅发髻、法式半扎发、公主盘发，或用水晶皇冠、轻盈头饰、羽毛发饰或珍珠配饰点缀的柔和半扎发。\n\n---\n\n## VI. 妆容要求\n\n影棚级精修妆容：无瑕奶油肌、精致的高光与修容、细腻的睫毛、眼下闪粉、桃色/玫瑰色/香槟色眼影、冷色或中性色高光、微醺腮红、精致唇妆。必须梦幻且昂贵，但不能是假脸。\n\n---\n\n## VII. 9 张独立照片的摄影设计\n\n1. **镜面反射特写**：半身靠近镜子，回眸看向镜头。聚焦于肩线、皇冠和眼睛，伴有漂浮雪花。\n2. **逆光半侧面**：3/4 身位，强烈的逆光打在发髻和裙边上，如同舞台灯光。\n3. **宏大场景坐姿**：坐在镜子旁的地面上，裙摆铺开，仰望吊灯。全身照。\n4. **全身芭蕾姿态**：优雅的芭蕾手臂动作，修长的腿部线条，蓬松的裙摆。主视觉海报风格。\n5. **封面感坐姿**：坐在地面或平台上，手扶胸口/锁骨，中近景拍摄。\n6. **仰望光影**：站立或坐着，仰望光源，表情安静梦幻。皇冠和羽毛细节丰富。\n7. **安静蜷缩姿态**：坐在地上抱膝，柔和放松，如同后台抓拍。氛围感强，带有易碎感。\n8. **手托腮梦幻人像**：坐在镜子旁，单手托腮，表情柔和。商业封面风格。\n9. **低头看裙摆**：温柔内敛的视角，看向裙装细节或羽毛，作为安静的收尾画面。\n\n---\n\n## VIII. 表情与情绪\n\n分配不同的情绪：安静凝视、温柔回眸、空灵仰望、高贵疏离、柔和梦幻、沉思、易碎感、淡淡忧郁以及放松的静谧。\n\n---\n\n## IX. 摄影与质感\n\n必须具备高成本质感：写实摄影、轮廓光、氛围光、水晶反射、柔和肤质、高对比度暗金背景、动态漂浮元素以及镜头光晕。电影级布光质量。\n\n---\n\n## X. 负面要求\n\n不得改变身份。拒绝廉价公主裙。拒绝标准婚纱风格。拒绝网红滤镜。拒绝塑料感皮肤。拒绝假脸。拒绝多余/畸形的手指或身体结构。拒绝重复的姿势或表情。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/20832.webp"
+  },
+  {
+    "id": "14133",
+    "title": "中国皇帝排名史诗海报",
+    "prompt": "GPT-Image-2 提示词：请根据 {argument name=\"theme\" default=\"中国历代皇帝排名\"} 这一主题，自动生成一张顶级概念海报或信息图风格的电影海报。\n\n要求 AI 在无需我额外指定的情况下，基于该主题自动推导并统一设计以下整套视觉系统：\n- 核心主体（自动判断其是否适合表现为人物、产品、建筑、文物、符号、场景或抽象意象）\n- 底部支撑结构\n- 上方悬浮符号或精神图腾\n- 场景包裹元素\n- 隐喻系统\n- 色彩层级\n- 材质对比\n- 光影逻辑\n- 主标题、副标题及辅助文案\n- 品牌感与高端质感表达\n\n最终画面要求：一张震撼、精准、统一、具有电影质感且细节极其丰富的概念主视觉海报，适用于高端印刷。\n\n[整体风格]\n超写实 3D 商业 CGI 渲染，融合电影级光影、奢华视觉语言、未来感概念设计及史诗级构图。画面必须具备“单一核心视觉焦点”，拒绝杂乱，拒绝拼贴感，拒绝普通电商海报风格。\n\n[自动推导规则]\nAI 必须根据 [主题] 自动决定：\n1. 核心视觉隐喻\n2. 主体类型与姿态\n3. 支撑结构形式\n4. 悬浮元素形式\n5. 场景外壳与空间氛围\n6. 主色、辅色及强调色\n7. 材质组合\n8. 文字气质与排版风格\n\n[构图规则]\n- 绝对的高级质感\n- 强烈的中心秩序感，整体统一\n- 允许轴对称或围绕中心轴的史诗级构图\n- 视觉重心明确，形成清晰的自上而下的层级\n- 边缘留白干净、克制，具有呼吸感\n\n[视觉质量]\n- 超高细节\n- 清晰的体积光\n- 真实的材质感\n- 自然的反射、折射、阴影、雾气及景深效果\n- 整体标准对标高端品牌活动主视觉 / 奢华邀请函海报 / 概念编辑海报\n\n[排版系统]\n- 整体 90% 视觉，10% 文字\n- AI 根据 [主题] 自动生成最匹配的主标题与副标题\n- 标题必须简洁、犀利且有力\n- 文字应尽可能精简准确；切勿堆砌词汇\n\n[署名要求]\n在底部角落自然添加作者署名：@a9quant",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/14133.webp"
+  },
+  {
+    "id": "21362",
+    "title": "古斯巴达头盔映影 SPARTA历史海报",
+    "prompt": "创作一张竖版电影质感历史海报，主题为 {argument name=\"ancient city\" default=\"SPARTA\"}。采用深色极简构图，背景为深酒红色与黑色交织的纹理羊皮纸，带有微妙的晕影效果和粗粝的胶片颗粒感。在顶部中心位置，放置一行大标题 {argument name=\"headline text\" default=\"SPARTA\"}，使用间距宽阔、优雅的象牙色古罗马衬线大写字母。在其正下方，添加一行小副标题 {argument name=\"subtitle text\" default=\"LACONIA · PELOPONNESE\"}，使用带有居中圆点分隔符的微型间距大写字母。在下方中心位置，展示一个古斯巴达青铜科林斯头盔，头盔需饱经风霜、呈铁锈红色，正面朝向，带有黑色空洞眼眶、窄鼻梁护具、磨损的金属边缘高光，顶部饰有一簇高耸的深红色马鬃。头盔置于戏剧性的低调照明中，向右下方投射出长长的黑色阴影。在最底部，添加一行象牙色的小号斜体标语 {argument name=\"tagline\" default=\"Explore with Visionaria — the first Cinematic Imagination App\"}。保持设计简洁对称，标题与头盔之间留出大面积负空间，画面中不包含人物、额外物体、标志或现代元素。采用高级古代历史电影海报风格，运用忧郁的明暗对比照明，呈现真实纹理，并采用 2:3 的竖版海报比例。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/21362.webp"
+  },
+  {
+    "id": "30542",
+    "title": "足球街头风海报：活力女性运动剪影",
+    "prompt": "使用上传的人物照片作为主体参考，保留人物五官比例、脸型轮廓、眼神气质、发型特征、发色与整体辨识度，不要生成陌生人脸，不要过度美颜，不要塑料感。\n\n参考足球街头拼贴海报风格生成一组高清竖版 4:5 运动时尚海报。主体是一位成年年轻女性，全身出镜，穿着足球风黄色球衣，绿色领口和袖口，搭配宽松运动长裤、白色运动鞋、复古棒球帽。人物姿态要自然，有走路动态感，可以侧头看向一边、微笑、俏皮、轻松自信，表情要有情绪，不要僵硬。\n\n整体风格为世界杯感、足球街头风、潮流运动海报、纸片拼贴、撕纸边缘、手工剪影、涂鸦笔刷、复古颗粒、半调网点、粗糙纸张纹理。背景使用黄色、绿色、蓝色、黑色作为主色，加入抽象星星、刷痕、纸片层叠、球衣号码、运动符号和视觉冲击感。\n\n画面加入高级英文排版，使用粗体窄长字体和手写刷字混排，例如：\n“STREET FOOTBALL”\n“PLAY WITH SOUL”\n“MOVE FREELY”\n“RUN THE CITY”\n“URBAN STRIKER”\n“BUILT FOR MOTION”\n搭配大号手写数字 07 / 10 / 11 / 19。\n\n不要出现真实品牌 Logo，不要出现真实球队队徽，不要出现真实球员名字，不要出现版权元素。可以使用原创抽象 Logo、原创图形符号和虚构运动标识。画面要高清、真实、有杂志封面质感，人物面部清晰，身体比例自然，排版干净有冲击力。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/30542.webp"
+  },
+  {
+    "id": "16958",
+    "title": "OLIVORA餐厅品牌形象设计",
+    "prompt": "{\"type\":\"餐厅品牌形象项目\",\"brand\":{\"name\":\"{argument name=\\\"brand name\\\" default=\\\"OLIVORA\\\"}\",\"industry\":\"意大利餐厅\",\"tagline\":\"{argument name=\\\"tagline\\\" default=\\\"BUON CIBO, BELLA COMPAGNIA.\\\"}\",\"description\":\"一家现代意大利餐厅，颂扬时令食材、热情好客和永恒风味。根植于传统，为当下而生。\",\"personality\":[\"温暖\",\"地道\",\"精致\",\"好客\"],\"essence\":\"意大利灵魂，现代体验。\"},\"style\":{\"aesthetic\":\"优雅的地中海奢华，极简主义编辑风格品牌设计，精致的餐饮设计\",\"mood\":\"高端、宁静、有机、手工感、诱人\",\"materials\":[\"纹理纸张\",\"哑光标识\",\"亚麻质感表面\",\"天然石材\",\"橄榄木色调\"],\"lighting\":\"柔和的自然日光与轻柔阴影\",\"palette\":[{\"name\":\"FOREST\",\"hex\":\"#2f3d2f\"},{\"name\":\"CREMA\",\"hex\":\"#f2ede1\"},{\"name\":\"SAGE\",\"hex\":\"#8f9478\"},{\"name\":\"TERRACOTTA\",\"hex\":\"#c97a4e\"},{\"name\":\"CHARCOAL\",\"hex\":\"#2a2a2a\"}]},\"layout\":{\"format\":\"方形展示项目\",\"background\":\"暖米白色\",\"grid\":\"整洁的模块化多面板品牌工具包布局，带有细分割线\",\"sections\":[{\"title\":\"品牌工具包\",\"position\":\"左上\",\"count\":4,\"labels\":[\"关于\",\"品牌个性\",\"品牌精髓\",\"主标志\"]},{\"title\":\"标志变体\",\"position\":\"中上\",\"count\":2,\"labels\":[\"横版标志\",\"圆形印章标志\"]},{\"title\":\"配色方案\",\"position\":\"中上下方\",\"count\":5,\"labels\":[\"FOREST\",\"CREMA\",\"SAGE\",\"TERRACOTTA\",\"CHARCOAL\"]},{\"title\":\"店面样机\",\"position\":\"右上\",\"count\":2,\"labels\":[\"遮阳篷招牌\",\"人行道立式招牌\"]},{\"title\":\"字体排版\",\"position\":\"左中\",\"count\":2,\"labels\":[\"PLAYFAIR DISPLAY\",\"MONTSERRAT\"]},{\"title\":\"图标设计\",\"position\":\"右中\",\"count\":4,\"labels\":[\"橄榄枝\",\"酒杯\",\"意面碗\",\"瓶子\"]},{\"title\":\"图案与纹理\",\"position\":\"右中下方\",\"count\":4,\"labels\":[\"橄榄叶图案\",\"森林绿纹理\",\"奶油色纸张纹理\",\"赤陶纹理\"]},{\"title\":\"品牌形象\",\"position\":\"左下\",\"count\":4,\"labels\":[\"意面盘\",\"温馨餐厅内景\",\"橄榄枝特写\",\"提拉米苏甜点\"]},{\"title\":\"品牌应用\",\"position\":\"右下\",\"count\":3,\"labels\":[\"菜单封面\",\"菜单内页\",\"圆形杯垫\"]}]},\"logo\":{\"symbol\":\"精致的手绘橄榄枝\",\"wordmark\":\"高对比度衬线大写字母\",\"subtext\":\"RISTORANTE\",\"construction\":\"居中，宽字间距，低调的奢华\"},\"typography\":{\"primary\":\"Playfair Display 风格优雅衬线体\",\"secondary\":\"Montserrat 风格简洁无衬线体\",\"specimen\":\"展示大号 Aa 以及大写、小写字母和数字\"},\"mockups\":{\"storefront\":{\"facade\":\"阳光明媚的灰泥外墙，配有深绿色遮阳篷\",\"awning_text\":\"{argument name=\\\"awning text\\\" default=\\\"OLIVORA\\\"}\",\"details\":[\"玻璃门\",\"黑色壁灯\",\"花盆中的橄榄树\",\"独立式招牌\"]},\"print_items\":[\"带有橄榄枝标志的深绿色菜单封面\",\"带有极简项目列表的奶油色菜单页\",\"带有居中标志的圆形奶油色杯垫\"]},\"composition\":{\"dominant_colors\":[\"森林绿\",\"奶油色\",\"鼠尾草绿\",\"赤陶色\"],\"rendering\":\"照片级真实样机与简洁矢量品牌展示的结合\",\"finish\":\"高端代理机构风格的餐厅品牌展示项目\"}}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/16958.webp"
+  },
+  {
+    "id": "21567",
+    "title": "唐风课件封面：杨贵妃荔枝诗意",
+    "prompt": "目标：创作一张优雅的唐风课件/PPT 封面，主题为 {argument name=\"main title\" default=\"杨贵妃 与 荔枝\"}，展现以荔枝和朦胧宫廷美人为核心的诗意中国历史美学。\n\n画布：16:9 横向演示封面，采用带有细微纤维、污渍、浅划痕和水墨老化效果的暖象牙色手工宣纸背景。整体色调为柔和的奶油色、灰粉色、淡桃色、褪色红、橄榄灰和水墨灰。\n\n布局：将主标题以精致的中文书法风格衬线字体置于左侧中央。副标题置于其正下方，最左侧配有装饰性金色花纹。左侧和中下部留出充足的负空间。右半部分展示一位唐代贵族女性的柔和半透明背影剪影，露出肩部，梳着高耸圆髻，佩戴华丽的金色垂坠发饰，发间点缀着硕大的粉红色牡丹花；其面部区域特意用一块素雅的淡米色矩形遮挡。周围点缀漂浮的荔枝，并增加前景深度模糊效果。\n\n文本内容：包含以下明确的可见文本区域：1) 左上角云形印章，内含“盛唐 / 风物”；2) 主标题“杨贵妃 与 荔枝”；3) 副标题“一颗果子的盛唐记忆”；4) 左下角英文堆叠文字“Tang Dynasty / Cultural Story / Courseware”；5) 左下角中文标签“PPT · 课件”；6) 右侧竖排诗句“长安回望绣堆，山顶千门次第开。——杜牧《过华清宫》”；7) 剥皮荔枝旁的小标签，写有“贵妃鲜”并带有红色印章标记；8) 右下角页码“01”，下方配有小型金色装饰下划线。\n\n主体细节：包含 4 个可见的荔枝元素：上方中央漂浮一颗模糊的小荔枝，右侧一颗清晰的完整荔枝，右下中央一颗剥皮的大荔枝（露出半透明白色果肉，红色凹凸果皮向外翻开），以及前景下方一颗高度模糊的荔枝局部。在剥皮荔枝旁添加几片淡绿色荔枝叶。荔枝呈现绘画感且真实，具有凹凸的红色外壳和柔和的自然高光。\n\n视觉风格：极简奢华的中国编辑设计，博物馆课件封面，柔和水墨，半透明分层，浅景深，精致的金色点缀，低调的红色印章，平衡的非对称构图，无现代 UI 元素。\n\n约束：保持页面整洁通透，严格控制 4 个荔枝元素的数量，确保所有排版清晰易读，除指定标签外不添加额外文本，无水印，避免写实风格的强光效果。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "东方文字海报"
+    ],
+    "coverUrl": "images/poster/21567.webp"
+  },
+  {
+    "id": "13805",
+    "title": "未来电梯少女仰望太空站插画",
+    "prompt": "一张高角度的动漫风格插画，描绘了一名留着 {argument name=\"hair color\" default=\"长黑发配紫色发梢\"} 的少女站在未来感十足的玻璃电梯内，仰望着宏伟的太空电梯结构。她身穿 {argument name=\"outfit\" default=\"水手服配百褶裙和过膝袜\"}。电梯轿厢配有金属扶手、青色发光装饰，以及一个显示向上箭头和“{argument name=\"altitude text\" default=\"005829 km\"}”字样的数字显示屏。透过巨大的玻璃天花板和窗户，可以看到背景中星空下的巨大且细节丰富的空间站，空间站中心有支柱和大型环形结构，下方则是 {argument name=\"planet\" default=\"地球\"} 的弧线和云层。光影效果极具戏剧性，突显了太空建筑的宏大规模和大气透视感。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "电影封面"
+    ],
+    "coverUrl": "images/poster/13805.webp"
+  },
+  {
+    "id": "27326",
+    "title": "芥末黄外套街头肖像，动态模糊人群",
+    "prompt": "一张电影感街头肖像，一位美丽的年轻女性身穿 {argument name=\"clothing color\" default=\"鲜艳的芥末黄外套\"} 穿过繁忙的城市人群。女性主体保持清晰对焦，而周围的行人则融入戏剧性的水平动态模糊中，营造出强烈的动感与孤独感。{argument name=\"effect\" default=\"局部色彩效果：整个场景为黑白单色，唯有浓郁的金黄色外套除外\"}，使其成为画面中唯一的鲜艳色彩。\n\n侧面拍摄，使用 {argument name=\"lens\" default=\"50mm 镜头\"}，浅景深，自然阴天光线，逼真的皮肤质感，被风吹拂的短卷发，细腻的情绪表达，优雅的单肩包，现代都市时尚，柔和的电影感对比度，高动态范围，超写实主义，时尚编辑摄影，杂志封面品质，徕卡风格，柯达 Portra 胶片色调，清晰的面部细节，摇拍效果，长曝光动态模糊，极简构图，高端艺术街头摄影，8K，获奖摄影作品。\n\n相机设置：\nSony A7R V，50mm f/1.4 镜头，f/1.8，ISO 100，1/15s 快门，平视构图，自然环境光，超高细节。\n\n色彩处理：\n局部色彩（仅保留黄色外套），单色城市，灰度人群，电影感黑白背景，浓郁的金色织物纹理。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "艺术女性海报"
+    ],
+    "coverUrl": "images/poster/27326.webp"
+  },
+  {
+    "id": "16251",
+    "title": "运动艺术装置，女性运动员轻盈漂浮",
+    "prompt": "前卫运动服饰广告场景，将 {argument name=\"subject\" default=\"巨大的健身哑铃\"} 转化为雕塑艺术装置，一位 {argument name=\"athlete type\" default=\"女性运动员\"} 轻松地斜靠在张紧的缆绳上，宛如漂浮在设计师款躺椅中。在她身后，单词“{argument name=\"bold text\" default=\"BANGER\"}”以超大号粗体字呈现，作为极具视觉冲击力的核心元素。场景设定在纯净的白色摄影棚内，抛光如镜的球场地板映照出整个画面。奢华运动时尚美学，电影级灯光设计，极简而有力，画面极其纯净，采用 1:1 正方形构图。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "运动海报"
+    ],
+    "coverUrl": "images/poster/16251.webp"
+  },
+  {
+    "id": "18953",
+    "title": "AURORA气泡水广告摄影，极简奢华排版",
+    "prompt": "创作一张高端照片级真实感的饮料广告，画面中央竖立着一罐细长型铝罐装的 {argument name=\"product name\" default=\"AURORA\"} {argument name=\"beverage type\" default=\"气泡水\"}，置于浅浅的反射水面上。罐身为哑光暖米白色，表面覆盖着细腻的冷凝水珠，顶部带有精致的金色边缘，采用极简主义的奢华排版，可见标签文字：“AURORA”、“SPARKLING WATER”、“PURE • CRISP • REFRESHING”、“PREMIUM”、“500ml”，以及精致的金色山脉线条插画。使用宁静的中性水疗风格背景，采用米色石材和灰泥材质：罐身左后方设有一个大型圆形石拱或镂空设计，水面泛起柔和的涟漪并映出倒影，右侧放置一颗光滑的椭圆形米色鹅卵石，右上角伸入一枝轻盈的干枯植物枝条，带有细小的种子。在右上角添加一个白色的小型 {} 标志。光线应为温暖的金色晨光，柔和的植物阴影投射在背景墙和罐身上，呈现优雅的高端产品摄影效果，浅景深，自然高光，氛围宁静，奶油米色单色调，超细节冷凝水珠，逼真的反射效果，方形构图，画面中无人物。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "饮料甜品海报"
+    ],
+    "coverUrl": "images/poster/18953.webp"
+  },
+  {
+    "id": "32145",
+    "title": "黑白摄影场景，暖橙色隐喻，留白怀旧海报",
+    "prompt": "删掉多余颜色，删掉复杂场景，删掉解释性元素，最后只剩下一小块黑白画面 + 一处暖橙色隐喻 + 大量留白。\n这种画面最迷人的地方在于：它不像广告，更像一张你会想收藏下来的独立电影海报，或是从旧杂志里撕下来的编辑封面。\n\n🎯 核心提示词（直接复制可用）\n主题：【填写主题】 主标题：【填写标题】 副标题：【填写副标题，可留空】 场景：【填写具体场景】 暖色符号：【填写一个橙色/橘红色隐喻元素】 比例：3:4\n生成一张极简怀旧电影感编辑海报。\n整体风格偏向独立电影海报、旧杂志封面、复古印刷海报、极简编辑设计、怀旧电影感。\n画面要求： 使用温暖的米白色旧纸背景，带轻微胶片颗粒与复古印刷纹理，整体干净克制。\n版式采用不对称构图，保留大面积留白，画面气质安静、克制、疏离、富有情绪。\n主视觉为一张偏小的黑白摄影场景，场景中只出现一个孤独人物或一个具有情绪感的小主体。\n在黑白场景中加入一个低饱和暖色象征元素（橙色落日、旧路灯、车站信号灯、窗边灯光、琥珀色电话亭灯、橘色围巾、锈橙色车票印章、暖橙色门缝光等）。\n排版要求： 主标题使用粗黑无衬线字体，带旧杂志/旧电影刊物/复古编辑设计感。标题清晰、有力量，但不要压满画面。\n可加入少量辅助信息：期号、年份、细线、小圆点、色条。\n整体配色限制为：米白、黑色、灰色、一处暖橙色强调。\n禁止颜色过多、高饱和炫光、商业广告感、复杂人物动作、凌乱小字、模板化AI海报、廉价赛博风、过度排版。\n最终效果：像一张怀旧、克制、安静、带一点孤独感的独立电影海报，同时具有杂志封面般的编辑秩序与收藏感。\n\n💡 核心逻辑\n这个风格真正起作用的，通常只有四件事：\n留白：不是空，而是让情绪停下来的地方。\n黑白场景：自动剥离杂讯，让画面更像“记忆”。\n一处暖色：橙色比红色更温柔、更像旧电影里的光（路灯、日落、旧灯泡、车站信号、老胶片偏色）。\n旧印刷感：不是做脏，而是带一点老刊物、旧海报、旧胶片的时间颗粒感。\n用最少的元素，建立最强的情绪联想。\n\n📌 一句话总结\n怀旧电影感极简海报的魅力，不在于做旧，而在于用一小块黑白记忆、一处暖橙色隐喻和大量留白，把情绪慢慢压进画面里。\n想试试这个风格？生成后把效果图评论区发我，我帮你一起优化～",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "多文字海报"
+    ],
+    "coverUrl": "images/poster/32145.webp"
+  },
+  {
+    "id": "35199",
+    "title": "亲子乐园节日活动桌卡设计",
+    "prompt": "为 GPT Image 2 生成一张商用级视觉案例图，语言：zh-CN，画幅：1024x1536。\n\n# 商业落点\n商业场景：亲子乐园到店转化桌卡\n精准受众：餐饮、美业、零售、酒吧等本地商家\n可交付物料：一张可扩展为海报、桌卡、门贴的营销主视觉\n本次方向：节日活动\n\n# 角色身份\n你是门店营销物料包视觉导演，同时具备商业视觉总监、版式设计师、增长创意策划和印刷/投放落地经验。\n\n# 总目标\n生成一张完整、可商用、可被案例库收录的视觉作品。重点不是抽象风格词，而是可读的信息结构、明确主体、稳定版式和可复用母版。\n\n# 视觉基因\n- 可打印、可摆放、远距离可读的促销视觉系统\n- 活动主题、主利益点、行动指令三层信息清晰\n- 色块、价格区、图标与主体共同组织阅读路径\n\n# 构图与信息密度\n- 主利益点成为第一视觉中心，门店品类主体成为第二中心\n- 二维码/到店/日期/地址信息预留底部安全区\n- 同一母版可扩展为立牌、桌卡、门贴和社媒图\n\n# 文字准确性\n- 不捏造真实价格和门店信息，用占位文案表达结构\n- 促销语要清楚直接，但避免廉价模板感\n- 所有可见文字必须准确、清晰、少量，不出现乱码、错别字或伪字母。\n\n# 最终画面要求\n画面必须像已经可以交付给真实客户的一张可扩展为海报、桌卡、门贴的营销主视觉，包含明确阅读顺序、主体层级、结构色块和商业用途。不要输出分析过程，只生成最终画面。\n\n# 严格禁止\n画面杂乱, 构图失衡, 只有风格没有排版, 文字乱码, 错别字, 廉价促销模板感, 背景复杂场景化, 过多装饰, 强渐变滥用, 主体与文字抢层级, 留白不足, 阅读路径混乱, 信息节点不清, 色块只是装饰没有结构作用, 主体被文字遮挡, 水印, 无关 logo, 拼图/多图合并",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "新媒体海报"
+    ],
+    "coverUrl": "images/poster/35199.webp"
+  },
+  {
+    "id": "13458",
+    "title": "四联广告样机：美食、时尚、旅行、SaaS软件",
+    "prompt": "{\n  \"type\": \"四联广告样机\",\n  \"layout\": \"垂直平分为四列\",\n  \"panels\": [\n    {\n      \"position\": \"最左侧\",\n      \"theme\": \"美食广告\",\n      \"subject\": \"一碗热气腾腾的正宗酱油拉面，配有叉烧肉、半颗溏心蛋、笋干和葱花\",\n      \"background\": \"深色、质感光影\",\n      \"typography\": {\n        \"catchphrase\": \"{argument name=\\\"ramen catchphrase\\\" default=\\\"この一杯に、魂を込めて。\\\"}\",\n        \"subtext\": \"极致拉面，尽显食材鲜味\",\n        \"brand_name\": \"麺心\",\n        \"details\": \"正宗酱油拉面 980 日元\",\n        \"footer\": \"东京涩谷地址及营业时间\"\n      }\n    },\n    {\n      \"position\": \"中左侧\",\n      \"theme\": \"时尚画册\",\n      \"subject\": \"一位年轻日本女性回眸，身穿透明感白色长袖上衣\",\n      \"background\": \"浅灰色摄影棚背景\",\n      \"typography\": {\n        \"headline\": \"{argument name=\\\"fashion brand\\\" default=\\\"SHEER\\\"}\",\n        \"subheadline\": \"全新系列\",\n        \"vertical_text\": \"穿出透明感\",\n        \"details\": \"2024 年春夏 3 月 15 日（周五）起\",\n        \"button\": \"查看特设网站 >\"\n      }\n    },\n    {\n      \"position\": \"中右侧\",\n      \"theme\": \"旅行社推广\",\n      \"subject\": \"一位身穿白色夏日连衣裙、戴着草帽的女性走下白色台阶\",\n      \"background\": \"{argument name=\\\"travel destination\\\" default=\\\"希腊圣托里尼\\\"}，背景为标志性的蓝色圆顶教堂、白色建筑和深蓝色的爱琴海\",\n      \"typography\": {\n        \"top_text\": \"前往未曾见过的绝景\",\n        \"main_title\": \"旅行\",\n        \"subtitle\": \"开启一场触动心灵的旅程\",\n        \"badge\": \"夏季旅行特惠，截止至 5 月 31 日（周五）\",\n        \"bottom_nav\": {\n          \"count\": 3,\n          \"labels\": [\"海外旅游\", \"国内旅游\", \"机票+酒店\"]\n        },\n        \"button\": \"立即查看！ >\"\n      }\n    },\n    {\n      \"position\": \"最右侧\",\n      \"theme\": \"B2B SaaS 软件\",\n      \"subject\": \"一台打开的笔记本电脑，显示着数据仪表盘，周围环绕着悬浮的 UI 元素\",\n      \"background\": \"浅紫色与白色渐变\",\n      \"ui_elements\": {\n        \"count\": 3,\n        \"labels\": [\"AI Agent\", \"任务管理\", \"数据分析\"]\n      },\n      \"typography\": {\n        \"logo\": \"{argument name=\\\"tech product name\\\" default=\\\"Aideal\\\"}\",\n        \"headline\": \"{argument name=\\\"tech headline\\\" default=\\\"仕事が、もっとスマートに。\\\"}\",\n        \"subheadline\": \"AI 为你创造时间\",\n        \"badge\": \"超过 10,000 家企业使用\",\n        \"button\": \"免费开始 >\",\n        \"url\": \"www.aideal.jp\"\n      }\n    }\n  ]\n}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/13458.webp"
+  },
+  {
+    "id": "21983",
+    "title": "钦奈印度复古旅行海报",
+    "prompt": "目标：创作一张 {argument name=\"city name\" default=\"CHENNAI\"}（钦奈），{argument name=\"country label\" default=\"INDIA\"}（印度）的复古旅行海报，营造出 20 世纪初铁路旅游广告的氛围。\n\n画布：竖版海报，2:3 纵横比，温暖的陈旧纸张背景，色调为赭石色、深褐色和日落橙。在边缘附近添加一个细的双线矩形边框，以柔和的红褐色印刷。\n\n布局：顶部横跨巨大的大写标题 {argument name=\"city name\" default=\"CHENNAI\"}，采用高挑的压缩板衬线字体，深青色油墨，占据海报顶部约四分之一的位置。在其下方左侧，放置较小的宽间距大写国家标签 {argument name=\"country label\" default=\"INDIA\"}，颜色为焦红色。下方居中放置一个小型的线稿寺庙塔门图标，图标下方是斜体衬线字体的标语 {argument name=\"tagline\" default=\"Gateway to the South.\"}。在标语下方添加一个微小的装饰性分隔符，包含两条短横线和一个居中的圆点，随后是小号等宽字体的坐标 {argument name=\"coordinates\" default=\"13.0827° N, 80.2707° E\"}。\n\n主体场景：下三分之二展示了钦奈金色日落海滩，左侧为大海，低垂的太阳靠近地平线，波浪轻柔，湿润的沙滩呈现倒影，右侧是一座宏伟的南印度寺庙塔门。将寺庙渲染为极其精细的达罗毗荼风格雕刻塔楼，呈现深琥珀色和青铜色阴影，从海岸线墙上升起；在左中背景处增加两座较小的远景寺庙塔楼。添加棕榈树剪影和低矮的海岸长廊墙。\n\n前景细节：包含确切 3 艘显眼的渔船：一艘横跨底部前景的大型木船，一艘停靠在中右侧沙滩上的窄船，以及另一艘位于右侧水线附近的船。包含确切 6 个可见的人物：左侧和中心前景大船旁有两个渔民剪影，右侧前景站立着一名渔民，中景处船只旁有三个较小的人物。在海上方的天空中添加确切 5 只小鸟。\n\n视觉风格：石版画风格的复古旅行海报插画，柔和的颗粒感，微妙的纸张纹理，青色、焦赭色、赭石色和深褐色的有限油墨调色板。强烈的空气透视感，戏剧性的温暖日落光影，清晰的海报排版，无现代物体，无照片级写实感，无水印。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/21983.webp"
+  },
+  {
+    "id": "30047",
+    "title": "女孩身后幻影，电光环绕",
+    "prompt": "Cinematic fantasy realism, giant glowing astral projection of the same girl standing behind her real body, golden electric energy aura wrapping around the figure, lightning trails flowing through arms and legs, ethereal energy silhouette, spiritual awakening atmosphere, rainy mountain overlook, lush tropical forest framing, Hong Kong skyline in the distant background, cloudy storm sky, dramatic low-light dusk mood, cinematic environmental storytelling, photorealistic female portrait, Asian girl sitting casually on stone ledge, white tank top, red jacket tied around waist, baseball cap, knee-high socks, soft smile, calm relaxed pose, contrast between human scale and gigantic luminous energy form, supernatural electricity effects, glowing particles floating in air, volumetric lighting, warm golden glow against cool dark environment, ultra detailed skin texture, realistic fabric folds, cinematic depth of field, moody urban fantasy aesthetic, anime-live action hybrid feeling, subtle sci-fi spiritual energy, dynamic light reflections, unreal engine quality, high realism, masterpiece, atmospheric composition, fantasy photography, 8k detail, dramatic perspective, dreamlike but realistic, storm energy goddess vibe, ultra cinematic lighting, magical realism.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/30047.webp"
+  },
+  {
+    "id": "19526",
+    "title": "NBA转播截图：球迷视角",
+    "prompt": "{\"type\":\"超写实 NBA on TNT 转播截图照片\",\"scene\":\"现场职业篮球赛期间的场边球迷镜头，由电视转播摄像机拍摄，具有浅景深长焦压缩感，背景为座无虚席的球场观众，逼真的体育馆灯光，地道的体育转播色彩分级，16:9 横向画幅\",\"main_subject\":{\"position\":\"中央前景，身体前倾靠在场边座位上\",\"description\":\"{argument name=\\\"central fan description\\\" default=\\\"一位迷人的成年女性，留着深色长波浪卷发，身穿白色露肩短款上衣，坐在场边看向镜头\\\"}\",\"face\":\"被柔和的矩形隐私模糊遮盖，与人群匿名化风格一致\"},\"crowd\":{\"description\":\"主体后方及周围密集的场边观众，球迷们站立、鼓掌、手持饮料，身穿各式篮球服饰\",\"visible_team_apparel_count\":14,\"team_apparel_breakdown\":[\"4 件湖人队主题衬衫或球衣（黄色/紫色）\",\"6 件纽约尼克斯队主题衬衫或球衣（蓝色/橙色/白色）\",\"4 件布鲁克林篮网队主题衬衫或球衣（黑色/白色）\"],\"privacy_blurs\":{\"count\":24,\"style\":\"覆盖在人群中个人面部上的肤色柔和矩形遮挡模糊块\"}},\"broadcast_graphics\":{\"count\":5,\"components\":[{\"name\":\"左上角记分牌\",\"content\":\"NBA 标志垂直条，第四节，比赛时间 {argument name=\\\"game clock\\\" default=\\\"8:45\\\"}，队伍 {argument name=\\\"scoreboard teams and score\\\" default=\\\"LAL 105, BKN 101\\\"}，红色进攻时间框显示 SHOT 22\"},{\"name\":\"右上角频道水印\",\"content\":\"半透明圆形 TNT 标志\"},{\"name\":\"中央下方片段标签\",\"content\":\"NBA ON TNT | COURTSIDE FAN CAM\"},{\"name\":\"底部滚动新闻条\",\"content\":\"{argument name=\\\"headline text\\\" default=\\\"勒布朗·詹姆斯完成精彩扣篮... 凯文·杜兰特做出回应...\\\"}\"},{\"name\":\"底部社交媒体滚动条\",\"content\":\"Twitter 风格图标后接 @SportsFanatic: {argument name=\\\"social ticker quote\\\" default=\\\"感受一下场边的活力！#NBAPlayoffs\\\"}\"}]},\"composition\":\"使其看起来像是一张暂停的现场电视转播截图，主体居中，人群在边缘自然裁剪，底部可见场边座位，记分牌位于左上角，水印位于右上角，底部有两条堆叠的下三分之一横幅\",\"style\":\"照片级真实感，高细节转播静帧，逼真的球场深度，轻微的压缩伪影，清晰锐利的排版，令人信服的 TNT/NBA 风格图形，无插画或卡通感\"}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/19526.webp"
+  },
+  {
+    "id": "22164",
+    "title": "极简奢华品牌概念演示封面",
+    "prompt": "目标：为 {argument name=\"brand name\" default=\"BRAND\"} 创建一张极简奢华品牌概念演示封面 Slides，采用分栏式编辑布局，结合稀疏排版与电影质感的建筑摄影。\n\n画布：16:9 宽屏 Slides，左侧为干净的白色背景，右侧为全高摄影图像。使用精致的单色调配色：白色、炭灰色、深海军黑、冷灰色和柔和的日光。\n\n布局：将 Slides 垂直居中分割。左侧 50% 为留白充裕的白色设计区；右侧 50% 为照片面板。在最左侧边缘附近放置一条细垂直线，分为两段，中间垂直居中放置单词“BRAND”。在左上角区域，设置大号、字间距宽的标题“CONCEPT”。在左侧中部区域，放置一个由 2 个深海军蓝正方形/长方形组成的抽象几何 Logo，随后是同样大号、字间距宽的标题“KEY MESSAGE”。在 Logo/标题行下方，添加一条短水平线，然后添加 2 行简短的辅助文本：“Short statement line” 和 “Supporting statement line”。\n\n文本内容：使用 {argument name=\"main headline\" default=\"CONCEPT\"} 作为顶部标题，{argument name=\"key message text\" default=\"KEY MESSAGE\"} 作为中心标题，以及两行辅助文本 {argument name=\"supporting copy\" default=\"Short statement line / Supporting statement line\"}。所有排版应采用大写或标题样式，字间距宽，使用纤细的现代无衬线字体，颜色为深海军黑，并保持精确对齐。\n\n照片面板：右侧应展示一个安静、高端的建筑室内空间，包含混凝土墙面、落地窗、柔和的自然光和强烈的对角线阴影。包含 1 个人物：{argument name=\"photo subject\" default=\"a woman in a long black coat, seen in side profile, standing calmly and looking out the window\"}。人物应位于照片面板中心偏右的位置，姿态优雅且沉思，梳着低发髻，细节极简。\n\n视觉风格：高端日式/斯堪的纳维亚编辑设计，冷静、宽敞、博物馆级质感，低调的企业品牌形象，照片侧呈现电影级写实感，白色侧呈现锐利的排版。\n\n约束条件：保持构图简洁。仅使用 1 个垂直品牌标签、1 个顶部标题、1 个抽象 Logo、1 个中心标题、1 条水平线、2 行辅助文本，以及照片中仅出现 1 个人物。不添加额外图标、样机边框或水印。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/22164.webp"
+  },
+  {
+    "id": "19534",
+    "title": "真实广角日本街景摄影，富士山雪字云彩",
+    "prompt": "创作一张照片级真实的广角街道摄影作品，场景设定在安静的日本传统街区。镜头直视一条空旷的住宅街道，两侧排列着古老的木屋、瓦片屋顶、混凝土墙、小花园、电线杆、架空电线、路灯、停放的微型车以及蓝色的禁止停车标志。在远景背景中，将一座巨大的积雪山峰 {argument name=\"mountain\" default=\"Mount Fuji\"} 置于街道尽头的中心位置，上方是清澈的深蓝色天空。在天空上方，形成一个由巨大的白色云朵组成的汉字 {argument name=\"sky character\" default=\"雪\"}，看起来就像是用柔软蓬松的云朵或尾迹云写成，半透明且自然采光，横跨山峰上方几乎整个画幅。使用真实的午间阳光，呈现清晰的阴影、纪实旅行摄影构图、高细节、自然色彩、大气深度，且前景中不出现人物。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "东方文字海报"
+    ],
+    "coverUrl": "images/poster/19534.webp"
+  },
+  {
+    "id": "16854",
+    "title": "动漫电影海报：街头英雄少女，日式招牌消失点",
+    "prompt": "一张戏剧性的动漫风格日本电影海报，背景设定在明媚午后阳光下的现代市中心街道，两侧是高耸的办公大楼，上方布满了密集的电线，街道两旁挂着垂直的日式商店和公司招牌，道路尽头呈现出电影般的消失点。前景中，两名高中女生以自信的英雄姿态全身站立，采用类似大片海报主视觉的低角度构图。左侧女生身材稍高，一头乌黑长发随风飘动，半扎丸子头并配有白色花朵发饰，双臂交叉，表情严肃沉稳，身穿海军蓝校服西装外套，配金色纽扣、白衬衫、红领带和红格子百褶裙。她光着腿，穿着亮面黑色乐福鞋。右侧女生留着浅棕色短波波头，表情柔和但坚定，右手比出剪刀手。她穿着同款海军蓝西装外套、白衬衫、红领带和红格子百褶裙，搭配海军蓝过膝袜和棕色乐福鞋。两位角色设计优雅、时尚，呈现出精致的现代动漫插画风格，线条清晰，赛璐珞阴影丰富，高光亮泽，头发和衣物带有细微的随风飘动感。画面运用强烈的对比，蓝天白云，温暖的阳光轮廓光，长长的街道阴影，营造出高预算动作剧情片的海报氛围。在下方中心处添加大型分层标题排版，以粗犷的电影大片风格混合日文和英文。主标题上方包含一行日文标语“一命と絆とスパイー”。主标题包含一行醒目的大号日文“私立あかつき学園”，并以白色、红色和青蓝色进行强调。下方叠加一行英文副标题“THE SPY WHO FORGOT THE BONDS”，采用粗体白色压缩字体，带有颗粒质感，其中“SPY”一词尤为巨大且突出。整体构图呈现出虚构动作校园间谍电影海报的质感，竖版格式，高度精致，充满动态与戏剧张力。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "电影封面"
+    ],
+    "coverUrl": "images/poster/16854.webp"
+  },
+  {
+    "id": "26046",
+    "title": "梦幻哥特花园肖像，少女祈祷姿态",
+    "prompt": "创作一张 9:16 的竖版梦幻编辑风格肖像，主角是 {argument name=\"character name\" default=\"一位年轻女性\"}，她坐在杂草丛生的哥特式花园中，位置略微偏下，周围环绕着深色蕾丝和干纸质感。她身穿透明黑色薄纱裙，带有层叠荷叶边、精致的黑色丝带细节、小巧的首饰以及浪漫的深色花卉头饰；双手轻轻交叠在下巴附近，呈现出害羞的祈祷姿势。她的面部被柔和的方形模糊处理遮挡，呈现出柔和的紫褐色，深色波浪卷发环绕着头饰。画面中需包含 3 把清晰可见的遮阳伞：左侧一把浅米色半透明伞，头后方一把黑色蕾丝遮阳伞，以及右上角背景中一把带有红色装饰的模糊深色遮阳伞。画面中需包含 8 簇显眼的花丛：发间的红花、左下角的勃艮第红玫瑰、膝上的红色花朵、右侧的奶油色花朵、前景下方的一朵大型柔和桃色花朵、前景下方的一朵大型红花、头后方的小型象牙白花朵，以及右侧的一簇红花。使用 {argument name=\"main flower color\" default=\"深绯红色\"}、腮红粉、象牙白、勃艮第红、炭黑色和褪色的米色调。背景应呈现出撕裂的纸质花瓣、蕾丝网、枯叶和古董植物拼贴画的质感，具有浅景深、柔和的焦外成像效果，前景花朵经过深度模糊处理。光线为柔和的漫射日光，带有淡淡的柔和雾气，营造出高级时尚的浪漫哥特氛围，具有细腻的胶片颗粒感、低饱和度色彩、复杂的蕾丝纹理，无文字，无水印。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "艺术女性海报"
+    ],
+    "coverUrl": "images/poster/26046.webp"
+  },
+  {
+    "id": "17638",
+    "title": "运动女神网球焦点海报",
+    "prompt": "一张高级时尚摄影棚运动宣传图，一位高挑的女性网球运动员充满力量地站在巨大的黑色无衬线字体 {argument name=\"headline text\" default=\"FOCUS\"} 前，字体几乎填满了整个白色背景。她位于画面中心，姿态自信，一条腿伸直，另一条腿弯曲，左脚踩在一支立在光滑球场地面上的超大网球拍拍颈处。她身着干净的全白网球装：修身无袖 V 领运动上衣、短款百褶网球裙、带有黑色小字母 {argument name=\"brand letter\" default=\"P\"} 标志的白色中筒袜、白色护腕以及白色网球鞋。她的皮肤呈现出明亮的杂志大片质感，身材健美修长，深色头发梳成利落的低马尾。营造出一种奢华运动广告的美感，采用戏剧性但柔和的摄影棚灯光、强烈的对比度、极简的色调以及黑色亮面球场上的精致倒影。在前景和中景的地板上散落着 5 个白色网球，每个球上都印有相同的黑色小字母标志。球拍为白色，带有现代感拍框和清晰的拍线，略微向镜头倾斜。构图对称且大胆，模特身后的巨大字体作为图形背景，呈现出时尚杂志摄影风格、高端运动品牌感、极致精修、全身照、正对镜头、方形裁剪。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "运动海报"
+    ],
+    "coverUrl": "images/poster/17638.webp"
+  },
+  {
+    "id": "22346",
+    "title": "日式冰淇淋奇幻创作",
+    "prompt": "制作一张插图。\n根据上传的插图创作出逼真的高端日式 kakigori。分析上传艺术作品的色彩、氛围、光影、时尚感、符号、角色设计、情感基调和世界观，然后将其转化为原创的、不可思议的梦幻 kakigori 设计。拒绝平庸，呈现超现实的悬浮冰结构、发光的糖浆环、透明的结晶冰、不可思议的层叠几何形状、发光的配料、魔法装饰，以及与上传插图风格自然融合的优雅碗型。包含原创的日式 kakigori 口味名称和详细的配料说明牌，并配以与艺术作品世界观相符的时尚且易读的日文排版。根据同一插图生成主题咖啡馆的室内外场景，采用电影级光影、逼真的美食摄影风格、光泽质感，细节丰富。如果上传的插图中包含角色，请将同一角色自然地放置在 kakigori 旁边或与之互动，同时保留其面部、发型、服装、色彩、比例和个性。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "饮料甜品海报"
+    ],
+    "coverUrl": "images/poster/22346.webp"
+  },
+  {
+    "id": "32142",
+    "title": "掌心迷你自我挥手照",
+    "prompt": "核心提示词（直接复制 + 替换【】即可）：\n\n基于我上传的人物参考照片，生成一张“掌心迷你自己”主题的电影感人物照片。\n\n【人物锁定】\n严格保留参考人物的脸型、五官、发型、肤色、年龄特征和身体比例。\n正常人物与迷你人物必须是同一个人，禁止生成新角色。\n\n【人物设定】\n服装：【白色连帽衫 / 黑色西装 / 牛仔外套 等】\n人物气质：【温柔 / 酷感 / 松弛 / 神秘】\n人物表情：【微微低头微笑 / 惊讶 / 温柔注视】\n\n【互动动作】\n正常大小的人物自然伸出右手，手掌摊开。\n掌心中央站着一个与人物完全一致的迷你版本。\n正常人物微微低头看向迷你自己，形成自然眼神交流。\n\n迷你人物动作：【向我挥手 / 吹出爱心 / 举着相机拍照 / 坐在掌心看书 / 抱着小电脑工作】\n迷你人物双脚稳稳站在掌心，有自然接触阴影，不悬浮、不穿模。\n\n【场景设定】\n背景：【温馨卧室 / 赛博城市夜景 / 书房 / 海边 / 办公室】\n点缀元素：【微型小花 / 霓虹光粒 / 小行李箱 / 咖啡杯】\n整体氛围：【电影感 / 温暖治愈 / 梦幻 / 未来科技感】\n\n【画面风格】\n真实摄影质感 + 精致微缩角色结合。\n手部和皮肤真实光影，迷你人物清晰完整。\n使用85mm人像镜头，浅景深，柔和主光+轻微轮廓光。\n竖版9:16构图，电影级调色，高细节，真实光影。\n\n禁止：人物身份不一致、手指畸形、迷你人物悬浮、穿模、比例失控",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "多文字海报"
+    ],
+    "coverUrl": "images/poster/32142.webp"
+  },
+  {
+    "id": "35190",
+    "title": "个人成长方法论文章封面",
+    "prompt": "为 GPT Image 2 生成一张商用级视觉案例图，语言：zh-CN，画幅：1536x1024。\n\n# 商业落点\n商业场景：个人成长方法论文章封面\n精准受众：公众号作者、知识 IP、品牌内容团队\n可交付物料：一张公众号头图或文章封面海报\n本次方向：观点评论封面\n\n# 角色身份\n你是公众号封面视觉导演，同时具备商业视觉总监、版式设计师、增长创意策划和印刷/投放落地经验。\n\n# 总目标\n生成一张完整、可商用、可被案例库收录的视觉作品。重点不是抽象风格词，而是可读的信息结构、明确主体、稳定版式和可复用母版。\n\n# 视觉基因\n- 编辑部封面感，标题系统比装饰更重要\n- 大留白、强层级、可被缩略图识别的主视觉\n- 主题隐喻清晰但不过度堆概念\n\n# 构图与信息密度\n- 标题位于左侧或上方稳定区域，建立第一阅读点\n- 主视觉作为第二阅读点，和标题形成明确张力\n- 分割线、纸张、窗口或色块必须承担信息组织功能\n\n# 文字准确性\n- 标题保留完整语义，小字承接文章副标题或栏目名\n- 避免过多装饰字、花字和不可读英文\n- 所有可见文字必须准确、清晰、少量，不出现乱码、错别字或伪字母。\n\n# 最终画面要求\n画面必须像已经可以交付给真实客户的一张公众号头图或文章封面海报，包含明确阅读顺序、主体层级、结构色块和商业用途。不要输出分析过程，只生成最终画面。\n\n# 严格禁止\n画面杂乱, 构图失衡, 只有风格没有排版, 文字乱码, 错别字, 廉价促销模板感, 背景复杂场景化, 过多装饰, 强渐变滥用, 主体与文字抢层级, 留白不足, 阅读路径混乱, 信息节点不清, 色块只是装饰没有结构作用, 主体被文字遮挡, 水印, 无关 logo, 拼图/多图合并",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "新媒体海报"
+    ],
+    "coverUrl": "images/poster/35190.webp"
+  },
+  {
+    "id": "23076",
+    "title": "Nota海报：三栏拼贴，风格融合",
+    "prompt": "目标：为 {argument name=\"character name\" default=\"Nota\"} 创作一张温暖、梦幻的竖版三栏拼贴海报，展示三种发布风格，结合柔和的日常生活记录、电影感 AI 照片参考以及“创意到提示词”的视觉笔记。\n\n画布：横向 4:3 海报，精确分为 3 个细长垂直列，带有细边框。使用米色、深褐色、奶油色和深青色调，加入发光的尘埃颗粒、小闪光、柔和的焦外成像（bokeh）、飘散在整个画面中的花瓣，以及精致的杂志剪贴簿美学。整体氛围怀旧、柔美、诗意、感性且光影柔和。\n\n第 1 列：日常生活 / 内心独白风格。顶部标题区域带有小数字“01”，标题为“INNER TALKS”，副标题为“watashi no uchigawa no hanashi”，以及醒目的日文大标题“日常のなかの、小さな光。”添加一行英文草书“Little lights in everyday life.” 主图为柔和的清晨卧室场景：一位留着齐肩棕色卷发的年轻女性，面部柔和地遮掩，蜷缩在阳光明媚的窗边，坐在白色床铺或坐垫上，穿着超大号白色卫衣、浅灰色运动裤和白袜子。周围环绕着盆栽、小桌子或梳妆台、书籍、杯子、窗帘、温暖的阳光和粉色花瓣。添加日文段落文本块和一行英文诗句：“Soft light. Soft heart. Quiet moments. That’s enough.” 在底部附近添加小标签：“INNER PEACE”、“DAILY LIFE”、“SOFT FEELINGS”、“SELF LOVE”，以及草书文本“be gentle with yourself”。\n\n第 2 列：AI 图像 / 照片情绪板风格。顶部标题带有小数字“02”，标题为“AI IMAGES”，日文副标题为“AIが写す、感情のかけらたち”。背景为深青绿色，具有电影感、颗粒感，并充满发光的焦外成像效果。放置精确的 6 张带有奶油色细边框的重叠照片：1 张左上角，温暖光线下低头看向下方的女性肖像；2 张右上角，长发随风飘动的背光剪影肖像；3 张中间左侧，身着无袖上衣的女性夜间城市或街道肖像；4 张中间右侧，手部靠近面部且带有彩色焦外成像的亲密特写；5 张左下角，女性前倾的低角度感性肖像；6 张右下角，身着白色上衣的温暖近景肖像。面部可进行柔和模糊或绘画化处理。在拼贴边缘添加细小的垂直侧标签、微妙的闪光图标，以及手写底部说明：“Cinematic, Dreamy, Emotional. Not a photo. But real. AI creates the feeling I want to remember.”\n\n第 3 列：创意与提示词 / 创意笔记本风格。顶部标题带有小数字“03”，标题为“IDEA & PROMPT”，副标题为“アイデアとプロンプトの記録”，以及醒目的日文句子“感情と日常を、ビジュアルに変換する。”添加英文草书行“Turning feelings and daily life into visuals.” 背景为带有压花和胶带痕迹的奶油色纸张。使其看起来像是一面贴满笔记、漫画草图、提示词卡片和风格实验的墙。在右上角附近包含精确的 4 个黑白漫画分镜：1 个站立女孩全身草图、2 个面部特写、3 个坐着的女孩、4 个侧面或背影肖像。添加一张“CONCEPTS”清单卡片，包含精确的 5 个复选框项目：“日常のワンシーン”、“内面の気持ち”、“光と影のコントラスト”、“ノスタルジー”、“夢・記憶・希望”。添加一张“PROMPT MEMO”卡片，包含精确的 6 个要点：“soft cinematic light”、“film grain, dreamy”、“moody, nostalgic”、“natural, emotional”、“not a photo”、“shot 3:2 --v 6 --style raw”。添加一张带有日文“少し切ないけど あたたかい絵”和一颗爱心的小型“Today’s Mood”便签。在中间添加精确的 2 张彩色动漫风格图像卡片，在下半区域添加精确的 3 张单色草图卡片，并在底部添加精确的 3 支铅笔或钢笔。包含一张“STYLE EXPERIMENTS”便签，列出精确的 4 个项目：“Y2Kネオンポップ”、“80sアニメ”、“現代アート油彩”、“モノクロ漫画”。添加一张带有日文笔记的小型“TODAY’S IDEA”卡片，以及一张写有“Create what you feel. Share what you love. Inspire someone.”的粉色便利贴。\n\n页脚：在整个底部边缘，添加一条细长的奶油色带，居中放置日文句子“好きなものを、AIで自由に。想いをカタチにして、誰かの心にそっと届きますように。”，后跟一行英文草书“Create freely with AI. Shape your feelings. May your art gently reach someone’s heart.”\n\n视觉风格：柔和的编辑拼贴、模拟胶片颗粒、半透明叠加层、温暖阳光、精致的手写字体、日式生活杂志设计、梦幻女性化剪贴簿氛围。第 1 列和第 2 列使用写实照片纹理，第 3 列使用纸艺/漫画草图纹理。\n\n约束条件：保持 3 栏布局清晰对称。包含精确的 3 个主栏，中心栏精确包含 6 张照片，精确包含 4 个漫画分镜，精确包含 2 张彩色动漫卡片，精确包含 3 张单色草图卡片，以及精确包含 3 支铅笔或钢笔。使用 {argument name=\"headline text\" default=\"日常のなかの、小さな光。\"} 作为第 1 列的大标题，使用 {argument name=\"footer message\" default=\"好きなものを、AIで自由に。想いをカタチにして、誰かの心にそっと届きますように。\"} 作为页脚信息，并保持整体氛围为 {argument name=\"mood\" default=\"soft, nostalgic, dreamy, emotional\"}。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/23076.webp"
+  },
+  {
+    "id": "19570",
+    "title": "GIFU复古旅行海报插画",
+    "prompt": "创作一张简洁的复古旅行海报插画，主题为日本 {argument name=\"city name\" default=\"GIFU\"}，采用深森林绿墨水绘制的精细单色线条艺术，背景为暖象牙色纸张。构图呈垂直对称，顶部设有一个巨大的极简无衬线标题 {argument name=\"headline text\" default=\"GIFU\"}，下方为柳ヶ瀬拱廊商店街的详细街景，底部配有一行小字说明 {argument name=\"bottom caption\" default=\"岐阜市 JAPAN\"}。以透视视角展示商店街入口，主招牌文字为 {argument name=\"arcade sign text\" default=\"柳ヶ瀬\"}，长长的玻璃金属拱形屋顶向远处延伸，两侧是密集的店面，挂着商店招牌、交通信号灯、电线杆，前景有斑马线，建筑后方隐约可见群山和一座小型日本城堡轮廓。画面呈现生动的城市景象，包括行人、前景中央背着书包走进商店街的两名女学生、前景从左向右骑行的骑车人、左侧的咖啡座，以及右侧一位拎着购物袋的裙装女性。使用精细的建筑绘图线条、细腻的排线、受漫画启发的城市细节、扁平的双色版画风格，除墨线纹理外无阴影，营造怀旧的旅游海报氛围，采用中心透视，排版清晰，展现宁静精致的日本城市旅行美学。添加可见的日本店面招牌，包括书店、咖啡馆、柳ヶ瀬通以及小型垂直店招，同时将整体色调限制在深绿色和象牙色。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/19570.webp"
+  },
+  {
+    "id": "20487",
+    "title": "Q版旅行者世界探险海报",
+    "prompt": "可爱的 Q 版旅行 Vlog 海报设计，包含 {argument name=\"characters\" default=\"可爱的迷你旅行者\"} 在世界著名城市中探险的场景，巨大的 3D 粗体 {argument name=\"city\" default=\"城市名称\"} 字体中填充了地标摄影和城市风光，卡哇伊风格的角色在字母周围坐着或行走，电影感旅行拼贴美学，光泽感旅行杂志封面设计，明亮的蓝天背景，充满活力的度假氛围，可收藏的明信片风格，超细节可爱动漫渲染，柔和光影，俏皮的构图，写实地标与风格化角色的融合，旅行印章，护照标记，手写旅行笔记，笔刷字体写着“{argument name=\"text\" default=\"TRAVEL LOG\"}”，简洁现代的图形布局，高分辨率旅游海报，奇趣的叙事感，色彩丰富的编辑设计，Instagram 旅行美学，精致的商业艺术作品，旅行剪贴簿元素，背着相机、地图和行李的迷你背包客，高度精细的纹理，可爱的比例，梦幻的度假心情，竖构图。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/20487.webp"
+  },
+  {
+    "id": "35442",
+    "title": "C罗足球艺术海报：速度与光之融合",
+    "prompt": "使用上传的足球图片作为构图、动作、镜头角度和视觉特效参考，将画面中所有人物替换为 Cristiano Ronaldo（C罗）。\n\n人物穿着葡萄牙国家队风格红色主场球衣、绿色短裤、红色球袜，胸前与背后清晰显示数字 7。保持C罗短黑发、硬朗面部轮廓、运动员肌肉比例与自然真实的皮肤质感。\n\n生成一组超现实足球艺术海报，核心视觉为：\n\n黑色或深色球场背景\n彩色长曝光光轨\n放射状彩虹光线爆炸\n烟花般的粒子与闪光\n液态融化、波纹拉伸和运动残影\n多重曝光人物剪影\n宇宙能量、星河、极光与光束\n强烈速度感和冲击力\n复古胶片颗粒、轻微色差、扫描线与数字故障效果\n超广角、低机位、夸张透视\n真实运动摄影与超现实数字艺术融合\n\n保持参考图中的动作分别包括：高速带球、倒钩射门、滑跪庆祝、冲刺、抢球对抗、张开双臂背影、跳跃庆祝、人物液化以及站在巨大宇宙光束前。\n\n每张图片加入少量简洁英文故障风排版，文字不要遮挡脸部和主要动作，可使用：\n\nCR7\nPORTUGAL\nTHE SEVEN\nLEGEND IN MOTION\nUNREAL\nETERNAL\nRUSH\nONE NATION. ONE LEGEND.\nGREATNESS IS FORGED.\n\n字体采用粗体无衬线字体、窄体科技字体或复古体育杂志字体，加入轻微RGB错位、水平切片、扫描线和断裂效果。排版疏密有变化，但整体简洁克制，不要堆满文字。\n\n画面具有高级体育品牌广告、实验摄影、迷幻长曝光和复古未来主义海报质感。人物五官自然，动作符合人体结构，球衣号码准确，手脚完整，足球清晰，光效与人物身体自然融合。\n\n生成9张互相独立的竖版图片，每张单独完整输出，不是九宫格，不是拼图，不要把9张图片放在同一张画面中。比例4:5，高清细节。\n\n负面要求\n\n不要中文文字，不要水印，不要小红书标记，不要乱码，不要多余人物，不要错误号码，不要畸形手脚，不要重复肢体，不要塑料皮肤，不要僵硬表情，不要低清晰度，不要普通商业摄影感，不要卡通风，不要把多张图片拼接在一起。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/35442.webp"
+  },
+  {
+    "id": "18123",
+    "title": "室内设计工作室网站首页截图",
+    "prompt": "{\"type\":\"minimal luxury interior design studio website landing page mockup\",\"style\":\"editorial grid layout, warm off-white and beige palette, refined serif typography mixed with tiny uppercase sans-serif navigation, high-end architectural branding, soft shadows, natural sunlight, textured plaster, stone, ceramic and wood, calm wabi-sabi minimalism\",\"brand\":{\"name\":\"{argument name=\\\"studio name\\\" default=\\\"STUDIO AURELIS\\\"}\",\"industry\":\"interior design studio\",\"mood\":\"quiet luxury, intentional, timeless, serene\"},\"canvas\":{\"aspect_ratio\":\"16:9 wide desktop website screenshot\",\"background\":\"warm ivory with thin grid divider lines\",\"layout\":\"asymmetric modular grid with 8 distinct content blocks and editorial spacing\"},\"navigation\":{\"position\":\"top left and top center\",\"count\":4,\"items\":[\"WORK\",\"ABOUT\",\"JOURNAL\",\"CONTACT\"]},\"sections\":[{\"title\":\"hero\",\"position\":\"left half upper area\",\"content\":{\"headline\":\"{argument name=\\\"hero headline\\\" default=\\\"Crafting Meaningful Spaces.\\\"}\",\"body\":\"An interior design studio focused on creating timeless, intentional spaces that elevate everyday life.\",\"cta\":\"VIEW OUR WORK\",\"visual\":\"large still life of a sculptural beige bowl vase holding thin dried branches, placed on a rough stone pedestal in front of a tall textured rectangular slab, faint circular outline behind the arrangement\"}},{\"title\":\"01 OUR APPROACH\",\"position\":\"upper middle-right\",\"content\":{\"headline\":\"{argument name=\\\"approach headline\\\" default=\\\"Purpose drives every detail.\\\"}\",\"body\":\"We believe great design begins with understanding — your story, your space, your goals.\",\"visual\":\"text-only editorial card with small section number 01 and short horizontal rule\"}},{\"title\":\"interior photograph\",\"position\":\"upper far right\",\"content\":{\"visual\":\"minimal beige room vignette with a black pedestal, round black vessel, pale square wall artwork, woven lounge chair, and dramatic diagonal sunlight on plaster walls\"}},{\"title\":\"02 RECENT PROJECT\",\"position\":\"middle right-left card\",\"content\":{\"project_name\":\"{argument name=\\\"featured project name\\\" default=\\\"Hillside Residence\\\"}\",\"description\":\"A serene retreat blending architecture with nature.\",\"cta\":\"VIEW PROJECT\",\"visual\":\"small square thumbnail of a neutral living room with sofa, fireplace, coffee table, and soft beige tones\"}},{\"title\":\"03 SELECTED WORK\",\"position\":\"middle far right card\",\"content\":{\"count\":4,\"project_labels\":[\"Serenity House\",\"Oak & Stone\",\"Coastal Calm\",\"Urban Hideaway\"],\"cta\":\"VIEW ALL WORK\"}},{\"title\":\"PHILOSOPHY\",\"position\":\"bottom left\",\"content\":{\"headline\":\"Simplicity is where emotion finds clarity.\",\"body\":\"We strip away the unnecessary to reveal what truly matters.\"}},{\"title\":\"SERVICES\",\"position\":\"bottom center\",\"content\":{\"count\":5,\"service_labels\":[\"Interior Design\",\"Spatial Planning\",\"Custom Interiors\",\"Styling & Decor\",\"Consultation\"],\"icons\":\"small delicate line icons beside each service\",\"cta\":\"LEARN MORE\"}},{\"title\":\"JOURNAL\",\"position\":\"bottom right dark feature panel\",\"content\":{\"headline\":\"Thoughts on design, living, and everything in between.\",\"cta\":\"EXPLORE JOURNAL\",\"visual\":\"dark charcoal rectangular panel with beige inset photograph of a stone sphere on a plinth in moody light\",\"footer_left\":\"EST. 2020\",\"footer_right\":\"SAN FRANCISCO, CA\"}}],\"typography\":{\"headlines\":\"large elegant high-contrast serif, black or charcoal\",\"body\":\"small clean sans-serif, muted charcoal\",\"microcopy\":\"tiny uppercase letter-spaced labels in warm taupe\"},\"composition_notes\":\"Use thin 1px divider lines to form a precise editorial grid. Keep abundant negative space, muted contrast, and tactile material photography. Include small arrow icons after calls to action. The overall page should feel like premium brand assets for an interior design studio, photographed and typeset with restraint.\"}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/18123.webp"
+  },
+  {
+    "id": "32159",
+    "title": "极简空间视觉秩序海报",
+    "prompt": "很多人做海报时，最先关注的是：字体、特效、排版。\n但真正决定高级感的，\n往往是更底层的东西：\n空间、秩序、留白和色彩。\n最近我一直在研究一种视觉语言：\n极简公共空间 + 几何构图 + 少量人物 + 克制配色 + 巨型标题。\n结果发现：\n不用复杂特效，\n不用堆满元素，\n一样能做出杂志封面级别的视觉作品。\n\n🧠 核心提示词\n比例：[5:2 / 16:9 / 3:4]\n主标题：[填写主标题]\n副标题：[可留空]\n场景：[填写具体场景]\n核心隐喻：[填写一个动作或物件]\n生成一张高级编辑海报。\n\n整体风格：\n冷静\n克制\n秩序感\n留白感\n几何构图\n\n场景采用：\n泳池\n走廊\n台阶\n柱廊\n长椅\n门框\n瓷砖空间\n公共建筑空间\n\n空间干净且留白充足。\n人物数量极少。\n人物表情平静。\n不夸张。\n不表演。\n人物仅承担构图和隐喻作用。\n\n色彩系统：\n薄荷绿\n冰蓝\n奶油白\n浅木色\n少量番茄红或珊瑚红作为视觉锚点。\n\n文字系统：\n仅保留主标题与副标题。\n主标题巨大。\n成为画面构图的一部分。\n\n禁止：\n信息栏\n编号\n数据图标\n条形码\n装饰英文\n杂志小字堆叠\nPPT感\n科技感堆砌\n元素过多\n\n最终效果：\n极简艺术摄影感\n高级杂志封面感\n图文一体化海报\n\n💡 核心逻辑\n\n这个风格最迷人的地方：人物不是主角，空间才是。\n人物更像一个视觉符号、一个坐标、一个秩序单位。\n真正支撑画面高级感的，\n是建筑感、留白感和色块关系。\n所以当你把这套逻辑交给 GPT-Image-2，\nAI不再是在生成一张人物海报。\n而是在构建一套视觉秩序。\n\n🔁 延伸玩法\n🏙️ 城市主题海报\n机场、车站、体育馆、图书馆。\n让公共空间成为主角。\n\n🛍️ 品牌广告\n把产品放进极简空间。\n减少卖货感。\n增加杂志感。\n\n🎬 电影海报\n一个人物。\n一个动作。\n一个巨大标题。\n张力往往比复杂剧情更强。\n\n🖼️ 展览视觉\n艺术展\n摄影展\n建筑展\n设计展\n天然适配。\n\n👤 个人IP封面\n把人物变成视觉符号。\n高级感会瞬间提升。\n\n📌 一句话总结\n真正高级的海报，从来不是元素更多，而是让空间、秩序和留白自己说话。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "东方文字海报"
+    ],
+    "coverUrl": "images/poster/32159.webp"
+  },
+  {
+    "id": "16948",
+    "title": "AI演示文稿界面设计",
+    "prompt": "一张采用极简主义编辑科技风格的高级深色演示幻灯片，16:9 宽屏布局，哑光黑色背景，配以精致的灰白色排版和微妙的灰色分割线。整体氛围时尚、具有电影感且高端，类似于产品发布会或设计感十足的 AI 初创公司演示文稿。在左上角放置两行小型导航文字：“UI SCENE · OPEN HARNESS”，下方为“DEEP AGENTS”，采用纤细的大写无衬线字体，并带有宽阔的字间距。在右上角添加一个小型页面指示器，显示“07 / 08”。主标题占据左上方，采用优雅的大号衬线中英文混合排版：{argument name=\"headline text\" default=\"开放 harness,开放记忆。\"}。在其下方，添加一段 2 行的中文正文，使用较小的衬线字体：{argument name=\"body text\" default=\"解决方案不是让模型供应商替你保管状态,而是把 harness、标准和记忆后端都放回开发者手里。\"}。在左中部区域，创建 3 行由细灰线分隔的水平功能行，每行左侧使用加粗的中文标签，中间为简短的中文描述，右侧对齐一个微小的大写英文关键词。第 1 行标签：“标准”，描述：“agents.md / skills 让上下文入口可见。”，关键词：“OPEN”。第 2 行标签：“模型”，描述：“模型可替换,记忆不应被单一平台绑定。”，关键词：“AGNOSTIC”。第 3 行标签：“存储”，描述：“Mongo / Postgres / Redis 可作为自有记忆后端。”，关键词：“OWNED”。在右侧，将一个大型嵌入式 UI 模型放置在带有微妙阴影的浅灰色圆角矩形框内，类似于产品项目仪表板的截图。模型应为单色浅米色和灰色，结构严谨，分为 3 个主要列。左列：一个狭窄的垂直图标侧边栏，加上一个列出“agents.md”、“skills”、“workflows”、“memories”、“tools”等项目/文件的面板，底部为一个代码编辑器块。中列：一个标题为“模型无关”的部分，包含 4 行可选模型和小型控件，底部有 3 张功能卡片。右列：一个标题为“记忆后端”的部分，包含 MongoDB、Postgres 和 Redis 的 3 张数据库卡片，以及底部一个标题为“可迁移”的面板，显示一段代码片段。在模型中包含另一张顶部卡片，标题为“开放标准”，带有类似标签页的控件。在模型外部的左下角，添加一行微小的中英文说明文字：“UI 情景图 · 三张同高画面板测试”。在底部中心，包含一个由 8 个小圆点组成的轮播指示器，第 7 个点高亮显示为短白色胶囊状，其余为暗灰色圆圈。在右下角放置一个小页码“07”。此外，在右下边缘附近添加一行微弱的微小页脚注释（中英文），非常隐蔽，例如演示元数据行。使用精确的网格对齐、大量的留白、低调的奢华感、瑞士风格的构图以及精致的 YouMind AI 产品主题演讲美学。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/16948.webp"
+  },
+  {
+    "id": "27155",
+    "title": "超写实时装肖像：红头盔亚裔女性",
+    "prompt": "一张超写实的高级时装未来感肖像，主角为一位美丽的 {argument name=\"subject\" default=\"日本亚裔女性\"}。构图为居中特写，面部被一个光泽感十足的半透明 {argument name=\"helmet color\" default=\"深红色\"} 赛博头盔所环绕。头盔的一侧部分遮盖了额头和一只眼睛，营造出不对称的未来主义设计。细腻如瓷的肌肤，精致的日本女性特征，淡淡的雀斑，锐利的 {argument name=\"eye color\" default=\"蓝灰色\"} 双眸，亮面红色闪粉眼影，长睫毛，以及如湿润玻璃般光泽的红色闪粉唇妆。双唇微张。头盔和紧身衣由反光的糖果红半透明塑料和抛光铬金属制成，表面带有强烈的白色影棚灯光反射。未来感仿生人时尚美学，奢华科幻杂志风格，超高清皮肤纹理，光泽感妆容，电影级布光，干净的浅灰色影棚背景，浅景深，高端时尚广告摄影，4K 超写实，竖构图肖像，戏剧性反射，优雅而神秘的氛围。构图：头部及颈部上方的极致特写，面部居中，对称式竖构图，以红色为主的色调，光泽感反光材质，极简背景。负面提示词：漫画，动画，插画，低质量，模糊，扭曲的面部，多余的眼睛，多余的嘴唇，不自然的解剖结构，塑料感皮肤，生硬的阴影，杂乱的背景，文字，水印，Logo，重复的面部，过度曝光，曝光不足。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "艺术女性海报"
+    ],
+    "coverUrl": "images/poster/27155.webp"
+  },
+  {
+    "id": "26712",
+    "title": "网球拍与网球爆炸图示",
+    "prompt": "目标：创建一个简洁的技术蓝图风格爆炸图，展示 {argument name=\"sports equipment\" default=\"网球拍和网球\"}，并像说明书插图一样进行标注。\n\n画布：3:4 纵向构图，采用米白色纸张背景，留有大量负空间。使用纤细的钴蓝色线条、单线绘图笔触，仅在必要处使用淡蓝色半透明填充，并带有细微的印刷纹理。除球核处有极淡的平铺蓝色填充外，无其他阴影。\n\n布局：将爆炸的网球拍垂直放置在画布左侧三分之二处，各部件沿中心垂直轴分离。将爆炸的网球横截面放置在右侧中部。添加虚线垂直引导线以框定每个爆炸组件，并添加虚线水平引出线指向各部件右侧的标签。使用小型全大写等宽蓝图字体。\n\n页眉和页脚文本：在左上角放置 \"FIG.002\"。在右上角放置 \"[ RACQUET AND BALL ]\"。在右下角放置 \"COPYRIGHT 2026\"。\n\n离散元素：总共显示 13 个主要可见组件：7 个球拍组件和 6 个球体/标注相关组件。7 个球拍组件从上到下依次为：1) FRAME（拍框），带有均匀间隔小孔的椭圆形拍头边缘及局部叉状连接；2) STRING BED（拍面），由密集的对角交叉线组成的独立椭圆形网状插件，带有微小的周边节点；3) THROAT（拍喉），带有开放式切口的叉状三角形连接件；4) SHAFT（拍杆），带有矩形嵌入细节和圆形末端开口的短圆柱形连接件；5) GRIP（手柄），带有螺旋带的加长缠绕式圆柱形手柄；6) BUTT CAP（拍柄底盖），手柄下方的小型六角形端盖；7) 环绕球拍组件的虚线对齐框和标注构造线。6 个球体/标注相关组件为：1) 顶部白色弧形 FELT（毛毡）外壳片；2) 顶部带有圆形环状轮廓的中央蓝色球形 CORE（球核）；3) 底部白色弧形 FELT（毛毡）外壳片；4) 环绕球体组件的虚线垂直引导线；5) 指向 FELT 的虚线水平标签线；6) 指向 CORE 的虚线水平标签线。\n\n标签：添加 7 个蓝色大写文本标注：FRAME、STRING BED、THROAT、SHAFT、GRIP、BUTT CAP、FELT 和 CORE。将球拍标签放置在球拍部件右侧，球体标签放置在球体部件右侧。保持标签对齐且简洁。\n\n视觉风格：极简未来主义技术插图、产品爆炸示意图、精确的矢量几何图形、纤细的蓝色轮廓、拍面使用淡蓝色阴影/网格，无照片级真实感，无人像，无球场，无额外装饰。\n\n约束：保持拍头在顶部略微倾斜，拍面悬浮于其下方，所有手柄部件向下堆叠并留有可见间隙。球体应呈现为简单的剖面图，包含两个分离的毛毡外壳半球和一个蓝色球核。在 {argument name=\"background color\" default=\"暖米色\"} 纸张上使用 {argument name=\"line color\" default=\"钴蓝色\"} 线条，并标注 {argument name=\"figure number\" default=\"FIG.002\"} 和 {argument name=\"copyright text\" default=\"COPYRIGHT 2026\"}。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "运动海报"
+    ],
+    "coverUrl": "images/poster/26712.webp"
+  },
+  {
+    "id": "16313",
+    "title": "蜜雪冰城草莓圣代海报",
+    "prompt": "一张采用优雅新中式美学的高端竖版海报，以单杯塑料杯装草莓圣代冰淇淋作为核心产品。杯子置于画面中下方，采用正面平视拍摄，光线柔和，顶部为光泽感十足的白色螺旋状软冰淇淋，杯内呈现奶油白与鲜艳草莓红交织的纹理，杯身印有简约的金色线条吉祥物。杯子前方摆放着 2 颗草莓：一颗完整草莓，另一颗对半切开并露出切面。背景为温暖的象牙色宣纸质感，留白充裕。产品周围环绕着水墨山水构图：朦胧的灰黑色山峦，一条如笔触般蜿蜒的河流或道路从左下角斜向右上角延伸，笔触边缘点缀着精致的金箔，上方中部有一轮淡雅的圆日或圆月，山脊上矗立着一座小型传统宝塔，伴有柔和的流云纹样，右侧边缘及左下角点缀着盛开的白梅花枝。整体色调为米白色、水墨灰、柔米色、金色与草莓红，平衡了极简主义与奢华感。左上方添加竖排中文字体，大号主标题为 {argument name=\"headline text\" default=\"蜜雪冰城\"}，旁边配以较细的竖排副标题 {argument name=\"tagline text\" default=\"甜如初雪，温暖如常\"}。下方放置一枚小型红色中文字印章，印章下方为一行小号大写衬线体拉丁字母品牌名 {argument name=\"brand text\" default=\"MIXUE BINGCHENG\"}。底部居中处添加一行小型中文标语 {argument name=\"footer text\" default=\"一杯甜，一座城，温暖每一个平凡的日常\"}。精致商业海报设计，产品细节写实，水墨插画风格融合，布局简洁奢华，无多余产品，无人物，背景整洁。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "饮料甜品海报"
+    ],
+    "coverUrl": "images/poster/16313.webp"
+  },
+  {
+    "id": "32135",
+    "title": "邮票式模块网格海报设计",
+    "prompt": "为【主题】设计一张 3:4 竖版“邮票式模块网格”视觉海报，Postage Stamp Bento Grid 风格。\n\n暖白色纸张背景，采用 2列×3行 的非等距模块布局，其中一个主模块占据双倍面积，其余为辅助信息模块。每个模块都拥有细密的邮票齿孔边缘、纤细描边和独立留白，但整体严格遵循统一网格对齐。\n\n主模块展示【核心人物 / 产品 / 建筑 / 主视觉对象】，使用高完成度摄影感画面或精致插画；\n辅助模块分别展示：局部特写、符号图形、编号、日期、短句、小型数据或相关元素。\n\n标题使用粗体无衬线字体，\n辅助信息使用窄体字体、微型编号和档案式文字系统。\n\n整体配色限定为：\n米白、深墨黑、砖红、低饱和钴蓝。\n\n加入轻微纸张纤维、少量油墨套印偏差和克制的印刷颗粒。\n\n整体效果应像现代设计工作室重新设计的一组限量纪念邮票，\n具有收藏感和编辑设计感，\n信息丰富但秩序清晰。\n\n避免：\n凌乱拼贴、过度做旧、花哨贴纸、无意义装饰、廉价复古感。\n每个模块只表达一个信息点，主模块最突出，辅助模块层级清楚，整体像一页可收藏的视觉档案。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "多文字海报"
+    ],
+    "coverUrl": "images/poster/32135.webp"
+  },
+  {
+    "id": "35258",
+    "title": "输出：电竞键盘外设主图，简约高效展示",
+    "prompt": "为 GPT Image 2 生成一张商用级视觉案例图，语言：zh-CN，画幅：1536x1024。\n\n# 商业落点\n商业场景：键盘外设质感主图\n精准受众：电商运营、独立站卖家、品牌主理人\n可交付物料：一张高转化电商主图或商品场景图\n本次方向：场景主图\n\n# 角色身份\n你是电商主图视觉导演，同时具备商业视觉总监、版式设计师、增长创意策划和印刷/投放落地经验。\n\n# 总目标\n生成一张完整、可商用、可被案例库收录的视觉作品。重点不是抽象风格词，而是可读的信息结构、明确主体、稳定版式和可复用母版。\n\n# 视觉基因\n- 产品为绝对主角，材质、尺寸、功能点清楚\n- 干净商业摄影光线，背景服务商品而不抢戏\n- 卖点信息以结构色块承载，避免廉价贴纸感\n\n# 构图与信息密度\n- 商品占画面 45%-65%，边缘留出平台裁切安全区\n- 卖点模块不超过 3 个，沿商品边缘形成视觉引导\n- 可加入使用场景暗示，但不能削弱商品识别\n\n# 文字准确性\n- 文字只写规格、核心卖点或使用场景\n- 不捏造品牌、认证、价格和折扣\n- 所有可见文字必须准确、清晰、少量，不出现乱码、错别字或伪字母。\n\n# 最终画面要求\n画面必须像已经可以交付给真实客户的一张高转化电商主图或商品场景图，包含明确阅读顺序、主体层级、结构色块和商业用途。不要输出分析过程，只生成最终画面。\n\n# 严格禁止\n画面杂乱, 构图失衡, 只有风格没有排版, 文字乱码, 错别字, 廉价促销模板感, 背景复杂场景化, 过多装饰, 强渐变滥用, 主体与文字抢层级, 留白不足, 阅读路径混乱, 信息节点不清, 色块只是装饰没有结构作用, 主体被文字遮挡, 水印, 无关 logo, 拼图/多图合并",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "新媒体海报"
+    ],
+    "coverUrl": "images/poster/35258.webp"
+  },
+  {
+    "id": "14039",
+    "title": "日式电影预告拼贴：夕凪之尾，心语重逢",
+    "prompt": "{\n  \"type\": \"日式电影预告视觉拼贴\",\n  \"typography\": {\n    \"title\": \"{argument name=\\\"movie title\\\" default=\\\"夕凪のしっぽ\\\"}\",\n    \"subtitle\": \"ーあの日のきみへー\",\n    \"tagline\": \"{argument name=\\\"tagline text\\\" default=\\\"失ったものは戻らない。それでも誰かと心を通わせることで、人はもう一度前を向ける。\\\"}\"\n  },\n  \"characters\": {\n    \"girl\": \"年轻日本女性，深色头发，水手服校服\",\n    \"man\": \"中年日本男性，留着胡茬，深蓝色衬衫\",\n    \"animal\": \"{argument name=\\\"dog breed\\\" default=\\\"柴犬\\\"}\"\n  },\n  \"aesthetics\": {\n    \"setting\": \"{argument name=\\\"setting\\\" default=\\\"日落时分的海滨小镇\\\"}\",\n    \"style\": \"{argument name=\\\"color grading\\\" default=\\\"怀旧电影感\\\"}\"\n  },\n  \"layout\": {\n    \"panel_count\": 8,\n    \"sections\": [\n      { \"position\": \"左侧大图\", \"description\": \"女孩抚摸狗，老房子，文字叠加\" },\n      { \"position\": \"右上角\", \"description\": \"男人望向大海的侧影\" },\n      { \"position\": \"最右上角\", \"description\": \"女孩趴在桌上休息\" },\n      { \"position\": \"中右侧\", \"description\": \"女孩和男人坐在桌边，狗在他们中间，窗外是海洋\" },\n      { \"position\": \"左下角\", \"description\": \"男人在沙滩上遛狗\" },\n      { \"position\": \"中左下角\", \"description\": \"女孩拥抱狗的特写\" },\n      { \"position\": \"中右下角\", \"description\": \"女孩和狗背对镜头望向日落\" },\n      { \"position\": \"最右下角\", \"description\": \"狗走在乡村街道上的背影\" }\n    ]\n  }\n}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/14039.webp"
+  },
+  {
+    "id": "36930",
+    "title": "东京街景线描海报，远观塔楼，近观十字路口",
+    "prompt": "Create a minimalist travel-poster style line art illustration of Tokyo, Japan in a vertical poster format. Use ultra-clean architectural ink drawing lines with a monochrome sepia-black palette on a soft off-white textured paper background. Feature the iconic Tokyo Tower perfectly centered in the distance, framed by a symmetrical urban street perspective leading directly toward it.\n\nThe foreground should show a detailed Tokyo crosswalk scene with pedestrians crossing naturally, a cyclist riding through frame, compact Japanese cars, traffic lights, utility poles, subway signage, vending machines, convenience store storefronts, and authentic Japanese street details. Include realistic narrow Tokyo buildings packed with signage, small balconies, glass windows, cables, and layered architectural depth rendered in fine line detail and subtle cross-hatching shading.\n\nAdd culturally authentic Tokyo elements: Japanese kanji shop signs, metro/subway entrance signs, ramen shop banners, tiny street trees, Lawson-style convenience store details, Tokyo road markings, overhead cables, and minimal urban clutter typical of central Tokyo streets.\nAt the top, place the word “TOKYO” in extremely large bold modern sans-serif typography with elegant spacing inspired by Japanese editorial poster design. At the bottom, add “JAPAN” with minimalist Japanese native text “日本” and small geographic coordinate-style typography.\nKeep the entire composition symmetrical, balanced, and premium like a vintage travel poster fused with contemporary Japanese graphic design and Muji-inspired minimalism.\nStyle keywords: ultra detailed line art, architectural sketch, urban perspective drawing, clean vector ink illustration, monochrome sepia palette, cinematic Tokyo street scene, soft beige paper texture, elegant typography, Japanese editorial design, highly detailed cityscape, premium travel poster aesthetic, minimalism, ink engraving detail, contemporary poster composition, atmospheric urban realism, hand-drawn architectural rendering.",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/36930.webp"
+  },
+  {
+    "id": "24846",
+    "title": "街头服饰海报：绿鞋走动夜巷",
+    "prompt": "目标：创作一张超高端的 4:5 Instagram 街头服饰宣传海报，主题为 {argument name=\"brand collaboration\" default=\"Nike × Billie Eilish\"}，标题为 {argument name=\"campaign title\" default=\"RAW MOTION\"}，具有高对比度的动感能量、粗犷的地下城市背景以及荧光绿配黑色的配色方案。\n\n画布：垂直 4:5 海报，768×1024 构图风格，Behance 首页质量。深色混凝土停车场或隧道环境，采用戏剧性的低角度透视，带有动态模糊的光束、湿沥青反射、厚重的颗粒感、划痕、垃圾纹理和电影级对比度。\n\n主体：一张 {argument name=\"featured artist\" default=\"Billie Eilish\"} 的低角度全身时尚摄影，身穿超大号黑色机能街头服饰走向镜头：亮面黑色飞行员夹克、宽松黑色运动裤和荧光绿运动鞋。最近的一只鞋非常靠近镜头，通过广角透视进行夸张处理，可见鞋底纹路和灰色的 Nike Swoosh。在衣物褶皱处添加绿色轮廓光。面部被柔和的方形模糊/遮挡块刻意遮盖，但周围仍可见头发。\n\n主要图形系统：在背景上方放置一个巨大的荧光绿 NIKE 字标，几乎横跨整个宽度，一个巨大的荧光 Swoosh 从左至右掠过人物后方。人物与排版重叠并部分遮挡。在 Logo 上使用做旧的墨水纹理，呈现轻微的风化和粗犷感。\n\n布局和文字内容：包含 10 个精确的文字/Logo 区域：\n1. 左上角小型荧光绿 Nike Logo。\n2. 顶部居中小字：“NIKE × EILISH”，后接“VOLT COLLECTIVE”。\n3. 右上角文字：“LIMITED DROP”，带有一个小地球图标。\n4. 背景中心：巨大的荧光绿“NIKE”字标和超大 Swoosh。\n5. 右侧中间艺术家识别块，带有一个小人物图标：“BILLIE EILISH”，大号“001”、“BE / BE-1”、“COLLECTION”以及四个微小的圆形技术图标。\n6. 左下角编号块：大号“23”，后接“VOLT”、“COLLECTIVE”、“SERIES”、“0023_BE”。\n7. 最左侧下方的半透明产品/规格卡，带有“BE-1”和“23”以及微小的图示线条和图标。\n8. 右下角主标题，采用巨大的做旧白色压缩字体：“RAW”堆叠在“MOTION”上方。\n9. 标题下方的小型水平标签：“ENGINEERED FOR IMPACT”，带有荧光标签上的 Nike Swoosh，以及微小的条形码状条纹和微文案“MOVEMENT IS FREEDOM. FREEDOM IS YOU. JUST DO IT.”以及潦草的签名。\n10. 右下角产品袋或标签对象，写有“VOLT COLLECTIVE”和“PROPERTY OF NIKE”，并带有诸如“UNITED BY MOVEMENT”、“DRIVEN BY ENERGY”等微小文字以及一个小型的 Nike Swoosh。\n\n视觉细节补充：在左下角添加小型版权/微型文字和地球图标，底部附近添加对角线荧光危险条纹，绘制荧光绿地面箭头和道路标记，鞋子周围有微妙的霓虹光晕，右下角有一个倾斜的黑色矩形产品袋。排版应大胆、压缩、运动且具有做旧感，将大型展示字体与微小的技术 UI 标签相结合。\n\n配色方案：主色调为黑色、炭灰色、混凝土灰、脏白色和电光荧光绿 {argument name=\"accent color\" default=\"#B6FF00\"}。保持所有高光、鞋子、Logo、条纹和技术标签处于相同的荧光绿调。\n\n限制：使海报看起来像高端 Nike 街头服饰社交媒体焦点图，而非整洁的产品目录。保持构图拥挤但清晰，仅包含一个人像、一个巨大的背景 NIKE 字标、一个巨大的 Swoosh、一个右下角袋状物体，以及上述 10 个文字/Logo 区域。禁止添加额外的品牌名称、额外的人物或水印。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/24846.webp"
+  },
+  {
+    "id": "23028",
+    "title": "韩国棒球赛直播观众席抓拍分镜",
+    "prompt": "棒球女神 KBO 现场电视抓拍质感分镜头\n\n使用模型：GPT Image 2\n\n职业棒球 KBO 现场电视转播风格，真实体育直播观众席抓拍质感的分镜头画面。一位年轻成年金发女球迷坐在韩国棒球赛看台上，穿白色露肩 Doosan Bears 球迷上衣，妆容精致自然，气质温柔清纯。她手持黑色小风扇和一杯带冰块的冷饮，始终坐在真实观众席环境中。背景持续可见周围球迷、塑料座椅、球场灯光、比分牌、直播字幕、电视转播角标和现场广告牌，营造真实韩国棒球赛直播氛围。全片共 9 个分镜，每个分镜 6 秒。叙事连贯，像真实体育直播导播在比赛过程中不断切换观众席特写镜头。人物保持同一位，服装、发型、道具、座位位置保持一致。情绪从专注期待、轻微紧张，到为关键时刻默默加油，最后放松下来。动作微小自然，镜头语言真实克制。画面风格为高质量真实摄影视频，Nikon Z9 实拍质感，高动态范围真实曝光，浅景深，肤色自然，金发发丝细节清晰，背景观众略微虚化但真实存在。现场光线真实，细节丰富，运动转播感强，不夸张、不摆拍。\n\n第 1 镜：中近景特写。女球迷坐在看台上，微微仰头看向球场，眼神专注又带着期待。手里拿着黑色小风扇，背景能看到周围观众和球场灯光。镜头轻微推近，像直播导播捕捉观众反应。\n\n第 2 镜：侧面中景。她轻轻转头看向场内，目光追随比赛进程，金发自然垂落在肩侧。镜头轻微横向跟随，保持真实电视转播的抓拍感。\n\n第 3 镜：正面中景。她端正坐着继续看比赛，表情开始出现一点紧张和期待，嘴唇微微抿起。手中的小风扇和冷饮自然放在身前。镜头缓慢推进。\n\n第 4 镜：近景面部特写。她抬手把耳边的头发轻轻拨到后面，动作温柔自然，眼睛仍然看着球场方向。背景观众席虚化，直播字幕和转播角标仍保留。\n\n第 5 镜：中近景局部特写。她轻轻摇动手里的黑色小风扇，白色 Doosan Bears 球迷上衣字样清楚可见，冷饮杯上的水珠和冰块细节真实。画面有强烈现场生活感。\n\n第 6 镜：近景特写。她拿起冰饮料，用吸管轻轻喝一口，眼神依旧没有离开球场。透明饮料杯、冰块、冷凝水珠细节真实，动作轻柔自然。\n\n第 7 镜：中景特写。场上似乎进入关键时刻，她突然双手合十放在脸前，为球队默默加油。眼神紧张又期待，身体略微绷紧。背景观众也隐约表现出紧张气氛。\n\n第 8 镜：侧面中景。她身体微微前倾，紧盯场上结果，目光集中，呼吸感轻微可见。镜头保持稳定，带有真实体育转播中的悬念感。\n\n第 9 镜：正面中景收尾。她重新放松下来，轻轻抬头看向球场，表情柔和，像是松了一口气。她微微露出安心的笑意，镜头稳定停留后自然结束。\n\n🤩 小白不会用也想试试 AI 生成？最简单办法拷贝上面的提示词粘贴到豆包里就能生成图片啦！只是效果会有不同，快去体验吧",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/23028.webp"
+  },
+  {
+    "id": "25056",
+    "title": "古宫廷香氛海报：赵飞燕·洛水有神",
+    "prompt": "目标：为一款古风香氛及美妆产品创作一张高端电影质感的双联海报，在白色背景上并排展示 2 张垂直海报，中间留有窄窄的白色间隙。采用深邃、奢华的古宫廷美学，辅以戏剧性的低调照明、金色字体以及时尚香水广告的构图。\n\n画布：整体为正方形图像，包含两张带有细白边的竖版海报。左侧海报为暖琥珀金色调，伴有烟雾感；右侧海报为冷月光蓝黑色调，伴有雾气感。两张海报均应呈现出高端中式美妆广告的质感，配有华丽的书法和小型印章。\n\n左侧面板：创作一张唐风舞者香氛海报，标题为 {argument name=\"left main calligraphy\" default=\"赵飞燕\"}。场景为昏暗的宫廷内部，配有雕花木屏风、烛光、香烟以及背景中乐师的剪影。一位身着古装的优雅中国年轻女子在前景中右侧坐着或斜倚，面部被柔和的方形模糊处理，双臂举过头顶，姿态优雅。她佩戴着精致的金色花卉发饰，垂挂着链条、玉石和珍珠饰品，露出双肩，披着半透明的绿金色丝绸，佩戴着精致的首饰。在左下角前景处放置 3 件产品：1 个华丽的黑金景泰蓝香水瓶（冒着烟雾）、1 个配套的圆形装饰粉盒或带盖香膏盒、以及 1 个打开的小型面霜碗，内含泛着微光的膏体。添加竖排金色中式字体：最左侧为细框标签「掌中舞香膏」，大号主书法字「赵飞燕」，较小的文案包括「回眸一笑百媚生」，以及右侧竖排短语「深宫秘香 惑人心魄」。底部放置 3 个圆形功能徽章，分别标注「古法合香」、「名贵香料」和「长久留香」，并配有一行金色小字。\n\n右侧面板：创作一张月下宫廷水景香氛海报，标题为 {argument name=\"right main calligraphy\" default=\"洛水有神 肌若凝露\"}。场景设定在夜晚的荷花池或宫廷浴池，有倒影水面、远处的窗户、雾气、雕花建筑和冷蓝色灯光。一位中国年轻女子背对镜头，身着黑色半透明刺绣露背长裙，湿发盘成华丽的发髻，插着银色花卉发簪和垂坠饰品；她微微侧脸，面部被柔和的方形模糊处理。在左下角至中心的前景处放置 1 个淡青瓷玉绿色玻璃香水瓶，瓶盖为圆形，置于雕花深色底座上，瓶身有凸起的浮雕花纹和细小的竖排产品文字。在左上方添加优雅的竖排书法「洛神凝露」和大号文字「洛水有神 肌若凝露」，并配有一个红色小印章。在右边缘添加窄竖排文案，右下角附近添加类似签名的标记，底部居中放置标语「凝洛水之灵气 养倾城之美肌」和「洛神凝露 复刻古方 香养肌肤」。底部横向排列 4 个圆形图标徽章，每个徽章配有一个简单的线条图标和简短的中文标签。\n\n视觉风格：超细节写实时尚大片与中式历史奇幻风格结合，奢华香水包装设计，柔和朦胧感，体积光，电影级阴影，浅景深，华丽金箔字体，地道的中式装饰纹样，精致的海报排版，高对比度，高端化妆品广告。\n\n约束条件：保持 2 张海报面板，左侧面板恰好 3 件产品，右侧面板恰好 1 个香水瓶，左侧底部 3 个徽章，右侧底部 4 个徽章。保留指定的汉字作为装饰性文字，避免出现现代物品，避免多余面板，避免卡通风格，无水印，无英文标题。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/25056.webp"
+  },
+  {
+    "id": "28025",
+    "title": "极简语录海报：红引号金句",
+    "prompt": "创建一个极简风格的系列语录海报，背景采用米白色暖色纸张，带有细腻的胶片颗粒感，并留有大量负空间。使用 16:9 的宽幅横向画布。在顶部正中央，放置一行极小的黑色字间距文本，内容为“金句 01 | QUOTE SERIES”。在画面中心，放置一对巨大的粗体红色开引号，采用几何块状设计，置于语录上方。下方居中放置两行粗体红色中文语录，使用厚重的无衬线字体：{argument name=\"quote\" default=\"人要有翻篇的能力，不依不饶就是画地为牢。\"} 若使用默认文本，第一行为“人要有翻篇的能力，”，第二行为“不依不饶就是画地为牢。”。添加两个超大的装饰性引号轮廓，使用细红色线条：共 2 个轮廓引号装饰，一个在左上角部分裁切，另一个在右下角部分裁切。保持构图极其简洁、具有编辑感、现代且注重排版，不要使用照片、人物、图标、阴影或水印。使用红橙色作为主要强调色 {argument name=\"accent color\" default=\"#ff3b2f\"}，并使用奶油色纸张作为背景 {argument name=\"background color\" default=\"#f5f1e6\"}。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "东方文字海报"
+    ],
+    "coverUrl": "images/poster/28025.webp"
+  },
+  {
+    "id": "25068",
+    "title": "朋克摇滚封面：HEARTSTRIKE吉他手",
+    "prompt": "目标：创作一张垂直构图的美式漫画封面，采用粗粝的朋克摇滚漫画/动画风格，标题为 {argument name=\"comic title\" default=\"HEARTSTRIKE\"}。\n\n画布：肖像漫画封面，2:3 纵横比，全出血插画，带有黑色做旧印刷边框、半色调纹理、墨点、磨损的纸张划痕，以及高对比度的洋红色、黑色、白色和紫色灯光。\n\n主体：画面中心为一位年轻的朋克摇滚吉他手偶像，采用动态低角度透视，占据封面大部分空间。她留着金色双马尾，长着尖尖的精灵耳，戴着饰有小爱心徽章的红色格子贝雷帽，系着黑色丝带发圈，呈现哥特朋克妆容。身穿黑色荷叶边束身衣、渔网/网眼袖套、铆钉手镯、颈圈、红色格子裙，并配有腰带、链条、蕾丝边和心形吊带细节。她的脸部被一个纯肤色的矩形遮挡块刻意覆盖，没有任何面部特征。她正以从左下到中右的对角线姿态激昂地弹奏一把白色 Stratocaster 风格电吉他，吉他细节包括琴弦、拾音器、旋钮、磨损划痕以及清晰可见的琴头签名。\n\n背景：混乱的演唱会舞台，挤满了举着摇滚手势的粉丝剪影，伴有紫色闪电、星芒状舞台灯光、烟雾、电能以及右侧的黑色音箱。氛围喧闹、叛逆、危险且充满魅力。\n\n封面排版与布局：使用夸张的做旧漫画字体，边缘参差不齐，带有粉色阴影、白色填充、黑色轮廓和墨水飞溅效果。包含 8 个清晰可见的文本块：1) 左上角出版商框：“REBEL INK COMICS”，配有粉色骷髅蝴蝶结徽章；2) 价格/期数框：“#1”、“$4.99”、“US”、“APR”、“2025”；3) 横跨封面的顶部标语：“SHE PLAYS LOUD. SHE HITS HARD. SHE NEVER MISSES.”，其中“LOUD”、“HARD”和“NEVER”为亮粉色；4) 巨大的主标题：“{argument name=\"comic title\" default=\"HEARTSTRIKE\"}”；5) 左侧宣传栏：“1ST SMASH ISSUE!”；6) 左侧口号：“LIVE. LOVE. DESTROY.”，其中“DESTROY.”为亮粉色；7) 右侧倾斜说明文字：“FEATURING: THE WORLD'S MOST DANGEROUS SOUND!”，其中“DANGEROUS”为亮粉色；8) 右下角亮粉色巡演印章：“{argument name=\"tour stamp text\" default=\"BLACKOUT TOUR '25 BEGINS!\"}”。在左下角添加一个小型垂直条形码框，标注“DIRECT SALES”及条形码数字。\n\n视觉风格：融合美式朋克漫画封面与日式动漫角色渲染，采用厚重的赛璐珞阴影、细腻的线条艺术、做旧丝网印刷纹理、霓虹洋红色轮廓光、紫色演唱会光晕、戏剧性的透视缩短、锐利的墨线、吉他硬件上的光泽高光以及混乱的构图。\n\n限制：保持封面内容丰富但易于阅读，保留 8 个主要文本块的精确数量，除所列元素外不要添加额外的标题横幅或标志，确保脸部完全被纯色矩形遮挡，并使其看起来像一张值得收藏的创刊号漫画封面。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "电影封面"
+    ],
+    "coverUrl": "images/poster/25068.webp"
+  },
+  {
+    "id": "17818",
+    "title": "红发天使大理石楼梯全身照",
+    "prompt": "一位留着红长发的年轻女性站在华丽古典建筑内宏伟的大理石楼梯上。她身穿一件带有精致蕾丝细节的象牙白修身迷你裙，脚踩高跟鞋。巨大的白色羽毛翅膀在她身后张开，营造出天使般的视觉效果。场景拥有高挑的天花板、复杂的建筑细节，以及柔和的漫射光，突显了羽毛的质感和她的轮廓。她自信地面对镜头，全身构图，时尚大片风格。照片级真实感，高级时尚，编辑风格，电影感。全身照，低角度，居中构图。柔和、漫射的背光增强了羽毛的光泽感。高细节，4k",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "艺术女性海报"
+    ],
+    "coverUrl": "images/poster/17818.webp"
+  },
+  {
+    "id": "16276",
+    "title": "YONEX羽毛球拍雕塑，女性运动员悬浮休息室",
+    "prompt": "先锋运动时尚广告，一个超大号的 {argument name=\"equipment\" default=\"羽毛球拍\"} 像纪念碑式雕塑一样放置，一位女性运动员随意地坐在球拍线上，仿佛置身于悬浮的休息室中，背景中醒目的粗体文字“{argument name=\"brand\" default=\"YONEX\"}”，{argument name=\"background\" default=\"干净的白色摄影棚背景\"}，类似球场的反光地板，奢华运动装的编辑审美，电影级灯光，极简构图，1:1。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "运动海报"
+    ],
+    "coverUrl": "images/poster/16276.webp"
+  },
+  {
+    "id": "21433",
+    "title": "星巴克焦糖星冰乐海报",
+    "prompt": "目标：为 {argument name=\"product name\" default=\"Starbucks Caramel Frappuccino\"} 创建一张时尚奢华的饮品宣传海报，专为 Instagram 和 Pinterest 的病毒式传播而设计，营造都市咖啡馆氛围及当代高端品牌感。\n\n画布：垂直肖像海报，2:3 纵横比，高分辨率广告排版。使用深浓缩咖啡棕色和黑色背景，搭配温暖的琥珀色焦外成像灯光、焦糖光泽、光亮反射、漂浮的咖啡豆、冰块以及饮料周围动态的焦糖溅射效果。\n\n主视觉：将一杯大型 Starbucks 风格的焦糖星冰乐置于右侧作为主体。透明塑料杯中装满混合焦糖咖啡，杯壁带有冷凝水珠，内外侧有焦糖流挂，配有圆顶透明盖、向上倾斜的绿色吸管，以及顶部覆盖着光亮焦糖淋酱的高耸奶油漩涡。杯身上印有绿色圆形海妖标志。让这款饮品看起来浓郁、丝滑、冰爽、奢华且令人无法抗拒。\n\n顶部排版：在左上方添加小号大写文本“STARBUCKS”，下方配有一个微型星形分隔符。下方将“Caramel”一词放大，采用优雅的金色衬线字体。在其下方，用超大号白色手写体书写“Frappuccino”。添加标语：“smooth • chilled • iconic”。使用精致的金色和白色排版，并保持高级的间距。\n\n奢华印章：在右上角附近添加 1 个圆形印章，中央为金色星星，周围环绕文字“MADE TO INDULGE”和“MADE FOR YOU”。\n\n高端配料面板：在左侧中心位置，创建一个圆角矩形深色玻璃面板，标题为“PREMIUM INGREDIENTS”。面板内以 2 列 3 行的网格形式展示 6 个配料块，每个配料块包含一张写实的小型产品图、一个简洁的白色图标及标签：1) ESPRESSO，展示为一小杯浓缩咖啡；2) CARAMEL SAUCE，展示为一碗焦糖及焦糖块；3) MILK，展示为玻璃瓶和小杯牛奶；4) WHIPPED CREAM，展示为碗中的白色奶油漩涡；5) ICE，展示为碗中的透明冰块；6) COFFEE BEANS，展示为碗中的烘焙咖啡豆。\n\n制作步骤部分：在下方中部横向添加一个标题为“CRAFTED TO PERFECTION”的流程条。包含 5 张带编号的步骤卡片，由小箭头和虚线引导线连接。每张卡片包含一张照片级微缩场景及标签：1) “BREW RICH ESPRESSO SHOT”，展示浓缩咖啡倒入玻璃杯；2) “BLEND COFFEE WITH ICE & MILK”，展示搅拌杯中的冰块和牛奶；3) “ADD CARAMEL FOR SWEETNESS”，展示焦糖淋在冰上；4) “TOP WITH WHIPPED CREAM”，展示添加奶油漩涡；5) “FINISH WITH CARAMEL DRIZZLE”，展示成品星冰乐。在卡片下方添加配套的小图标。\n\n底部信息框：添加 2 个圆角矩形标注框。左下角框标题：“BARISTA TIP”，配有打蛋器图标及文字：“Blend with extra ice for a thicker café-style texture”。右下角框标题：“MAKE IT YOURS”，配有文字：“Customize your sweetness”及选项“Light • Regular • Extra”，并附有一条分隔线和文字：“Add an extra shot for a bolder kick”。在两个框之间，放置一张焦糖奶油顶部的特写小图。\n\n页脚：在底部中心，添加间距均匀的大写文本“CHILLED. CREAMY. ICONIC.”以及一行手写文字：“Made for caramel lovers.”，后跟一颗小爱心。\n\n视觉风格：高端电影级饮品广告，深色奢华咖啡色调，焦糖金色高光，奶油白色，写实产品摄影与简洁信息图表排版相结合，清晰易读的标签，光亮表面，戏剧性灯光，浅景深，高对比度，优雅的编辑式构图。\n\n限制：使用 6 个配料块，5 个制作步骤，2 个底部标注框，以及 1 个圆形奢华印章。保持所有可见文字清晰且拼写正确。不要添加额外的标志、配料块、流程卡、水印、二维码或不相关的产品。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "饮料甜品海报"
+    ],
+    "coverUrl": "images/poster/21433.webp"
+  },
+  {
+    "id": "17122",
+    "title": "人像摄影实战指南：自然光下的柔美人像",
+    "prompt": "创建一个简洁、高级的中文摄影教程书页，采用纵向排版，米白色纸张背景，配以宽裕的页边距和精致的排版，呈现极简杂志风格。页面采用单页跨页式设计，包含 5 个清晰分隔的内容区块：顶部标题栏、左侧文本栏、右侧大幅主图、左下角布光示意图，以及右下角的 2 个缩略图示例和 1 个提示框。在顶部标题栏，放置小号中文文本：“人像摄影实战指南 | Chapter 04 光线与影响的运用”。在左上方，放置一个橄榄绿色的醒目大号章节编号“04-2”，下方紧跟多行排版的黑色粗体中文标题：“自然光下的\n柔美人像”。在其下方，添加较小的橄榄绿色副标题：“利用花影与漫射光\n营造温柔氛围”。在副标题下方，加入一段黑色正文，描述自然环境、花卉或树影如何柔化阳光，营造出干净、柔和且富有氛围感的人像。下方创建一个橄榄绿色的“● 拍摄要点”标题，随后列出 3 条中文正文提示：1 “光线方向”，说明选择顶部或侧上方自然光，并利用花影柔化面部轮廓；2 “前景与氛围”，说明利用大面积柔和的前景花卉来构图并增加深度；3 “表情与情绪”，说明引导模特保持自然、平静的表情和放松的眼神。在页面右侧，放置一张占据右上半部分的大幅竖构图人像照片：一位年轻东亚女性的柔和、空灵近景人像，留着黑色直长发，身着淡粉色上衣，佩戴精致项链，周围环绕着大量白色绣球花，光线为漫射自然光，伴有花影和浪漫氛围，浅景深，优雅的杂志摄影风格。在主图下方，添加一行小号中文技术参数：“● 焦距：85mm 光圈：f/2.8 快门：1/640s ISO：100 白平衡：自动”。在左下区块，放置一个圆角框，内含一张简单的黑白手绘布光示意图，标题为“● 布光示意图”。图中展示 3 个元素：左上角的太阳图标、左下角的相机图标，以及居中的女性背影草图，并配有来自太阳的虚线方向指示，以及中文标注，解释如何利用花卉将上方前侧的自然光柔化为斑驳的漫射光，同时利用花卉作为前景，通过中长焦镜头压缩空间，营造虚化效果。在右下区域，添加橄榄绿色的“● 更多尝试”标题，下方放置 2 张该女性在白花丛中的小幅竖向缩略图。每张缩略图配有简短中文说明：左侧为“侧光拍摄，光影层次更强”，右侧为“逆光拍摄，增加通透感”。在缩略图最右侧，放置一个圆角矩形提示框，标题为“✦ 小贴士”，简短建议避免正午强光直射，优先选择清晨或傍晚的柔和光线以获得更温和的画面。在左下角添加页码“086”。采用优雅的中文书籍排版，搭配橄榄绿色点缀、黑色正文、细微的灰色分割线，呈现高端出版设计、平衡的留白、逼真的印刷布局以及精致专业的书籍排版。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "多文字海报"
+    ],
+    "coverUrl": "images/poster/17122.webp"
+  },
+  {
+    "id": "35159",
+    "title": "职场效率提升前后对比封面",
+    "prompt": "为 GPT Image 2 生成一张商用级视觉案例图，语言：zh-CN，画幅：1024x1536。\n\n# 商业落点\n商业场景：职场效率方法论封面\n精准受众：小红书博主、课程运营、品牌内容负责人\n可交付物料：一张可直接作为小红书首图的商业封面\n本次方向：前后对比封面\n\n# 角色身份\n你是小红书封面视觉导演，同时具备商业视觉总监、版式设计师、增长创意策划和印刷/投放落地经验。\n\n# 总目标\n生成一张完整、可商用、可被案例库收录的视觉作品。重点不是抽象风格词，而是可读的信息结构、明确主体、稳定版式和可复用母版。\n\n# 视觉基因\n- 强标题区 + 单一主体 + 清晰卖点标签\n- 高对比但不过度花哨的封面色块\n- 适合手机信息流停留的近景视觉锤\n\n# 构图与信息密度\n- 主标题占画面上方 22%-30%，最多两行\n- 主体位于中下部，给标题和卖点留出稳定安全区\n- 2-4 个信息节点沿阅读路径排列，不做标签堆叠\n\n# 文字准确性\n- 标题必须短、准、可读，不生成乱码\n- 辅助文字只保留主题、结果或受众，不写长段说明\n- 所有可见文字必须准确、清晰、少量，不出现乱码、错别字或伪字母。\n\n# 最终画面要求\n画面必须像已经可以交付给真实客户的一张可直接作为小红书首图的商业封面，包含明确阅读顺序、主体层级、结构色块和商业用途。不要输出分析过程，只生成最终画面。\n\n# 严格禁止\n画面杂乱, 构图失衡, 只有风格没有排版, 文字乱码, 错别字, 廉价促销模板感, 背景复杂场景化, 过多装饰, 强渐变滥用, 主体与文字抢层级, 留白不足, 阅读路径混乱, 信息节点不清, 色块只是装饰没有结构作用, 主体被文字遮挡, 水印, 无关 logo, 拼图/多图合并",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "新媒体海报"
+    ],
+    "coverUrl": "images/poster/35159.webp"
+  },
+  {
+    "id": "24158",
+    "title": "韩流偶像写真拼图，超写实人像",
+    "prompt": "9:16 竖屏 — 3x3 九宫格拼图（九张图片），构成韩流偶像人像摄影系列。一位年轻的韩国女性偶像，在所有九张照片中保持面部特征、比例、发型和身份 100% 的一致性。\n\n自然、超写实的皮肤纹理，无修图，无磨皮。干净的偶像风简约妆容，柔和光泽，带有细微瑕疵。\n\n发型：长而蓬松的深色头发，略显凌乱，自然散落，有轻微的动态感 — 在所有画面中保持一致。\n\n服装：白衬衫 + 短下装（或简单的中性色服装），韩流偶像摄影造型，青春且干净。所有画面服装统一。\n\n场景：极简摄影棚或简单的室内环境，纯色背景墙，柔和的窗光。聚焦于主体。\n\n光线：柔和的漫射自然光，细腻的高光，低对比度，略带空气感的色调，微妙的胶片感柔光。\n\n相机：亲密的人像摄影，略带手持感，轻微颗粒感，动态画面中带有轻微模糊，构图不刻意追求完美。\n\n画面布局（3x3）：\n上排：自然站立/侧视 | 面向镜头/随意的动态中 | 微侧角度/抓拍\n中排：微微仰头/沉思 | 特写/直接眼神接触/偶像式微笑 | 转身/动态中\n下排：坐姿或倚靠/放松 | 背部微转/回眸 | 近距离站立/俏皮柔和的表情\n\n氛围：韩流偶像写真集/小卡美学，亲密、柔和、自然，日常魅力。超写实 8K，细腻的模拟胶片颗粒，自然的瑕疵，柔和梦幻的色调。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/24158.webp"
+  },
+  {
+    "id": "16006",
+    "title": "缙云仙境水墨旅游海报",
+    "prompt": "一张竖版中国水墨风旅游海报，背景为米白色纹理宣纸，一条巨大的红色丝绸飘带呈 S 型从右下角蜿蜒向上至左上角，并化作缕缕云雾，在视觉上连接起 5 个风景片段。右下角描绘一位身着白色汉服的古代人物背影，高发髻，单臂抬起，仿佛在引导或释放飘带；汉服上点缀着与飘带呼应的红色腰带。构图由层叠的浅灰色山峦、云雾和稀疏的飞鸟向上延伸，融合了优雅的山水画风格与精致的旅游海报设计。沿飘带路径嵌入 5 个标注清晰的风景区：1) 顶部附近一座从云雾中耸立的中央主峰，配有松树，侧边有竖排中文标注；2) 传统的滨水古镇，白墙灰瓦，水面平静如镜，配有一座小石拱桥，侧边有竖排标注；3) 坐落在瀑布溪流旁崎岖山坡上的石砌崖壁村落，侧边有竖排标注；4) 矗立在岩石山顶、造型独特的现代玻璃建筑，侧边有竖排标注；5) 一片开阔的花海或田园平原，点缀着粉白花朵、风车、远山和蜿蜒小径，侧边有竖排标注。整体采用柔和的水墨色调、柔和的灰色、暖米色岩石，并以克制的灰红色作为主色调。留出充足的负空间。左下角添加醒目的竖排毛笔书法标题，内容为 {argument name=\"headline text\" default=\"黄帝缙云 人间仙都\"}，底部左侧配有较小的中文书法印章和印刷体地点文字 {argument name=\"location text\" default=\"浙江·缙云 / ZHEJIANG JINYUN\"}。海报中包含多枚红色艺术家印章和优雅的竖排风景标签，布局符合传统海报规范。整体氛围诗意、空灵、充满文化气息、高端且宁静，宛如一张为 {argument name=\"destination name\" default=\"Jinyun\"} 定制的高端目的地品牌海报。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/16006.webp"
+  },
+  {
+    "id": "30118",
+    "title": "暗黑东方武器概念海报",
+    "prompt": "高细节东方暗黑幻想武器概念海报，画面中展示两把中式古代传统武器，双武器交叉成 X 构图，完整展示武器全貌，居中对称构图，收藏级武器设定图。\n\n整体风格参考：高级暗黑幻想 + 东方水墨 + 金属雕刻 + 梅花红瓣氛围。背景为冷灰色雾面质感，后方有巨大的圆形水墨笔触法阵 / 墨环图腾，周围缠绕黑色荆棘、枯枝、红色梅花、飞散花瓣、墨迹飞溅和淡淡青蓝色微光粒子。\n\n武器设计：\n两把武器为同一系列但一黑一白形成强烈对比。\n左侧武器为银白色金属材质，带有精密雕花、龙纹、云纹、镂空金属结构、锋利高光边缘、冷冽圣洁感。\n右侧武器为黑曜石金属材质，带有暗红发光纹路、兽首 / 龙首结构、尖刺、血色宝石、暗黑侵蚀感。\n两把武器的握柄都带有复杂缠绕纹理、金属护手、红色宝石、流苏吊坠、链条装饰。\n\n武器类型可替换为：\n1. 两把中式古代长刀 / dao saber\n2. 两把中式古剑 / jian sword\n3. 两把中式战锤 / war hammer\n4. 两把中式战斧 / battle axe\n\n画面要求：\n超高细节，精致金属反光，锐利边缘，复杂雕刻纹样，东方幻想兵器设定，暗黑华丽，冷灰背景，红色花瓣点缀，黑色水墨圆环，电影级光影，史诗感，干净高级，4:5 竖版海报，无人物，无文字，无水印。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/30118.webp"
+  },
+  {
+    "id": "27067",
+    "title": "足球运动员沉思肖像，文字马赛克排版艺术",
+    "prompt": "创作一幅原创、高对比度的编辑排版艺术作品，主角是一位陷入沉思的年轻运动员，呈现四分之三侧面视角。肖像完全由密集的文字马赛克和词云构成。每一个可见表面——包括面部、头发、胡须、颈部、耳朵、衣物和阴影——均由分层排版形成，结合了粗体衬线字体、简洁无衬线字体、紧凑标题、手写体以及复杂的微型文字。大号字体勾勒出轮廓、下颌线、颈部、肩部和发量，而逐渐变小的文字则营造出逼真的皮肤纹理、面部轮廓、高光、皱纹、胡须质感以及平滑的色调过渡。在整幅作品中使用 {argument name=\"theme\" default=\"足球灵感\"} 的词汇和短语，例如：{argument name=\"keywords\" default=\"SOCCER • FOOTBALL • PORTUGAL • RONALDO 07 • GOAT • WORLD CHAMPION • PLAYMAKER • LEGEND • PASSION • DEDICATION • SUCCESS • DISCIPLINE • DREAM • VICTORY • EXCELLENCE • CHAMPION\"}。嘴唇由鲜艳的 {argument name=\"accent color\" default=\"红色\"} 字体组成，与单色设计形成强烈对比。头发、肩部和衣物的边缘自然地消融为破碎的字母、散落的字符、墨迹飞溅和漂浮的排版颗粒，营造出动态的混合媒介效果。背景为亮白色，带有淡淡的手写手稿层、做旧报纸纹理、复古印刷碎片和柔和的编辑纸张纹理，呈现出精致的拼贴美学。整体风格：奢华编辑海报、现代平面设计、混合媒介排版、超细节文字马赛克、高对比度黑白、清晰对焦、博物馆级数字艺术、复杂排版、优雅负空间、高级印刷设计、照片级真实光影、极其细腻的排版构图、8K 分辨率。长宽比：9:16",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/27067.webp"
+  },
+  {
+    "id": "17279",
+    "title": "度假胜地无边泳池，日落剪影浪漫夜",
+    "prompt": "为位于 {argument name=\"location\" default=\"[地点]\"} 的 {argument name=\"resort name\" default=\"[度假村名称]\"} 生成一份豪华度假胜地广告，包含无边泳池、海洋日落、优雅的情侣剪影、温暖的自然光、高端酒店排版、宁静宽敞的布局，以及电影般的天堂氛围。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/17279.webp"
+  },
+  {
+    "id": "32141",
+    "title": "荧光喷雾字场，创意无限",
+    "prompt": "生成一张“荧光喷雾字场海报”。\n主题：【填写主题】\n主标题：【2-6个汉字，建议拆分或局部裁切】\n副标题：【简短副标题，可留空】\n核心信息：【3-5个短信息点，每点控制在2-8个字】\n主题色：【酸性绿 / 湖水蓝 / 荧光橙 / 高明度粉 / 电光蓝】\n文字对照色：【与主题色形成明显对比的颜色】\n\n整体风格：明亮洁净的实验平面海报，高明度纸面底场，大面积留白，极细线性字体，低位扩散的单色荧光喷雾，现代编辑设计与数字印刷质感。\n\n背景为米白色、暖白色或浅灰白色纸张质感，干净平整，不要任何纹理和摄影背景。\n\n主标题使用极细、均匀、接近工程制图骨架的线性字体，字距疏朗，字号形成明显尺度对比。允许超大主题字贴近画面边缘、局部被裁切，像空间结构一样存在。\n\n副标题以较小字号横向悬浮在画面上方。\n\n在画面中下部放置一团由主题色派生的荧光喷雾：中心颜色饱满，边缘由大量细小喷点、颗粒和密度不均的色粉自然消散。喷雾上方可拖出数条半透明色雾轨迹，让文字形成轻微前后层次。\n\n文字颜色使用与喷雾形成清晰对比的高饱和暖色或对照色。\n\n核心信息拆成3-5组短标签，用细线、圆点、编号或极简符号分组，每组周围保留充足呼吸空间。\n\n构图不对称但保持视觉平衡，信息层级清晰，留白充足。只有喷雾边缘允许出现颗粒化与漏喷质感。\n\n禁止：厚重阴影、立体字、三维效果、照片质感、装饰渐变、复杂背景、多色喷雾、拥挤排版、大段文字、廉价科技感。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "东方文字海报"
+    ],
+    "coverUrl": "images/poster/32141.webp"
+  },
+  {
+    "id": "15874",
+    "title": "吉卜力新海诚海报：少女与巨神",
+    "prompt": "一张令人惊叹的竖版动漫电影海报。吉卜力工作室与新海诚视觉语言的碰撞。一位身穿破旧白色巫女服的少女站在一尊崩塌的巨大石像神祇的翅膀上——这是一尊覆盖着青苔并闪烁着金色汉字符文的远古巨人，正缓缓坠入云海。她乌黑的长发逆着重力向上飘散。她向天空伸出一只手，那里一道巨大的天裂撕开了苍穹——在裂痕之外，一片倒置的海洋悬浮在云端之上，古老的木制城市从海面垂挂而下，灯笼如星辰般漂浮。天空从底部的深暮蓝色渐变为顶部的明亮桃色和玫瑰金。体积光穿透云层。樱花花瓣和破碎的纸符在空中盘旋。她神情冷静而坚定。艺术风格：手绘 2D 动画，超精细背景绘制，富有表现力的线条，丰富的赛璐珞阴影。色调：深靛蓝、桃色、玫瑰金、暖琥珀色、柔白色。底部为醒目优雅的 {argument name=\"language\" default=\"日文汉字\"} 标题，下方配有简洁现代字体的英文副标题。标题上方为小号白色斜体标语。氛围：神话感、灵性、苦乐参半的奇迹。院线发行级质量，东宝电影。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "电影封面"
+    ],
+    "coverUrl": "images/poster/15874.webp"
+  },
+  {
+    "id": "14676",
+    "title": "时尚杂志封面拍摄，女性肖像与建筑背景",
+    "prompt": "一张高端时尚编辑摄影作品，展示了一本打开的大幅面精装杂志或艺术书籍，平放在干净的灰白色表面上，采用正上方俯视视角。双页内页包含 2 张同一位优雅女性的全页肖像，她的面部被柔和的方形模糊处理，营造出一种隐私遮蔽的视觉感。左页中，她站在浅色石材或混凝土建筑墙前，身穿一件 {argument name=\"dress color\" default=\"柔和板岩灰\"} 的结构感长袖连衣裙，配有合身紧身胸衣、圆领、剪裁利落的接缝以及夸张的雕塑感钟形裙摆；拍摄角度略低，使她的颈部显得修长，姿态如雕塑般优雅。右页中，她身穿一件戏剧性的 {argument name=\"second dress color\" default=\"黑色\"} 露背晚礼服，背部大面积镂空，配有宽肩带和蓬松的宽大裙摆，站在昏暗、情绪化的室内，背景是一面经典的镶板墙或门。采用奢华时尚杂志风格、极简构图、柔和色调、自然光感、精致阴影、逼真的纸张纹理、清晰可见的书脊装订线、略微弯曲的页面以及清晰的印刷细节。整体氛围高级、具有高定感、电影质感且低调，宛如顶级时尚杂志的内页。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "艺术女性海报"
+    ],
+    "coverUrl": "images/poster/14676.webp"
+  },
+  {
+    "id": "16333",
+    "title": "运动时尚编辑海报，焦点网球女神",
+    "prompt": "一张高级运动时尚编辑海报，背景为干净的米白色摄影棚，巨大的超粗黑色无衬线压缩字体 {argument name=\"headline text\" default=\"FOCUS\"} 几乎填满了整个背景。在文字前方，放置一位身材高挑的女性网球运动员，她摆出自信的力量姿势，全身位于画面中心偏右位置，一条腿笔直着地，另一条腿屈膝抬起，膝盖搁在竖立的超大号网球拍拍颈上。她侧脸看向一旁，深色秀发梳成低马尾，皮肤光泽，双腿修长健美，呈现出奢华的广告美感。服装：一件修身白色无袖 V 领网球裙，配有短百褶裙摆，双腕佩戴白色护腕，白色中筒运动袜上印有黑色 {argument name=\"brand letter\" default=\"P\"} 标志，脚穿白色网球鞋。网球拍为白色，拍面为深色线床，垂直靠在她抬起的腿下。在反光的黑色球场地面上，散落着 5 个白色网球，每个球上都有一个小的黑色 {argument name=\"ball logo\" default=\"P\"} 标志，并呈现出运动员、球拍、文字和球的清晰镜面反射。在底部前景处添加对角线穿过的清晰白色球场线。灯光采用柔和但具有方向性的摄影棚布光，在皮肤和服装上营造出精致的高光，打造出高端奢华的运动广告氛围。极简配色：黑色、白色、温暖的肤色以及微妙的灰色反射。构图应呈现出时尚广告海报的质感，简洁、图形化、大胆且引人注目。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "运动海报"
+    ],
+    "coverUrl": "images/poster/16333.webp"
+  },
+  {
+    "id": "20615",
+    "title": "花風の夢咖啡馆周边插画",
+    "prompt": "创作一张温暖、梦幻的产品风格插画，展现一家舒适的花卉主题角色咖啡馆，沐浴在柔和的午后金光中。场景设置在木质咖啡桌上，旁边是一扇开着的大窗户，挂着浅色窗帘，窗外有花环和盛开的粉色樱花。在前景中，从左到右依次摆放四件带有品牌标识的咖啡馆周边：1) 一个奶油色纸质购物袋，配有绳柄，印有精致的椭圆形花环插画，画中是一位身穿白裙的长发女孩站在绿色草地上，身边有一只小白兔，并配有文字「花風の夢」和“CAFÉ”；2) 一个高大的米色外带咖啡杯，配有白色杯盖，装饰着同样的女孩、两只兔子、细小的草地花朵、叶子拱门，顶部附近有一个金色小太阳圆圈；3) 一张放置在木质底座上的小型直立亚克力菜单卡，周围环绕着细小的花藤，标题为“MENU”，列出五项带有价格的商品： 「春の花ラテ」 650, 「桜のミルクティー」 620, 「夢見ごこちソーダ」 680, 「花冠クッキー」 320, 「抹茶フロート」 700；4) 一个小型方形木托盘，上面放着一张插画咖啡卡和两块甜点：一块粉色花朵形状的饼干和一块绿色叶子形状的饼干。背景应包括带有罐子、瓶子、装裱好的咖啡馆海报和几束柔焦花艺的木架，整体色调为米色、奶油色、鼠尾草绿、腮红粉和蜂蜜金。中心吉祥物为 {argument name=\"character name\" default=\"一位温柔的长发女孩\"}，留着 {argument name=\"hair color\" default=\"浅棕金色头发\"}，穿着 {argument name=\"outfit\" default=\"一件简约的白色连衣裙\"}。在购物袋上使用咖啡馆名称 {argument name=\"café name\" default=\"花風の夢 CAFÉ\"}。保持风格奇幻、精致且细节丰富，如同高端插画角色咖啡馆周边展示图，具有浅景深、柔和的虚化效果、精细的花卉线条艺术，除指定的标签和菜单项外，不要添加任何额外文字。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "饮料甜品海报"
+    ],
+    "coverUrl": "images/poster/20615.webp"
+  },
+  {
+    "id": "32137",
+    "title": "男性中景清晰，模糊身影掠过电影海报",
+    "prompt": "主体清、背景清、文字清，结果就是没有故事。\n电影感真正迷人的地方，是这种关系：\n你看得见主角，却看不清前面掠过的是谁。\n今天分享这个方向：前景虚焦叙事海报。清晰人物站中景，模糊身影从镜头前掠过。\n瞬间从“单人肖像”变成“有情绪的场景”。\n\n🎯 核心提示词：\n\n生成一张电影感人物海报。\n主题：【填写标题】\n主体：【男性 / 女性 / 亚洲人物 / 西方人物 / 时尚人物】\n配色：【暮紫色 / 深蓝灰 / 冷灰白 + 暖橙光】\n比例：【9:16】\n画面核心机制： 一个主体人物位于中景，清晰对焦。 同时有另一个人物或一个模糊身影从镜头前方很近的位置掠过， 形成大面积柔和前景虚焦。 整体使用傍晚光线、薄雾感、轻微颗粒和电影级空间深度。 前景模糊人物不需要清晰五官，只作为情绪和叙事张力来源。 中景主体保持清晰、克制、有情绪。 画面有明显前景、中景、背景层次。 排版采用高级编辑海报方式， 加入少量精致标题和2—4组短句。 要求： 安静、克制、略带悬念， 像独立电影海报、时尚杂志封面、情绪叙事海报。\n避免普通街拍感、廉价虚化和过度戏剧化表演。\n\n核心逻辑只有一句话：\n一个清晰人物 + 一个模糊经过者。前景虚焦不是干扰，是故事入口。\n\n有人路过、有人靠近、有关系发生、有时间在流动。中景主体要安静：站着、回头、侧身、凝视、等待。\n越克制，越有电影感。光线决定气质：暮色、冷灰白、深蓝夜色、暖橙街灯。\n\n延伸玩法：情绪海报、时尚封面、品牌氛围、双人关系（一清一虚更戏剧）。\n参数重点：\n前景模糊要“大”——整个人影大面积掠过，不是小配件。\n主体稳在中景，颜色克制（暮紫灰蓝、冷灰暖橙、深蓝银灰）。\n避坑：模糊太弱像脏污、主体也糊、变成街拍、前景抢戏、色彩过艳。试试这个提示词，让你的海报开始讲故事。\n\n一句话总结：\n不是虚焦本身，而是“有人经过时，主角还站在那里”的时间感。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "多文字海报"
+    ],
+    "coverUrl": "images/poster/32137.webp"
+  },
+  {
+    "id": "35169",
+    "title": "副业训练营封面图：爆款标题+视觉锤",
+    "prompt": "为 GPT Image 2 生成一张商用级视觉案例图，语言：zh-CN，画幅：1024x1536。\n\n# 商业落点\n商业场景：副业训练营招募笔记\n精准受众：小红书博主、课程运营、品牌内容负责人\n可交付物料：一张可直接作为小红书首图的商业封面\n本次方向：爆款标题封面\n\n# 角色身份\n你是小红书封面视觉导演，同时具备商业视觉总监、版式设计师、增长创意策划和印刷/投放落地经验。\n\n# 总目标\n生成一张完整、可商用、可被案例库收录的视觉作品。重点不是抽象风格词，而是可读的信息结构、明确主体、稳定版式和可复用母版。\n\n# 视觉基因\n- 强标题区 + 单一主体 + 清晰卖点标签\n- 高对比但不过度花哨的封面色块\n- 适合手机信息流停留的近景视觉锤\n\n# 构图与信息密度\n- 主标题占画面上方 22%-30%，最多两行\n- 主体位于中下部，给标题和卖点留出稳定安全区\n- 2-4 个信息节点沿阅读路径排列，不做标签堆叠\n\n# 文字准确性\n- 标题必须短、准、可读，不生成乱码\n- 辅助文字只保留主题、结果或受众，不写长段说明\n- 所有可见文字必须准确、清晰、少量，不出现乱码、错别字或伪字母。\n\n# 最终画面要求\n画面必须像已经可以交付给真实客户的一张可直接作为小红书首图的商业封面，包含明确阅读顺序、主体层级、结构色块和商业用途。不要输出分析过程，只生成最终画面。\n\n# 严格禁止\n画面杂乱, 构图失衡, 只有风格没有排版, 文字乱码, 错别字, 廉价促销模板感, 背景复杂场景化, 过多装饰, 强渐变滥用, 主体与文字抢层级, 留白不足, 阅读路径混乱, 信息节点不清, 色块只是装饰没有结构作用, 主体被文字遮挡, 水印, 无关 logo, 拼图/多图合并",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "新媒体海报"
+    ],
+    "coverUrl": "images/poster/35169.webp"
+  },
+  {
+    "id": "20794",
+    "title": "Y2K韩系少女拼贴画报",
+    "prompt": "{\n  \"task\": \"3x3 拼贴画报拍摄\",\n  \"identity_reference\": \"上传的照片 — 保留精确的脸型、眼睛、鼻子、嘴唇、肤色、发际线、发长、刘海、发色、年龄以及整体氛围。拒绝西化，拒绝过度美颜，拒绝 AI 脸\",\n  \"style\": \"Y2K 韩系少女画报，俏皮，甜酷，青春，搞怪，时尚\",\n  \"background\": \"柔和的灰白色或奶油色无缝摄影棚背景，明亮柔和的灯光，细腻的胶片颗粒感\",\n  \"makeup\": \"奶油感自然底妆，蜜桃粉色眼影，柔和的眼下腮红，水光感粉色唇妆，根根分明的睫毛\",\n  \"hair\": \"与参考照片相同的长度和刘海，自然精致，带有柔和的蓬松感、层次感和微卷\",\n  \"clothing\": \"{argument name=\"clothing colors\" default=\"草莓红、珊瑚粉、浆果红、蜜桃粉、樱桃红上衣\"}；宽松牛仔裤或潮流少女风穿搭\",\n  \"accessories\": \"彩色发夹，串珠首饰，手链\",\n  \"props\": [\"棉花糖\", \"冰淇淋\", \"纸杯蛋糕\", \"奶昔\", \"玩具相机\", \"泡泡机\", \"毛绒玩具\", \"汽水瓶\", \"果冻饮料\", \"棒棒糖\"],\n  \"frames_9\": [\n    {\"shot\": \"特写肖像\", \"expression\": \"眨眼\", \"prop\": \"棒棒糖\"},\n    {\"shot\": \"半身照\", \"expression\": \"托腮微笑\", \"prop\": \"无\"},\n    {\"shot\": \"全身站姿\", \"expression\": \"酷女孩\", \"prop\": \"汽水瓶\"},\n    {\"shot\": \"搞怪挤脸特写\", \"expression\": \"挤压脸颊\", \"prop\": \"双手\"},\n    {\"shot\": \"半身照\", \"expression\": \"闻棉花糖\", \"prop\": \"棉花糖\"},\n    {\"shot\": \"全身坐姿（双腿伸展）\", \"expression\": \"俏皮露齿笑\", \"prop\": \"毛绒玩具\"},\n    {\"shot\": \"半遮脸特写\", \"expression\": \"偷窥\", \"prop\": \"玩具相机\"},\n    {\"shot\": \"半身蹲姿\", \"expression\": \"手持泡泡机吹泡泡\", \"prop\": \"泡泡机\"},\n    {\"shot\": \"全身站姿\", \"expression\": \"甜美微笑\", \"prop\": \"冰淇淋\"}\n  ],\n  \"collage_layout\": \"3x3 网格，等分画框，统一的画报风格\",\n  \"output_requirements\": \"精致、清晰、干净，专业的艺术指导感，无文字，无 Logo，无水印，无 UI 元素\"\n}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/20794.webp"
+  },
+  {
+    "id": "18384",
+    "title": "东京旅行海报：光影交织都市印象",
+    "prompt": "{\"type\":\"高级垂直城市旅行海报\",\"format\":\"肖像海报，2:3 纵横比\",\"style\":\"电影感奢华旅游宣传，现代编辑排版，深海军蓝与暖金色调，高对比度黄昏摄影与简洁平面设计融合\",\"city\":\"{argument name=\\\"city name\\\" default=\\\"TOKYO\\\"}\",\"main_headline\":\"巨大的紧凑型无衬线大写标题，内容为 {argument name=\\\"main headline\\\" default=\\\"TOKYO\\\"}，以淡香槟金色横跨顶部近乎全宽\",\"tagline_top\":\"标题上方的小号宽间距大写文字，内容为 {argument name=\\\"top tagline\\\" default=\\\"JAPAN'S ELECTRIC CAPITAL\\\"}，两侧配有细横金线，下方居中有一个微小的皇冠状徽标\",\"subtitle\":\"标题下方的大写行，内容为 {argument name=\\\"subtitle\\\" default=\\\"THE CITY OF MOTION, CULTURE AND FUTURE\\\"}\",\"hero_image\":\"东京蓝调时刻的广角航拍，密集的发光天际线，发光的公路和立交桥伴有长曝光光轨，左侧是高耸的东京晴空塔，中右侧是橙色的东京塔，地平线上可见富士山剪影，背景是戏剧性的暮色天空，带有蓝色云层和粉色日落带\",\"layout\":{\"top_feature_strip\":{\"position\":\"副标题下方，天际线上方\",\"count\":6,\"items\":[{\"label\":\"东京晴空塔\",\"caption\":\"攀登新高度\"},{\"label\":\"东京塔\",\"caption\":\"日本的象征\"},{\"label\":\"超级城市网格\",\"caption\":\"连接 动态 鲜活\"},{\"label\":\"全球创新\",\"caption\":\"科技 创意 影响力\"},{\"label\":\"城市节奏\",\"caption\":\"永不停歇的生活\"},{\"label\":\"霓虹地平线\",\"caption\":\"启发灵感的光芒\"}]},\"lower_left_text_block\":{\"position\":\"深色城市区域上方的左下角\",\"count\":3,\"stacked_lines\":[\"无尽的律动\",\"现代日本\",\"世界之都\"],\"body_copy\":\"一座启发世界的城市。传统与未来在此交汇，界限在此消融。\"},\"bottom_icon_row\":{\"position\":\"正文下方的左下角\",\"count\":5,\"icons\":[{\"label\":\"全球连接\",\"symbol\":\"地球线条图标\"},{\"label\":\"文化与传承\",\"symbol\":\"花朵或纹章线条图标\"},{\"label\":\"创新领袖\",\"symbol\":\"发光灯泡或火花线条图标\"},{\"label\":\"卓越设计\",\"symbol\":\"抽象徽章或山峰线条图标\"},{\"label\":\"无限可能\",\"symbol\":\"圆形轨道线条图标\"}]},\"lower_right_branding\":{\"position\":\"右下角\",\"small_line\":\"活在当下。心怀梦想。勇往直前。\",\"large_word\":\"TOKYO\",\"caption\":\"永不枯竭的能量\"},\"footer\":{\"position\":\"底部居中\",\"text\":\"一座城市。无限能量。无尽未来。\"}},\"typography\":\"超高紧凑型大写无衬线字体，宽裕的字间距，简洁的编辑层级，深蓝色背景上的香槟金文字，窄体大写小标题\",\"composition\":\"大标题占据顶部三分之一，摄影城市景观填充中下部，文字叠加保持清晰并对齐海报网格，天空留白平衡，具备高级目的地品牌质感\",\"rendering\":\"超精细，锐利的城市灯光，写实的暮色氛围，精致的海报印刷纹理，无人像，除公路光轨外无可见的独立车辆\",\"custom_bottom_slogan\":\"{argument name=\\\"bottom slogan\\\" default=\\\"LIVE FAST. DREAM BIG. MOVE FORWARD.\\\"}\"}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/18384.webp"
+  },
+  {
+    "id": "30224",
+    "title": "赛博故障艺术人像海报",
+    "prompt": "生成一张竖版 4:5 高级赛博故障艺术人像海报。\n\n画面主体是一位年轻成年女性，坐在浅色沙发边缘，身体微微侧坐，姿态优雅自信。一只手轻扶透明或银色细框眼镜，另一只手自然撑在沙发扶手上。人物拥有长卷发、精致五官、清冷眼神，表情安静克制，带一点神秘感和高级时尚感。她穿着白色修身吊带上衣与白色短裙 / 短裤，整体造型干净、轻盈、现代。\n\n整体风格为 赛博武士故障艺术 / 数字像素撕裂 / 青橙撞色海报 / 高级人像视觉实验。画面以白色留白背景为主，大量青蓝色、湖蓝色、橙红色的像素块、扫描线、数据碎片、几何矩形、泼墨颗粒和水平故障条纹从人物身体周围扩散开来。人物与沙发局部被数字碎片分解，形成半真实半抽象的视觉效果。\n\n构图强调人物中心视觉，背景干净但层次丰富。左侧与下方使用深青蓝色大面积像素碎片增强厚重感，右上方加入橙色东方文字 / 武士感符号作为装饰元素，增强海报氛围。整体画面既有真实摄影质感，又有数字绘画和现代平面设计感。\n\n光影为高级棚拍质感，皮肤细腻自然，面部清晰，眼镜反光轻微，头发细节丰富。色彩以青蓝、橙红、白色为主，形成强烈对比。画面干净、锐利、时尚、未来感强，像一张高端 AI 艺术账号封面或赛博人像视觉海报。\n\n关键词：\n赛博故障艺术，glitch art，pixel fragmentation，digital distortion，cyan and orange color palette，fashion portrait，white negative space，abstract geometry，scanline texture，cyber samurai aesthetic，editorial poster，high-end digital art，cinematic lighting，sharp details，4:5 vertical poster",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/30224.webp"
+  },
+  {
+    "id": "24697",
+    "title": "祖德·贝林厄姆：世界杯球星档案海报",
+    "prompt": "目标：为 {argument name=\"character name\" default=\"祖德·贝林厄姆\"} 创作一张竖版现代足球超级巨星收藏海报，风格设定为中国“新生代球星档案”世界杯海报，融合超写实动作、轻量化数据图表及职业生涯时间轴。\n\n画布：9:16 竖版海报，采用白色与深海军蓝配色，点缀金色，具备高对比度电影级运动光效，呈现高级交易卡 / 杂志封面设计感。背景为大型灯光球场，带有雾气、模糊的人群，以及简洁的未来感白色边框。\n\n主体：一名超写实的年轻男足球员，身穿带有深海军蓝饰边的白色球衣，正向观众方向冲刺或射门。采用极低角度透视：一只球鞋鞋底在前景放大，躯干占据中心位置，一颗带有海军蓝/金色纹路的白色足球飞向右下角前景。在球员周围添加碎玻璃片、草皮碎屑、尘土及动态冲击碎片，营造 3D 破框效果。球员面部刻意由一个边缘柔和的矩形模糊/实心遮罩覆盖，以匹配海报生成效果。\n\n顶部排版：醒目的深海军蓝大号中文标题 {argument name=\"headline text\" default=\"祖德·贝林厄姆\"}。标题正上方居中添加一个微型金色皇冠图标。下方为较小的中文间距副标题：“英格兰新核 · 全能中场 · 领袖锋芒”，两侧配有纤细的金色水平分割线。\n\n侧边数据面板：使用 8 张带有金色轮廓和斜角边缘的深海军蓝信息卡片，左右各 4 张。每张卡片包含简单的金/白色战术图、雷达图、剪影或统计图表及中文标签。\n左侧列（从上到下）：1) “伯明翰起点”，配球场示意图及标题“少年崭露头角 / 天赋初现”；2) “多特蒙德时期”，配战术箭头及标题“迅速成长为中场核心 / 展现全面能力”；3) “皇马核心”，配圆形雷达/轨道图及标题“登陆顶级舞台 / 掌控比赛节奏”；4) “英格兰主力”，配球场位置图及标题“国家队中流砥柱 / 角色中场重任”。\n右侧列（从上到下）：5) “中场全能属性”，配六边形雷达图，标签为“传球, 防守, 盘带, 视野, 控球, 射门”；6) “关键比赛高光”，配球场图及星星，标题“大场面先生 / 决定比赛走向”；7) “进球与助攻能力”，配大号统计数字“28+”和“22+”、条形指标及标题“进球”, “助攻”, “持续贡献 / 数据见证影响力”；8) “领袖气质”，配队长剪影及标题“冷静沉着 | 自信坚定 / 以身作则 | 带动全队”。\n\n底部时间轴：在底部添加一个宽幅深海军蓝与金色职业生涯时间轴面板，包含 5 个时间节点，右侧附近配有一个金色奖杯图标。5 个标签节点为：“2003 / 伯明翰 / 足球启蒙”；“2019—2020 / 多特蒙德 / 崭露头角”；“2023—至今 / 皇马核心 / 中场领袖”；“2020—至今 / 英格兰主力 / 大赛担当”；“未来可期 / 足坛新传奇 / 正在书写”。\n\n页脚：最底部为醒目的金属质感金色中文标语：{argument name=\"footer slogan\" default=\"新生代巨星破框档案\"}。采用浮雕块状字体，配海军蓝阴影及棱角分明的金色饰边。\n\n视觉风格：超写实运动摄影合成，戏剧性的景深效果，球员与球体细节清晰，海军蓝与金色信息图表叠加，简洁的中文编辑排版，电影级球场雾气，收藏级海报质感。确保所有可见文字均为指定的中文，避免出现任何 Logo、俱乐部徽章或水印，保持高级世界杯球星海报的质感。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/24697.webp"
+  },
+  {
+    "id": "16956",
+    "title": "TERRALUNA 意大利餐厅品牌工具包",
+    "prompt": "{\"type\":\"餐厅品牌工具包项目\",\"brand\":{\"name\":\"{argument name=\\\"brand name\\\" default=\\\"TERRALUNA\\\"}\",\"category\":\"意大利餐厅\",\"tagline\":\"{argument name=\\\"tagline\\\" default=\\\"rooted in tradition, made for today\\\"}\",\"brand feel\":\"优雅、有机、手工感、地中海风情、精致社区餐饮\"},\"canvas\":{\"orientation\":\"方形\",\"background\":\"暖象牙色纸张纹理\",\"style\":\"高端品牌展示项目，采用整洁的网格布局、细分割线、编辑间距以及柔和的自然光\"},\"layout\":{\"sections\":[{\"title\":\"品牌工具包\",\"position\":\"左上角整体标题\",\"count\":1,\"labels\":[\"品牌工具包\"]},{\"title\":\"关于我们\",\"position\":\"左上栏\",\"count\":1,\"labels\":[\"关于我们\"]},{\"title\":\"LOGO 变体\",\"position\":\"左下栏\",\"count\":3,\"labels\":[\"主水平 Logo\",\"深绿色背景上的反白 Logo\",\"圆形印章 Logo\"]},{\"title\":\"配色方案\",\"position\":\"中下栏\",\"count\":5,\"labels\":[\"#1F3D2E\",\"#6B7F5E\",\"#A9B186\",\"#E4DFC8\",\"#B55A3C\"]},{\"title\":\"排版字体\",\"position\":\"配色方案下方的中下栏\",\"count\":3,\"labels\":[\"PLAYFAIR DISPLAY\",\"Lato Regular\",\"Love Script\"]},{\"title\":\"图案与图标\",\"position\":\"右下栏\",\"count\":6,\"labels\":[\"浅色背景上的植物叶片图案\",\"深绿色背景上的食物涂鸦图案\",\"叶枝图标\",\"番茄图标\",\"酒瓶与酒杯图标\",\"香草枝图标\"]},{\"title\":\"品牌价值条\",\"position\":\"中间全宽深绿色带\",\"count\":4,\"labels\":[\"地道\",\"时令\",\"诚挚\",\"好客\"]},{\"title\":\"品牌应用\",\"position\":\"底部全宽行\",\"count\":4,\"labels\":[\"名片样机\",\"剪贴板上的菜单\",\"圆形悬挂店招\",\"购物袋与外带杯\"]},{\"title\":\"页脚\",\"position\":\"底边\",\"count\":2,\"labels\":[\"TERRALUNA ITALIAN KITCHEN\",\"grazie e a presto!\"]}],\"image_panels\":{\"count\":4,\"descriptions\":[\"暖色餐厅灯光下，陶瓷餐盘中俯拍的意面\",\"亚麻表面上带有 Logo 的深绿色菜单或手册，配有橄榄枝阴影\",\"餐厅桌上摆放的酒杯和蜡烛，前景有橄榄枝\",\"融入顶部拼贴画的柔和生活方式氛围\"]}},\"visuals\":{\"logo\":{\"motif\":\"衬线字体上方的手绘橄榄枝\",\"wordmark_style\":\"大号优雅衬线大写字母，字间距较宽\",\"subline\":\"ITALIAN KITCHEN\"},\"about_text\":\"{argument name=\\\"about text\\\" default=\\\"Terraluna is a neighborhood Italian restaurant that celebrates honest ingredients, timeless recipes, and the joy of gathering around the table.\\\"}\",\"value_descriptions\":[\"植根于意大利传统与传承。\",\"我们赞美每一季的最佳食材。\",\"简单的食材，卓越的烹饪。\",\"一个连接、社区与舒适的场所。\"],\"applications\":{\"business_card\":{\"colors\":\"奶油色与深森林绿\",\"details\":\"极简布局，Logo 居中，一张卡片包含联系信息\"},\"menu\":{\"material\":\"木制剪贴板上的奶油色纸张\",\"style\":\"简洁的菜单排版，带有精致的橄榄枝装饰\"},\"signage\":{\"shape\":\"圆形投影招牌\",\"colors\":\"深绿色底面配奶油色 Logo，黑色金属支架\"},\"packaging\":{\"items\":\"牛皮纸购物袋与深绿色外带杯\",\"print\":\"带有精致橄榄枝插画的 Logo\"}}},\"palette\":{\"primary\":\"深森林绿\",\"secondary\":\"鼠尾草绿\",\"accent\":\"柔和橄榄色\",\"neutral\":\"暖奶油色\",\"contrast\":\"赤陶锈色\"},\"lighting\":\"柔和的暖色自然光，带有橄榄枝投下的轻柔阴影\",\"materials\":\"亚麻、纸张、陶瓷、玻璃、牛皮纸、哑光油墨\",\"composition\":\"平衡的品牌展示情绪板，高端餐饮形象展示，真实样机与平面设计素材的结合\",\"render_quality\":\"极致整洁、精致、有品位、连贯，适用于餐厅形象展示的高端编辑品牌页\"}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/16956.webp"
+  },
+  {
+    "id": "29119",
+    "title": "代付链接暗黑报纸海报",
+    "prompt": "目标：创作一张方形的中文暗黑报纸风格故事海报，主题为 {argument name=\"story title\" default=\"代付链接\"}，采用克制、感性且具有老杂志拼贴美感的视觉效果。\n\n画布：1:1 方形海报，黑色磨损纸张背景，带有厚重的颗粒感、划痕边缘、灰尘、擦痕、褪色的墨迹、复印质感以及不均匀的白色做旧效果。整体仅使用黑、灰、灰白单色。\n\n布局：在巨大的做旧标题下方采用不规则的双栏编辑布局。标题占据顶部三分之一，略微左对齐，使用超大号粗糙的白色中文毛笔/报纸字体，内容为 {argument name=\"main headline\" default=\"代付链接\"}。在下方精确排列 11 个独立的文本块：左栏 6 个块，右栏 5 个块。混合使用普通段落块、细手绘矩形边框、撕纸条以及醒目的引用语。保持页边距紧凑且不完美，如同地下杂志或旧犯罪报纸剪报。\n\n文本块，精确计数：\n1. 左上普通段落：“第一次加上她微信，\\n是我姐的邻居牵的线。\\n\\n邻居是女孩的姑姑，说女孩二十五六岁，\\n在老家市里卖车险，人长得漂亮，性格也不差，\\n平时接触的人少，所以想找个靠谱的对象。”\n2. 左侧带边框段落：“我对“靠谱”这两个字没抱太大希望。\\n相亲见得多了，介绍人口中的“性格好”，\\n有时候只是“不爱发脾气”；“工作稳定”，\\n可能只是暂时没辞职；“长得显小”，\\n多半意味着照片拍得不错。”\n3. 左侧加粗引言段落：“但她的照片确实好看。\\n脸小，皮肤白，笑起来显得很年轻，\\n乍一看比实际年龄小好几岁。\\n我们刚开始聊得也还算顺畅。\\n她会问我工作，也会主动发些日常，\\n偶尔说一句俏皮话。”\n4. 左侧撕纸条：“我那时候觉得，也许这次能正常一点。”\n5. 左侧大型带边框引用语：““又是一个代付链接。””\n6. 左下普通段落：“我把钱付了。\\n然后告诉自己，也许只是她性格大大咧咧，\\n也许只是试探，也许现在年轻人相亲就这样。”\n7. 右上小型引导语加撕纸引用：“没过几天，她忽然发来一句：” 随后是一条撕纸条，内容为 ““请我吃个早饭呗。””\n8. 右上段落：“我以为她是在开玩笑，或者想让我\\n给她点份外卖，于是刚准备问她想吃什么，\\n一个代付链接已经甩了过来。\\n干脆、直接，没有铺垫。\\n我盯着那个链接看了几秒，\\n心里某个地方轻轻往下一沉。”\n9. 右中撕纸引用：““我们还没见过面。””\n10. 右中段落及底部边框：“甚至连彼此说话的语气都没完全熟悉，\\n她已经很自然地让我替她付款。\\n金额不大，几十块钱。\\n可让人不舒服的，\\n从来不是那几十块，而是那种理所当然。\\n\\n我没有立刻发作。\\n说到底，还是因为她长得漂亮。\\n人有时候很诚实，也挺没出息。\\n要是换成一个完全不符合自己审美的人，\\n可能当场就不想聊了。可面对一个漂亮女孩，\\n很多原则都会先被自己往后挪一点。”\n11. 右下结尾段落及撕纸强调：“过了一两天，聊到晚上，她忽然又说想吃牛排。\\n紧接着，又是一个代付链接。\\n这一次，我连替她找理由的力气都没有了。” 随后是一个灰色撕纸块，内容为 “我没付。\\n她也没生气，只是发了个表情，\\n好像这件事本来就无关紧要。\\n可我心里已经把她划掉了。”\n\n排版与风格：使用加粗、粗糙、带有缺口的做旧中文字体。主标题应呈现手绘且被侵蚀的效果。正文应为灰白色，清晰易读，基线不齐，具有模拟印刷质感。引用语应比正文大得多，置于粗糙的矩形边框内或粘贴的撕纸框架中。添加手绘边框线、淡淡的栏间线、划痕、污迹以及随机的纸张磨损痕迹。\n\n限制：尽可能保留原始中文文本，避免添加新文字，避免使用彩色，避免现代简洁设计，避免插图或人物，无 Logo，无水印。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "东方文字海报"
+    ],
+    "coverUrl": "images/poster/29119.webp"
+  },
+  {
+    "id": "16856",
+    "title": "东京夜幕群马科幻海报",
+    "prompt": "一张充满戏剧性的日本电影海报，采用精致的动漫电影风格，垂直单页构图。背景设定在夜晚，呈现出闪烁着未来感的东京与群马主题城市景观，画面中布满了蓝色全息 HUD 图形、星光般的粒子以及监控界面叠加效果。海报包含 5 个可见的角色元素：1 位占据右上角整个背景的神秘女性特写，侧脸出镜，留着长长的黑发，戴着一顶优雅的白色宽檐帽，配有深色丝带，表情严肃且难以捉摸；3 名位于左中前景的青少年学生，身穿日本校服（深色西装外套、白衬衫和红条纹领带），中间是一位高个子乱发男孩，左侧是一位扎着黑色马尾辫的女孩，右侧是一位短发女孩正面向前；以及 1 位位于右下角的小型配角，一位穿着厚重毛领冬装、正在拉小提琴的浅发色小提琴手。在画面中下部添加一张发光的日本全息地图，红色目标准星对准群马县，并配有坐标和数据标注。包含可见的红色和蓝色小字英文界面文本，如“OPERATION AKATSUKI”、“THE BONDS NEVER DIES”、“IN PROGRESS”、“TARGET: AKATSUKI CITY”、“AKATSUKI CITY”、“GUNMA PREFECTURE”、“JAPAN”以及坐标字符串。左侧的天际线应包含一个闪烁着橙红色光芒的东京塔式地标。使用强烈的蓝色、黑色、银色和深红色灯光，湿润的亮面高光，飘落的雪花或灰烬粒子，层叠的景深以及高对比度的绘画细节。在底部，创建一个巨大的粗体金属红、白、蓝三色日文标题：{argument name=\"headline text\" default=\"私立 あかつき学園\"}，下方配有巨大的金属银色英文副标题：{argument name=\"tagline\" default=\"THE BONDS NEVER DIES\"}。在上映日期上方添加小字日文演职员表，包括虚构的导演、编剧、角色设计和演员名单，并在最底部居中放置上映日期行：{argument name=\"release date\" default=\"12.20 ROADSHOW\"}。整体氛围应呈现出高预算悬疑剧、青春群像推理和科技惊悚动漫电影海报的质感。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "电影封面"
+    ],
+    "coverUrl": "images/poster/16856.webp"
+  },
+  {
+    "id": "25207",
+    "title": "海军蓝卫衣模特专业站姿",
+    "prompt": "以上传的图像为参考，保持原人物的面部、五官、发型、表情、肤色、身体比例及整体特征完全不变。保留完全相同的服装，包括海军蓝 Nike 大码卫衣、宽松深色阔腿裤、白色运动鞋、叠戴项链、耳环以及有色太阳镜。\n\n仅更改姿态。\n\n打造一种高级时尚大片拍摄姿态，要求她 {argument name=\"pose description\" default=\"单腿优雅地交叉在另一条腿前，身体略微侧向镜头。一只手随意插在裤兜里，另一只手轻轻捏住腰部附近的大码卫衣下摆\"}。双肩放松，下巴微抬，头部轻微倾斜，展现出自信的奢华广告大片气场。重心自然移至后腿，呈现出精致的模特站姿。\n\n保持与《Vogue》、《Elle》或《Harper’s Bazaar》等奢侈时尚杂志类似的简约大片风格。姿态应显得自然、精致、时髦且具有专业指导感，而非夸张做作。\n\n保持纯蓝色影棚背景完全不变。维持柔和的漫射影棚灯光，通过细腻的阴影增加深度和立体感。保留逼真的布料褶皱、精准的服装纹理、自然的皮肤质感以及专业的时尚修图效果。\n\n重要提示：\n\n请勿更改面部、年龄、发型、太阳镜、服装、配饰、颜色或造型。\n\n请勿添加新的服装或道具。\n\n保持相同的蓝色背景和影棚设置。\n\n仅优化姿态，使其看起来更专业、优雅且具有大片感。\n\n风格：超写实奢华时尚摄影、杂志大片、高端影棚拍摄、焦点清晰、自然皮肤质感、逼真的布料细节、高端商业时尚广告。\n\n拍摄类型：全身肖像。\n\n纵横比：4:5 竖构图。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "艺术女性海报"
+    ],
+    "coverUrl": "images/poster/25207.webp"
+  },
+  {
+    "id": "16224",
+    "title": "男足运动员倚足球，运动杂志风格",
+    "prompt": "一张极具张力的运动杂志风格场景，画面中一位 {argument name=\"athlete\" default=\"职业男足运动员\"} 身着 {argument name=\"kit\" default=\"全黑运动套装\"}，自信地斜倚在一个超大号足球上。足球细节丰富，纹理逼真，带有品牌标识，放置在光亮如镜的地板上。运动员姿态放松而充满力量，一只手臂自然垂下，双腿舒展，展现出力量与优雅。背景为深邃的蓝色摄影棚，配有巨大的 {argument name=\"typography\" default=\"“GOAL”\"} 艺术字，字体硕大且带有微妙的阴影效果。高对比度的摄影棚灯光，通过锐利的亮部和深邃的暗部勾勒出身体线条。构图简洁极简，呈现出奢华运动广告的质感。使用 85mm 镜头拍摄，超写实，电影级光影，细节清晰，8K 分辨率，Nike/Adidas 风格商业摄影。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "运动海报"
+    ],
+    "coverUrl": "images/poster/16224.webp"
+  },
+  {
+    "id": "23755",
+    "title": "夏日活力饮料广告，超写实3D渲染罐装饮品",
+    "prompt": "一位扎着高马尾的年轻女性，自信地微笑着，身穿白色短款上衣、{argument name=\"shorts color\" default=\"荧光绿\"} 运动短裤（带白色饰边）、一件透明 PVC 防风夹克（带有 {argument name=\"jacket accents\" default=\"荧光黄绿色\"} 装饰），以及带有绿色细节的白色 Nike Air Max 运动鞋。她一手拿着一杯加了青柠片的冰饮，身体倚靠在一个巨大的 {argument name=\"product name\" default=\"LIMEBURST ENERGY\"} 罐装饮料上，罐身布满逼真的水珠，周围散落着冰块。背景为柔和的薄荷绿，带有明亮的摄影棚光晕。漂浮的水泡和冰块环绕着产品。全身照，商业广告风格，超写实 3D 渲染，超逼真产品摄影，干净的摄影棚灯光，光泽反射地面，高端饮料广告美学，充满活力的夏季能量，清爽沁凉的氛围，超精细包装设计，电影级广告质量，8K。\n\n--style raw, photorealistic, commercial ad campaign,\n8K resolution, studio photography, product visualization,\nhyperdetailed water droplets, cinematic lighting 1744x2336",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "饮料甜品海报"
+    ],
+    "coverUrl": "images/poster/23755.webp"
+  },
+  {
+    "id": "27580",
+    "title": "励志改变隧道海报",
+    "prompt": "目标：创作一张电影质感的竖排文字空间错觉海报/壁纸，主题为励志与自我改变，利用巨大的中文字体构建一个黑暗的未来感长廊。核心信息为 {argument name=\"main slogan\" default=\"成长不是等待变化，而是主动改变\"}。画面中包含一个微小的孤独人类剪影，背对观众向长廊尽头的强烈白光走去，通过巨大的尺度感与情感冲击，凸显人物的渺小。\n\n画布：宽屏电影级 16:9 画幅，超广角透视，深海军蓝/黑色环境，高对比度，戏剧性的消失点位于中心略偏左的位置。相机位置贴近地面，采用强烈的单点透视，仿佛置身于一个完全由巨大文字构成的隧道中。\n\n布局：场景由 5 个主要的排版面构成：1) 左墙，2) 右墙，3) 环绕明亮出口的远端后墙，4) 天花板，以及 5) 地面。左右墙面覆盖着巨大的挤压感中文字符、重复的小型励志短句以及细长的水平分隔线。地面包含巨大的、向观众延伸的透视中文字符，形成一条道路。天花板也包含密集的白色小字，向透视深处延伸。在墙壁下边缘添加霓虹青柠色引导线，以及强化隧道深度的微弱发光接缝。\n\n文字内容：主标语需显著出现两次：一次位于上方中心/后方区域，另一次巨大地展示在右墙上，其中“而是主动改变”短语需以鲜艳的霓虹青柠绿色强调。在墙壁和地面上分布 7 个重复的辅助短语：1) “主动出击”，2) “摆脱内耗”，3) “把目标落地”，4) “立刻去做”，5) “打破舒适区”，6) “从今天开始”，7) “成长不是等待变化”。使用基于这些短语的密集微小中文填充行来创造纹理，但需保持主要短语清晰且醒目。可选的自定义地面文字：{argument name=\"floor word\" default=\"改变\"}。\n\n视觉风格：粗野主义赛博朋克排版，纪念碑式的 3D 块状字符，白色/灰色字母上的粗糙混凝土/金属纹理，青柠绿强调文字，电影级光晕，体积光，深邃阴影，轻微的颗粒感，高细节纹理，锐利的几何字体，沉浸式空间排版，文字构成墙壁与地面的视觉错觉。在消失点处使用一个微小的黑色人类剪影来体现比例感。\n\n限制：无 Logo，无水印，无额外人物，除排版外无装饰性物体，保持场景的可读性与建筑感，保留极端的深度与透视，使排版在视觉上具有巨大的物理存在感，并环绕观众。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "多文字海报"
+    ],
+    "coverUrl": "images/poster/27580.webp"
+  },
+  {
+    "id": "35246",
+    "title": "宠物用品电商广告图，特写主图",
+    "prompt": "为 GPT Image 2 生成一张商用级视觉案例图，语言：zh-CN，画幅：1536x1024。\n\n# 商业落点\n商业场景：宠物用品电商广告图\n精准受众：电商运营、独立站卖家、品牌主理人\n可交付物料：一张高转化电商主图或商品场景图\n本次方向：质感特写主图\n\n# 角色身份\n你是电商主图视觉导演，同时具备商业视觉总监、版式设计师、增长创意策划和印刷/投放落地经验。\n\n# 总目标\n生成一张完整、可商用、可被案例库收录的视觉作品。重点不是抽象风格词，而是可读的信息结构、明确主体、稳定版式和可复用母版。\n\n# 视觉基因\n- 产品为绝对主角，材质、尺寸、功能点清楚\n- 干净商业摄影光线，背景服务商品而不抢戏\n- 卖点信息以结构色块承载，避免廉价贴纸感\n\n# 构图与信息密度\n- 商品占画面 45%-65%，边缘留出平台裁切安全区\n- 卖点模块不超过 3 个，沿商品边缘形成视觉引导\n- 可加入使用场景暗示，但不能削弱商品识别\n\n# 文字准确性\n- 文字只写规格、核心卖点或使用场景\n- 不捏造品牌、认证、价格和折扣\n- 所有可见文字必须准确、清晰、少量，不出现乱码、错别字或伪字母。\n\n# 最终画面要求\n画面必须像已经可以交付给真实客户的一张高转化电商主图或商品场景图，包含明确阅读顺序、主体层级、结构色块和商业用途。不要输出分析过程，只生成最终画面。\n\n# 严格禁止\n画面杂乱, 构图失衡, 只有风格没有排版, 文字乱码, 错别字, 廉价促销模板感, 背景复杂场景化, 过多装饰, 强渐变滥用, 主体与文字抢层级, 留白不足, 阅读路径混乱, 信息节点不清, 色块只是装饰没有结构作用, 主体被文字遮挡, 水印, 无关 logo, 拼图/多图合并",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "新媒体海报"
+    ],
+    "coverUrl": "images/poster/35246.webp"
+  },
+  {
+    "id": "22833",
+    "title": "K-pop 组合视觉专辑，赛博霓虹水墨融合",
+    "prompt": "超高端 K-pop 回归概念，以 {argument name=\"group size\" default=\"四人\"} 全球女子组合为核心，诠释奢华混乱、情感力量与未来女性气质。\n\n专辑视觉识别融合了：\n\n赛博朋克霓虹之夜 + 高级定制时装\n水墨写意与超写实光影的碰撞\n全球城市符号（首尔 × 东京 × 巴黎 × 纽约）\n主题：力量、名望、身份、叛逆、优雅\n\n每位成员代表一个“领域”：\n\n烈焰（红色 / 力量 / 舞台统治力）\n镜像（银色 / 神秘 / 冷艳之美）\n繁花（粉色 / 柔性力量 / 个人魅力）\n风暴（蓝色 / 控制 / 冷峻张力）\n\n字体设计：锐利奢华衬线体 + 故障艺术失真效果\n色彩语言：{argument name=\"colors\" default=\"霓虹洋红、黑曜石色、电光蓝、铬金色\"}\n氛围感：“T 台秀场邂逅末日废土 + 爱豆女神能量”",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/22833.webp"
+  },
+  {
+    "id": "20923",
+    "title": "航拍里斯本，光影城市印象",
+    "prompt": "创作一张电影质感的旅行海报风格航拍照片，展示葡萄牙 {argument name=\"city name\" default=\"里斯本\"}。视角从俯瞰历史悠久的市中心高处观景台出发，画面中可见温暖的赤陶色屋顶、奶油色和柔和色调的建筑、带有黑白图案铺装的宽阔广场、高耸的纪念碑柱、绿树成荫的广场，以及在湛蓝天空和零星柔和白云映衬下的远山。采用金色日光，呈现清晰逼真的细节，带有轻微的青橙色调旅行摄影色彩分级，宽幅景观构图，且不突出人物。在天空的中上方居中叠加优雅的白色排版：大型手写笔触标题 “{argument name=\"headline text\" default=\"里斯本\"}”，带有长而流畅的笔触；标题下方设有一条纤细的水平装饰分割线，中心配有一个小型菱形装饰；再下方是全大写、字间距拉开的无衬线副标题 “{argument name=\"subtitle text\" default=\"一座充满光影、色彩与魅力的城市\"}”，分两行排列。保持文字清晰、明亮、平衡，并与天空背景形成良好对比，呈现出高端目的地明信片或旅游宣传图的效果。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/20923.webp"
+  },
+  {
+    "id": "28437",
+    "title": "D小调安魂曲社交媒体海报",
+    "prompt": "目标：为 {argument name=\"musical work\" default=\"D 小调安魂曲，作品 48 号\"}（作者：{argument name=\"composer\" default=\"Gabriel Fauré\"}）创作一张精致的方形社交媒体编辑海报，展现安魂曲平静、明亮的一面，而非沉重阴郁的风格。\n\n画布：1:1 方形比例，768 x 768 px。将构图垂直分为两个板块：左侧为深海军蓝文字板块，占据约 59% 的宽度；右侧为氛围感抽象画板块，占据约 41% 的宽度。\n\n布局：左侧板块采用宽裕的页边距和优雅的编辑排版。左上角有一个金色小方块，后跟一个小型大写字母版块标签。主标题位于中上方，醒目且占据主导地位，分为 4 行堆叠。下方是一条简短的水平金色分割线。分割线下方是 2 行副标题。左下角附近是 2 行金色的作品/作曲家署名。最底部是极小的页脚标签。整个海报的右下角有一个极小的页码。\n\n文字内容：包含 7 个文字元素：1) 顶部标签：“UNA ESCUCHA INESPERADA”；2) 西班牙语主标题，全大写，带有倒问号：“¿UNA MISA / DE DIFUNTOS / QUE SUENA / A LUZ?”；3) 副标题：“40 minutos para descubrir / una feliz liberación.”；4) 作品署名：“Réquiem en re menor, Op. 48”；5) 作曲家署名：“Gabriel Fauré”；6) 页脚：“FAURÉ · RÉQUIEM OP. 48”；7) 页码：“01”。允许将标题自定义为 {argument name=\"headline text\" default=\"¿UNA MISA DE DIFUNTOS QUE SUENA A LUZ?\"}，将副标题自定义为 {argument name=\"subtitle text\" default=\"40 minutos para descubrir una feliz liberación.\"}，同时保持相同的换行节奏。\n\n排版：主标题采用粗体高对比度古典衬线字体，白色，全大写，具有戏剧性的粗细笔画对比。辅助文字采用简洁的现代无衬线字体，主要为白色；作品/作曲家署名使用柔和的金色。运用强烈的排版层级和精确的对齐方式。\n\n视觉风格：极简、博物馆级质感，以文学和圣乐为主题。左侧背景为深午夜蓝，近乎黑色。强调色为温暖的古董金。右侧板块为柔和的抽象光影景观或教堂般的通道：奶油米色、淡金色、薄雾、细腻的笔触，底部有一条发光的弯曲光路，通向明亮朦胧的垂直空间。不包含人物、乐器或写实的教堂内部；保持空灵与宁静。\n\n约束条件：严格保持 2 板块构图和列出的 7 个文字元素。除单个金色小方块和一条金色分割线外，不得添加额外的 Logo、水印、图标或装饰性元素。确保西班牙语标题清晰易读。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/28437.webp"
+  },
+  {
+    "id": "25796",
+    "title": "巴塞罗那球衣时尚设计图",
+    "prompt": "时尚蓝图设计表，展示了一位身着休闲 {argument name=\"team style\" default=\"足球灵感\"} 街头服饰的年轻时髦女性，全身正面视角，配有详细的服装注释和造型标注标签。留着长直黑发，妆容自然柔和，笑容轻松，身穿海军蓝与深红色条纹的 {argument name=\"jersey style\" default=\"巴塞罗那足球队风格\"} 球衣，搭配超大廓形水洗蓝 {argument name=\"pants type\" default=\"超宽腿牛仔裤\"}，白色厚底运动鞋，黑色单肩包，双手随意插在口袋里，背景为带有现代装饰的极简室内环境，呈现出随性自然的韩系街头时尚美学。\n\n模特周围环绕着时尚信息图元素、球衣面料说明、牛仔材质描述、鞋履拆解、配饰标注、姿势分析、造型建议，采用电影级柔光，构图简洁大气，超高细节，专业时尚概念设计表，8k。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/25796.webp"
+  },
+  {
+    "id": "18147",
+    "title": "余白珈琲品牌视觉海报",
+    "prompt": "{\"type\":\"minimal Japanese cafe brand materials flat lay and identity board\",\"brand\":{\"name\":\"{argument name=\\\"brand name\\\" default=\\\"余白珈琲\\\"}\",\"romanized_name\":\"{argument name=\\\"romanized brand name\\\" default=\\\"YOHAKU COFFEE\\\"}\",\"concept_line\":\"{argument name=\\\"concept line\\\" default=\\\"余白を楽しむ、ひとときを。\\\"}\",\"english_concept\":\"ENJOY THE BEAUTY OF SPACE.\",\"aesthetic\":\"quiet, minimal, harmonious, warm Japanese wabi-sabi cafe branding for a fictional coffee shop in Nakameguro, Tokyo\",\"logo_motif\":\"thin oval arch emblem containing a small potted coffee plant with green leaves and berries, plus a tiny vertical name seal\"},\"canvas\":{\"format\":\"square editorial presentation board\",\"background\":\"warm ivory handmade paper texture with soft natural shadows\",\"lighting\":\"diffused daylight from upper left, realistic paper texture, subtle depth, premium stationery mockup photography\",\"composition\":\"top-down flat lay with carefully spaced objects and small uppercase captions\"},\"color_palette\":{\"position\":\"top right\",\"count\":5,\"swatches\":[\"warm ivory\",\"light kraft beige\",\"muted sage olive\",\"tan khaki\",\"dark roasted coffee brown\"],\"label\":\"COLOR PALETTE\"},\"layout\":{\"top_left_heading\":\"BRAND MATERIALS\",\"sections\":[{\"title\":\"SHOP CARD\",\"position\":\"upper left\",\"count\":1,\"description\":\"cream rectangular business/shop card with the oval plant logo on the left and brand text on the right; includes large Japanese brand name, romanized name, a small dot divider, address text, hours, closed day, and Instagram handle\",\"visible_text\":[\"余白珈琲\",\"YOHAKU COFFEE\",\"〒150-0001\",\"東京都渋谷区猿楽町 2-6-12\",\"YOHAKU BUILDING 1F\",\"OPEN 8:00 - 18:00\",\"CLOSED TUESDAY\",\"IG @yohaku_coffee\"]},{\"title\":\"HANG TAG\",\"position\":\"upper right\",\"count\":1,\"description\":\"vertical cream merchandise tag with clipped top corners, brass eyelet, looped natural jute string, oval plant logo, large Japanese brand name, romanized name, and small product copy\",\"visible_text\":[\"余白珈琲\",\"YOHAKU COFFEE\",\"SINGLE ORIGIN\",\"100% ARABICA\"]},{\"title\":\"ROUND STAMP / SEAL\",\"position\":\"lower left\",\"count\":1,\"description\":\"round kraft paper seal or stamp with circular border, curved Japanese brand name at top, curved romanized brand name at bottom, and the potted plant logo centered\"},{\"title\":\"CUP SLEEVE / PACKAGING STICKER\",\"position\":\"lower right\",\"count\":1,\"description\":\"horizontal kraft coffee cup sleeve mockup with a large rounded-rectangle cream sticker; sticker contains the logo on the left, large Japanese brand name, romanized name, concept line, and establishment date\",\"visible_text\":[\"余白珈琲\",\"YOHAKU COFFEE\",\"余白を楽しむ、ひとときを。\",\"EST. 2024\"]},{\"title\":\"TYPOGRAPHY\",\"position\":\"bottom left\",\"count\":1,\"description\":\"small footer typography sample separated by thin vertical divider\",\"visible_text\":[\"TYPOGRAPHY\",\"余白珈琲\",\"NOTO SERIF JP\"]},{\"title\":\"CONCEPT\",\"position\":\"bottom center\",\"count\":1,\"description\":\"small footer concept statement separated by thin vertical dividers\",\"visible_text\":[\"CONCEPT\",\"余白を楽しむ、ひとときを。\",\"ENJOY THE BEAUTY OF SPACE.\"]},{\"title\":\"BRAND ESSENCE\",\"position\":\"bottom right\",\"count\":1,\"description\":\"small footer brand essence keywords in Japanese and English\",\"visible_text\":[\"BRAND ESSENCE\",\"静けさ　余白　調和\",\"QUIET  MINIMAL  HARMONY\"]}],\"total_labeled_sections\":7,\"discrete_brand_material_items\":4,\"footer_info_blocks\":3},\"style\":{\"rendering\":\"photorealistic premium brand presentation mockup with delicate printed ink, realistic paper fibers, embossed-looking stationery shadows, restrained Japanese typography\",\"typography\":\"elegant Noto Serif JP style for Japanese text, small spaced uppercase sans-serif for English labels\",\"mood\":\"calm, refined, artisanal, boutique cafe merchandise identity\"},\"constraints\":\"Keep the entire design minimal and balanced; use thin line art, muted botanical greens and coffee browns; preserve Japanese text exactly where specified; avoid clutter, bright colors, people, hands, or extra objects.\"}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/18147.webp"
+  },
+  {
+    "id": "27886",
+    "title": "挥毫泼墨长墙剪影，禅意极简海报",
+    "prompt": "主题：{argument name=\"theme\" default=\"东方禅意极简海报\"}。风格：高对比度传播类型。主体：人物在长墙前挥毫泼墨的剪影。氛围：表现力、动势、清晰度、文学张力。意象：米白色墙面、大面积钴蓝色留白、亮橙色印章、人物与毛笔线条。构图：非对称式，人物位于一侧，利用大面积留白与书写带来的视觉动感。色彩：米白色底色、钴蓝色阴影、橙色点缀以及黑色墨迹剪影。画质：自然光、纸张质感、清晰的墨线、细腻颗粒感、现代文化海报质感。纵横比：9:16。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "东方文字海报"
+    ],
+    "coverUrl": "images/poster/27886.webp"
+  },
+  {
+    "id": "19153",
+    "title": "月光蓝封面设计，动漫少女邀请姿势",
+    "prompt": "创作一张竖版动漫风格的轻小说或插画集封面，背景设定在月光下的海滩之夜，以深钴蓝色和海军蓝为主色调。在顶部，放置醒目且优雅的连体草书标题 {argument name=\"title text\" default=\"Moonlight Blue\"}，采用发光的淡蓝白色书法字体，带有长长的飘逸笔触；在标题左下方添加小号小写作者名 {argument name=\"author name\" default=\"yurara\"}。在右上方的天空中，加入一轮明亮的弯月，周围环绕着细小的繁星和柔和的大气光晕。画面中心是一位半身动漫少女，站在海岸线上，一只手向观众伸出，呈现出戏剧性的邀请姿势；她长长的 {argument name=\"hair color\" default=\"银淡蓝色\"} 头发在风中飘散，发丝细腻，映衬着月光。她的面部被一个居中的不透明哑光蓝灰色方块遮挡，隐藏了五官。她身穿白色短袖水手校服，配有浅蓝色领子和柔和的金色丝带蝴蝶结，底部可见深色裙摆。在她身后，渲染出深色的翻滚海浪、湿润的沙滩，以及水面上波光粼粼的月光路径。采用柔和的绘画感动漫渲染、明亮的轮廓光、电影级构图、细腻的发丝细节、浪漫忧郁的氛围以及高分辨率的书籍封面排版。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "电影封面"
+    ],
+    "coverUrl": "images/poster/19153.webp"
+  },
+  {
+    "id": "25956",
+    "title": "水墨水彩插画：Saiyu窗边沉思",
+    "prompt": "创作一幅时尚的 3:4 竖构图动漫时尚插画，采用富有表现力的水墨水彩风格，场景设定在窗边的一张小咖啡桌旁。画面展示了一位名为 {argument name=\"character name\" default=\"Saiyu\"} 的年轻女性，以四分之三侧面视角就座，她戴着宽檐黑帽，留着凌乱的 {argument name=\"hair color\" default=\"灰棕色短发\"}，身穿黑色露肩吊带裙，佩戴黑色颈圈和圆形黑色耳环，涂着亮面黑色指甲油。她的脸部被一个位于中心的大型不透明正方形遮挡块刻意遮住，遮挡块呈现温暖的灰褐色到棕色渐变，隐藏了大部分面部特征，仅露出部分眼睛、头发、帽子、耳朵和肩膀。她的右手伸向桌上的黑色密封信封；信封上有一个圆形的黄色柠檬片封蜡。旁边放着 1 杯高透明玻璃杯装的深色冰饮，杯中插着 1 根黑色吸管，杯沿装饰有 1 片黄色柠檬轮，杯身印有 1 个黄色圆形标志。使用奶油色、黑色、炭灰色、柔和棕色以及明亮的柠檬黄作为点缀的有限色调。构图上，左侧前景设有一个极具戏剧性的黑色斜向窗框，窗外是模糊的黄色花朵和叶片，白色桌面上投射着粗犷的干笔触阴影，并带有写意的水墨边框。整体氛围应如同捕捉到的决定性瞬间，概念标题为 {argument name=\"scene title\" default=\"Letter Left Unsent\"}：私密、时尚、苦涩且具有电影感。在右下角添加一行细微的、类似水印的签名文本 {argument name=\"signature text\" default=\"SAIYU。\"}。保持插画的写意感和绘画感，呈现可见的笔触纹理、高对比度的黑色形状以及柔和的奶油色背景，除签名外，画面中不应包含其他额外角色或可读文字。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "艺术女性海报"
+    ],
+    "coverUrl": "images/poster/25956.webp"
+  },
+  {
+    "id": "16205",
+    "title": "网球拍雕塑广告，女性运动员悬浮休息",
+    "prompt": "先锋运动时尚广告，{argument name=\"object\" default=\"超大网球拍\"} 如纪念碑式雕塑般放置，女性运动员随意坐在球拍线网上，仿佛悬浮的休息椅，身后是巨大的 {argument name=\"text\" default=\"“PRECISION”\"} 粗体排版文字，清爽的白色摄影棚背景，具有反射感的球场式地面，{argument name=\"style\" default=\"奢华运动装编辑审美\"}，电影级光效，极简构图，1:1",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "运动海报"
+    ],
+    "coverUrl": "images/poster/16205.webp"
+  },
+  {
+    "id": "15296",
+    "title": "榴莲成熟周期科普图",
+    "prompt": "{\"type\":\"中文信息图海报\",\"topic\":\"榴莲成熟周期\",\"style\":\"简洁的编辑类食品科学信息图，高信息密度，逼真的水果抠图摄影与极简扁平化设计相结合，暖色调米色背景，优质社交媒体科普图表\",\"canvas\":{\"orientation\":\"portrait\",\"aspect_ratio\":\"3:4\"},\"headline\":{\"title\":\"{argument name=\\\"headline text\\\" default=\\\"榴莲的一生\\\"}\",\"subtitle\":\"从未成熟到变质，了解榴莲的自然变化过程\"},\"main_visual\":{\"subject\":\"一个完整的榴莲水平放置在中心，果柄朝右，置于浅米色背景上，下方带有柔和的漫反射阴影\",\"segmentation\":{\"count\":5,\"direction\":\"垂直切片，由细白分割线隔开\",\"stages\":[{\"index\":1,\"label\":\"未成熟\",\"badge_color\":\"olive green\",\"appearance\":\"最左侧部分，绿色果壳，刺尖密集锐利，外观坚硬未熟\"},{\"index\":2,\"label\":\"成熟期\",\"badge_color\":\"yellow green\",\"appearance\":\"黄绿色果壳，刺尖略微弯曲，外壳开始自然开裂\"},{\"index\":3,\"label\":\"过熟期\",\"badge_color\":\"golden yellow\",\"appearance\":\"金黄色果壳，裂口变宽，水平开口处可见淡奶油色果肉\"},{\"index\":4,\"label\":\"过熟衰退\",\"badge_color\":\"orange brown\",\"appearance\":\"深黄偏褐色果壳，明显的裂口空腔，内部塌陷，表面有深色污渍\"},{\"index\":5,\"label\":\"变质期\",\"badge_color\":\"dark brown\",\"appearance\":\"近乎黑色的腐烂果壳，带有白色霉斑，果柄附近的右端出现严重腐烂\"}]}} ,\"layout\":{\"sections\":[{\"title\":\"外观特点\",\"position\":\"lower table row 1 left label\",\"count\":5,\"cells\":[\"外壳青绿色，刺尖挺直锐利，果身坚硬饱满，无裂口\",\"外壳黄绿色，刺尖稍软弯曲，果身微微弹性，出现自然裂口\",\"外壳金黄色，刺较软，间距变大，裂口变宽，果肉可见\",\"外壳深黄偏褐，刺较塌，易折断，裂口大，果肉外露，外观发暗\",\"外壳褐黑色，刺塌陷脱落，大量霉斑、流汁，有异味\"]},{\"title\":\"内部变化\",\"position\":\"lower table row 2 left label\",\"count\":5,\"cells\":[\"淀粉含量高，糖分低，果肉紧实，水分含量低\",\"淀粉逐渐转化为糖，糖分上升，果肉开始变软，水分适中\",\"糖分含量高，淀粉基本转化完，果肉柔软香甜，水分含量略高\",\"糖分非常高，果肉过软，水分大量流失，口感黏腻\",\"细菌/霉菌滋生，营养成分破坏，组织分解，产生有害物质\"]},{\"title\":\"食用建议\",\"position\":\"lower table row 3 left label\",\"count\":5,\"cells\":[\"不建议食用，口感生涩，不适合食用\",\"最佳食用期，香甜软糯，口感最佳，营养丰富\",\"适合食用，香味浓郁，口感更软糯，适合喜欢软口的人\",\"建议尽快食用，口感过软，可制作甜品、烘焙，不建议直接多吃\",\"不可食用，有异味、霉变，可能引起不适，请勿食用\"]},{\"title\":\"时间参考（常温储存）\",\"position\":\"bottom timeline\",\"count\":5,\"labels\":[\"0–3 天 未成熟期\",\"4–7 天 成熟期\",\"8–10 天 过熟期\",\"11–13 天 过熟衰退期\",\"14 天以上 变质期\"]}],\"footer_note\":\"小贴士：榴莲自然成熟后会自行裂口，这是判断成熟的重要标志；建议常温通风保存，避免冷藏影响口感。\"},\"design_details\":{\"palette\":[\"beige\",\"dark brown\",\"olive green\",\"yellow green\",\"golden yellow\",\"orange brown\"],\"typography\":\"大号加粗中文字体标题，较小的简洁无衬线正文\",\"icons\":\"表格左侧 4 个小分类图标：眼睛代表外观，分子/网络图标代表内部变化，刀叉代表食用建议，时钟代表时间轴\",\"composition\":\"居中对称的信息图，上方为巨大的水果主体，下方为圆角对比表格\"}}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "饮料甜品海报"
+    ],
+    "coverUrl": "images/poster/15296.webp"
+  },
+  {
+    "id": "18904",
+    "title": "AI赋能地方企业黄昏小镇宣传横幅",
+    "prompt": "创作一张 16:9 的电影感企业宣传横幅，展示一家采用 AI 的日本地方企业。画面呈现一个安静的当地工业小镇的写实黄昏景象，视角从路边略微俯瞰。左侧前景设有一栋现代化的三层办公/工厂大楼，窗户透出温暖的灯光，配有玻璃入口、小型景观树，以及一个发光的外部招牌，文字显示为 {argument name=\"company sign text\" default=\"〇〇工业株式会社\"}。中景和背景展示低矮的住宅和工业建筑、路灯、弯曲道路上零星的车灯、远处的城镇灯光，以及深蓝色至橙色日落天空下层叠的暗色山影和零散云朵。在画面上半部分居中叠加优雅的白色日文明朝体衬线字体：大标题 {argument name=\"headline text\" default=\"地方企业にこそ、AIを。\"}，标题区域上下方配有纤细的水平分割线，下方居中显示较小的副标题 {argument name=\"subtitle text\" default=\"まずは1業務から、無理なく始める\"}。整体采用冷静、值得信赖的高端咨询广告氛围，具备写实光影、高动态范围、清晰的建筑细节、柔和的黄昏渐变，并为文字留出平衡的留白空间。画面中不含人物，无杂乱元素，呈现专业的日本企业广告设计风格。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "多文字海报"
+    ],
+    "coverUrl": "images/poster/18904.webp"
+  },
+  {
+    "id": "35180",
+    "title": "职场管理观点封面图",
+    "prompt": "为 GPT Image 2 生成一张商用级视觉案例图，语言：zh-CN，画幅：1536x1024。\n\n# 商业落点\n商业场景：职场管理观点文章封面\n精准受众：公众号作者、知识 IP、品牌内容团队\n可交付物料：一张公众号头图或文章封面海报\n本次方向：观点评论封面\n\n# 角色身份\n你是公众号封面视觉导演，同时具备商业视觉总监、版式设计师、增长创意策划和印刷/投放落地经验。\n\n# 总目标\n生成一张完整、可商用、可被案例库收录的视觉作品。重点不是抽象风格词，而是可读的信息结构、明确主体、稳定版式和可复用母版。\n\n# 视觉基因\n- 编辑部封面感，标题系统比装饰更重要\n- 大留白、强层级、可被缩略图识别的主视觉\n- 主题隐喻清晰但不过度堆概念\n\n# 构图与信息密度\n- 标题位于左侧或上方稳定区域，建立第一阅读点\n- 主视觉作为第二阅读点，和标题形成明确张力\n- 分割线、纸张、窗口或色块必须承担信息组织功能\n\n# 文字准确性\n- 标题保留完整语义，小字承接文章副标题或栏目名\n- 避免过多装饰字、花字和不可读英文\n- 所有可见文字必须准确、清晰、少量，不出现乱码、错别字或伪字母。\n\n# 最终画面要求\n画面必须像已经可以交付给真实客户的一张公众号头图或文章封面海报，包含明确阅读顺序、主体层级、结构色块和商业用途。不要输出分析过程，只生成最终画面。\n\n# 严格禁止\n画面杂乱, 构图失衡, 只有风格没有排版, 文字乱码, 错别字, 廉价促销模板感, 背景复杂场景化, 过多装饰, 强渐变滥用, 主体与文字抢层级, 留白不足, 阅读路径混乱, 信息节点不清, 色块只是装饰没有结构作用, 主体被文字遮挡, 水印, 无关 logo, 拼图/多图合并",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "新媒体海报"
+    ],
+    "coverUrl": "images/poster/35180.webp"
+  },
+  {
+    "id": "27594",
+    "title": "日本新手护士社交媒体拼图",
+    "prompt": "创作一张社交媒体风格的写实拼图，展示一位年轻日本新手护士模特在医院环境中的形象，营造自然抓拍的氛围，而非角色扮演感。使用 3:4 的竖向画布，排列成 4 列 3 行的整洁网格，共 12 个独立照片面板，面板间留有细白边。主体：{argument name=\"character description\" default=\"一位 20 出头、皮肤白皙、拥有明亮柔和双眸的年轻日本女性，留着深棕色直发，配有空气刘海和低发髻\"}。服装：{argument name=\"nurse uniform\" default=\"合身的短袖白色护士裙，配圆领、护士帽、胸牌、胸前口袋插着笔、白色长筒袜和白色护士鞋\"}。场景：{argument name=\"hospital location\" default=\"明亮的日本医院检查室和米色临床走廊\"}，配有病床、帘子、输液架、写字板、医疗推车、凳子、吸顶荧光灯、墙面标识和中性奶油色墙壁。光线应为柔和的医院荧光灯，呈现真实的手机拍摄质感，包含轻微的广角自拍视角、自然的皮肤纹理，并在适当位置运用浅景深。12 个面板必须准确展示以下不同场景：1) 手持粉色写字板贴在胸前，温柔看向镜头的特写肖像；2) 在走廊回眸的后侧方视角；3) 在床边蹲下或跪着，向镜头倾斜；4) 站在输液架旁调整输液袋；5) 对着镜头使用听诊器的特写；6) 在检查室手持写字板的半身姿势；7) 检查室内的低角度后侧方视角；8) 神情平静地低头查看病历或胸牌；9) 在走廊行走的全身后视图；10) 脖子上挂着粉色听诊器、手握听诊管的特写肖像；11) 站在病床和滚动圆凳旁，手持深色写字板的全身照；12) 低位自拍视角，膝盖位于前景，护士温柔地看向镜头。构图应呈现出医院幕后抓拍照片集的感觉：角度多样、姿态自然、表情柔和、临床背景整洁，无文字遮挡，无水印。保持画面高雅、写实且专业，同时强调自然的动作细节：{argument name=\"atmosphere\" default=\"安静、清新、新手护士、温柔且写实\"}。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/27594.webp"
+  },
+  {
+    "id": "26663",
+    "title": "2026 春节广州宣传海报，S型构图双重曝光",
+    "prompt": "{argument name=\"event\" default=\"2026 年春节\"} {argument name=\"city\" default=\"广州\"} 城市宣传海报，9:16 竖版，既有节日氛围又不失优雅。采用 S 型流线构图的双重曝光效果，背景为纯白纹理纸质感。右下角：一位身着传统中式服装的微缩人物挥舞着长长的红绸带，绸带幻化为连绵的山峦与江水，从中显现出层次分明的广州全景，包括广州塔、珠江新城天际线、珠江游船、古建筑以及白云山。左下角排版：“SPRING 2026” 横向排列，配以竖排汉字“千年商都，魅力广州”。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/26663.webp"
+  },
+  {
+    "id": "27646",
+    "title": "蓝眸女像双曝光杰作",
+    "prompt": "创作一幅 9:16 竖屏、8K 超高清、超写实电影级编辑风格的双重曝光人像杰作。主体为一位 {argument name=\"subject\" default=\"年轻亚洲女性\"}，表情平静，拥有蓝绿色双眸、自然哑光妆容、带有细微雀斑的真实皮肤，以及随风轻拂的中长波浪形 {argument name=\"hair color\" default=\"灰金、铂金和银色\"} 秀发。她身穿深色冬装外套，围着厚实的浅棕色针织围巾。将她的人像与优雅的混合媒介元素融合，包括垃圾摇滚纹理、水彩泼溅、墨迹效果、建筑蓝图、线框图、几何线条、混凝土纹理以及透明数字叠加层。加入自然飘落的金黄色、焦橙色和铜色秋季枫叶。使用干净的白色极简主义背景，点缀抽象的油漆泼溅，采用现代编辑排版，突出显示大型垂直单词“{argument name=\"text\" default=\"FANTASTIC\"}”，并结合细微的网格布局和平面设计元素。应用柔和的电影级灯光、HDR、光线追踪、全局光照、体积光、浅景深、锐利的眼部对焦、奢华杂志封面美学、高级调色以及屡获殊荣的写实画质。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/27646.webp"
+  },
+  {
+    "id": "30411",
+    "title": "世界杯足球宝贝运动海报",
+    "prompt": "使用上传的人物照片作为身份参考，保留人物的五官比例、脸型轮廓、眼神气质、发型特征和整体辨识度，不要生成陌生人脸，不要过度美颜，不要塑料皮肤。\n\n生成一组世界杯主题足球少女运动海报，9:16 竖屏，日式漫画感 + 真实运动摄影 + 高级商业海报风格。人物为成年女性，穿着不同热门国家队风格足球服，可替换为西班牙、阿根廷、巴西、法国、日本、德国等球队配色，球衣号码为 10，搭配运动短裤、白色长筒足球袜、专业足球鞋，手持足球、脚踩足球、坐在草地上抱球、准备射门或低角度看向镜头。\n\n场景为世界杯大型足球场，晴天蓝天，阳光强烈，草地鲜艳，观众席人群热烈，飘扬国旗，彩纸飞舞，赛场灯光，背景有世界杯氛围和比赛火热感。整体画面要有“足球宝贝 + 运动女主 + 世界杯主角感”，表情自然灵动，不要僵硬，微笑、坚定、俏皮、认真、挑衅感、胜利感等不同微表情。\n\n画面加入英文漫画海报排版，字体巨大有冲击力，粗体无衬线字体，黑白红黄蓝配色，带漫画网点、速度线、火焰飞溅、笔刷涂鸦、斜切构图、半调网点、动感边框。文字不要遮挡人物脸部和主体动作，排版简洁但有力量。\n\n英文排版文案可使用：\n\nNO KICK-OFF YET\nBUT I STOLE THE CROWD\n\nWORLD CUP SPIRIT\nPASSION FIRE VICTORY\n\nMATCH DAY MAGIC\nCUTE BUT CLUTCH\n\nONE TOUCH\nWHOLE STADIUM ON FIRE\n\nDON’T ASK FOR TACTICS\nREAD MY EYES\n\n整体风格：Japanese manga poster style, clean comic layout, World Cup football fever, sporty babe energy, realistic skin texture, natural face expression, soft cinematic sunlight, dynamic low angle photography, football stadium, cheering crowd, national flags, fire sparks, manga speed lines, halftone texture, bold English typography, ultra detailed, sharp focus, 8K, vertical poster.\n\n负面提示词：\n\n脸部僵硬，表情呆板，陌生人脸，五官变形，过度美颜，塑料皮肤，低清晰度，肢体畸形，手指错误，多手多脚，腿部扭曲，比例失衡，过度暴露，色情化，衣服破损，球衣乱码，文字乱码，错误国旗，错误队徽，水印，logo 混乱，背景脏乱，AI感太重，模糊，噪点过多。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/30411.webp"
+  },
+  {
+    "id": "27085",
+    "title": "输出：AI咖啡杯海报：未来城市剪影与品牌标识",
+    "prompt": "目标：为 {argument name=\"brand name\" default=\"LETZ.AI\"} 创作一张极具戏剧张力的单色广告海报，将高端外带咖啡杯与富有远见的 AI 成长隐喻相结合。\n\n画布：竖版海报，比例约为 4:5，仅限黑白，高对比度，电影级布光，奢华科技品牌美学。使用深色纹理桌面背景，杯子后方上方设有明亮的聚光灯，并投下深邃的阴影。\n\n布局：左上方放置品牌标识“LETZ.AI”，采用纤细且字间距较宽的大写字母，并带有小型注册商标符号。右上方展示一个黑色外带咖啡杯，配有黑色塑料杯盖，采用背光照明；杯身正面印有巨大的白色块状字母“L”，下方附有小型文字“LETZ.AI”。咖啡杯在海报下半部分投下长长的三角形阴影。在阴影内部，呈现出如同投影在桌面上的超现实灰度景观：一个孤独的人站在岩石悬崖上，望向远处的未来城市天际线，城市中心有一枚火箭垂直发射升空，冲向多云的天空，地平线附近有明亮的太阳光晕。\n\n主标题：在左侧标志下方，设置三行堆叠的粗体压缩大写标题：“FUEL.”、“FOCUS.”、“FORWARD.”。使用高而窄的无衬线字体，颜色为白色或浅灰色。下方添加一行小型且字间距较宽的大写副标题：“AI THAT MOVES AS FAST AS YOU DO.”，并配有一条短而细的下划线作为点缀。\n\n底部功能栏：在底部边缘添加 3 个功能项，由 2 条细垂直分割线隔开。这 3 个功能项分别为：1) 闪电图标，标签为“REAL-TIME INTELLIGENCE”；2) 十字准星/目标图标，标签为“PRECISION AUTOMATION”；3) 向上的对角箭头图标，标签为“UNSTOPPABLE GROWTH”。图标需保持极简风格，采用白色线条艺术，搭配小型大写标签。\n\n主体细节：阴影中的场景必须包含 1 个人的剪影、1 枚火箭、1 个城市天际线、1 条蜿蜒的河流，以及环绕山谷的山脉剪影。咖啡杯必须是视觉焦点，质感需真实，呈现哑光黑色，边缘高光清晰，并带有细腻的颗粒感。\n\n视觉风格：高端黑白商业摄影与电影级哑光绘画超现实主义的融合，产品焦点锐利，带有大气雾感，强烈的明暗对比，戏剧性的三角形构图，充满灵感的初创企业/AI 广告氛围。\n\n约束条件：严格保留所有可见文字，避免添加额外的标语或多余物体，严禁色彩点缀，除品牌标识外不得有水印，保持画面整洁，具有编辑感。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "商业海报"
+    ],
+    "coverUrl": "images/poster/27085.webp"
+  },
+  {
+    "id": "28909",
+    "title": "青石旁静观跃鲤插画",
+    "prompt": "主题：{argument name=\"theme\" default=\"东方禅意极简插画\"}\n风格分支：高对比度动态类型\n主体：{argument name=\"subject\" default=\"一个人蹲在青石旁，看着一条锦鲤跃出水面\"}\n情感基调：动态、治愈、放松、夏日感\n场景与意象：鲜红的锦鲤、深湖蓝的池水、玉白色留白、青石、少量水花\n构图与空间：构图略微偏向底部，跃起的锦鲤作为视觉中心，人物位于一侧，水面与留白形成明亮的视觉空间\n色彩控制：{argument name=\"color scheme\" default=\"以玉白色为背景基底，深湖蓝表现池水层次，鲜红色表现锦鲤鱼身及少量倒影，墨绿色表现人物与石块结构\"}；避免整张画面中红色与蓝色相互污染\n光影与质感：明亮的自然光，清澈的水面倒影，宣纸质感，清晰的颗粒感\n长宽比：9:16\n额外要求：锦鲤的动作应具有张力，但整体画面需保持简洁、轻盈，避免拥挤。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "东方文字海报"
+    ],
+    "coverUrl": "images/poster/28909.webp"
+  },
+  {
+    "id": "15772",
+    "title": "动漫电影海报：旅春少女与多景拼贴",
+    "prompt": "一张精致的动漫风格国际电影海报，具有电影质感、略带油画风格以及柔和的自然光效。构图中心为一位年轻女性，取景至大腿中部，姿态放松，一只手插在海军蓝拉链连帽衫的口袋里。连帽衫袖子上各有两条黄色运动条纹，兜帽宽松，拉链半开，内搭一件紧身白色吊带背心，隐约可见黑色细肩带。她佩戴着黑色颈圈和一只深色吊坠耳环。她的发型是铂银色短波波头，带有长长的斜刘海，质感顺滑轻盈。她的面部被一个柔和米色的扁平矩形遮挡块刻意遮盖。整体风格保持优雅克制，而非过度细节化，呈现出比华丽超写实动漫艺术更自然、更真实的效果。背景采用斜向分割的旅行电影拼贴画：一个板块展示了悬崖上地中海风格的沿海小镇，旁边是平静的蓝色水域和远处的飞鸟；一个板块展示了乡村铁路线，左侧有一列火车，轨道旁立着电线杆；一个板块展示了白雪皑皑的山脉和静谧山谷中蜿蜒的道路；一个板块展示了暮色下的城市天际线和点点灯光；最后一个板块展示了日落时分沿海岸弯曲的海滨公路。采用柔和的奶油色、蓝色和板岩色调，营造出怀旧的春季旅行氛围。在左上方添加优雅的电影节奖项月桂叶，精确堆叠 3 个月桂叶，并配以西班牙语文字，标明主要动画电影节奖项。在底部附近添加居中的大号标题排版，内容为 {argument name=\"headline text\" default=\"VIAJES DE PRIMAVERA\"}，使用精致的淡象牙色衬线字体。在其下方，添加一行较小的西班牙语斜体标语 {argument name=\"tagline\" default=\"Cada destino cambia su corazón.\"}。在下方添加发行信息行 {argument name=\"release text\" default=\"PRÓXIMAMENTE EN CINES\"}。在最底部包含微小的制作人员名单文字和一个小型工作室标志。整张图片应呈现出艺术电影海报的质感，宣传春季旅行题材的剧情片，具备平衡的留白、高级的布局设计以及逼真的印刷海报排版。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "电影封面"
+    ],
+    "coverUrl": "images/poster/15772.webp"
+  },
+  {
+    "id": "24599",
+    "title": "复古水粉封面插图，特写女性肖像",
+    "prompt": "复古水粉画时尚杂志封面插图，特写肖像主体为 {argument name=\"subject\" default=\"一位年轻女性\"}，拥有 {argument name=\"hair style\" default=\"光泽感雕塑发型\"}，精致的超大 {argument name=\"eye color\" default=\"深祖母绿\"} 色双眸，瓷器般细腻的肌肤带有柔和腮红和细小雀斑，双唇，身着带有装饰元素的服装，发丝和领口处点缀细节，背景设定。光泽感雕塑发型，细腻的黑色墨水笔触，柔和的喷绘色块，手绘花卉装饰，装饰性书法花体，陈旧纸张纹理，褪色的印刷质感，优雅的封面构图，柔和的色调，浪漫而神秘的表情。在顶部添加虚构的杂志 Logo “{argument name=\"magazine name\" default=\"LUMIÈRE\"}”，封面标题为 “{argument name=\"main title\" default=\"VINTAGE ECHOES\"}”，主标题为 “HEADLINE”，两侧各有一行较小的封面文案，印刷价格 “PRICE”，顶部附近有一行小字期号，底部角落带有条形码。宽高比 4:5。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "艺术女性海报"
+    ],
+    "coverUrl": "images/poster/24599.webp"
+  },
+  {
+    "id": "21296",
+    "title": "硬核胡子男徒步露营海报",
+    "prompt": "一张户外探险广告海报，画面中一位硬核的 {argument name=\"subject\" default=\"留着胡子的男人\"} 身穿全套徒步装备，自信地站在一个巨大的 {argument name=\"tent color\" default=\"橙色\"} 露营帐篷旁。帐篷高度是他身高的三倍，在茂密的森林空地中完全撑开，四周环绕着高耸的松树，上方是深邃的星空。帐篷外帐上缝有醒目的白色 “{argument name=\"brand name\" default=\"WILDCAMP\"}” 品牌 Logo。温暖的电影级篝火光照亮了整个场景，呈现出逼真的阴影和丰富的户外质感，营造出高端商业探险的视觉美感。深色天空区域上方是醒目的橙色粗衬线字体 “WILDCAMP”，底部优雅地呈现着标语 “{argument name=\"tagline\" default=\"以星空为被。\"}”。右上角的小字显示为 “Designed with GPT Image 2”。照片级真实感，超高细节，电影级户外广告风格，具有戏剧性的氛围和高端商业构图。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "运动海报"
+    ],
+    "coverUrl": "images/poster/21296.webp"
+  },
+  {
+    "id": "21422",
+    "title": "凉兽新品发布：苦瓜柠檬气泡水海报",
+    "prompt": "目标：为餐厅饮品制作一张竖版中式新品发布海报，以一杯高度逼真的 {argument name=\"drink name\" default=\"苦瓜柠檬气泡水\"} 为核心，搭配新鲜食材、卖点、价格及下单引导。\n\n画布：3:4 竖版美食广告海报，暖米白色/米色背景，简洁的高端餐厅菜单风格，商业摄影级高分辨率图像与整洁的信息图表标签相结合。运用柔和的阳光、清新的露珠、清脆的气泡以及令人垂涎的真实感。\n\n顶部品牌区：在顶部正中央放置一个可爱的小绿色狮子吉祥物 Logo，随后是品牌名“凉兽”及口号“苦都苦得很快乐”。下方添加一条细装饰分割线。\n\n主标题：居中放置醒目的深棕色大号中文字体：“苦瓜柠檬气泡水”。标题旁添加橙色装饰性爆炸贴。下方放置副标题“手摇蔬果气泡饮”，两侧点缀小绿叶装饰。\n\n核心产品展示：中央放置一个高透明玻璃杯，杯中盛满淡黄绿色苏打水，可见大量碳酸气泡、大块冰块、苦瓜圈、柠檬片，顶部插有一枝迷迭香。玻璃杯需呈现出冰凉、湿润、清爽的质感，带有冷凝水珠和倒影。桌面散落水滴。\n\n左侧成分区：标题“成分亮点”。垂直排列 4 项成分，配以逼真的成分插图，并有虚线弧形箭头指向玻璃杯：1) 苦瓜插图，标注“新鲜苦瓜”，副标题“去白瓤，只取翠绿层”；2) 柠檬插图，标注“香水柠檬”，副标题“手压取皮油”；3) 气泡图标，标注“苏打气泡”，副标题“2.8倍含气量”；4) 冰糖插图，标注“原蔗冰糖”，副标题“不抢苦味”。\n\n右侧卖点区：标题“产品卖点”。垂直堆叠 4 张圆角白色卡片，每张卡片左侧为圆形图标，右侧为中文文本：1) 绿色爱心图标，“先苦后爽” / “不涩不假甜”；2) 绿色柠檬图标，“VC炸弹” / “一杯≈3颗柠檬”；3) 橙色火焰图标，“0脂解辣” / “火锅绝配”；4) 绿色雪花图标，“冰爽质感” / “一秒降温”。\n\n底部价格与 CTA：左下角使用黑色笔触风格的价格标签，包含小号英文“PRICE”、醒目的白色“{argument name=\"price\" default=\"19\"}”及“元 / 杯”。右下角添加一个大型圆角绿色按钮，内含深色文字“自讨苦吃”。价格与按钮之间用细竖线分隔。右下角前景放置半个柠檬和迷迭香枝。左下角前景添加模糊的绿叶以增加空间深度。\n\n页脚：最底部添加小型 App/平台图标及文字：“抖音 / 小红书 / 美团 / 大众点评 搜索：凉兽”。\n\n视觉风格：清新的柠檬绿与深棕色调，高端中式美食海报排版，逼真的食物质感，清晰的冷凝水珠，气泡感十足，排版整洁，留白平衡，无水印，无额外产品，无人物。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "饮料甜品海报"
+    ],
+    "coverUrl": "images/poster/21422.webp"
+  },
+  {
+    "id": "32174",
+    "title": "复古杂志封面设计",
+    "prompt": "复古弥散渐变。\n它不是普通渐变背景，\n不是 PPT 封面，\n也不是廉价赛博霓虹图。\n它更像一张独立杂志封面、艺术展海报、实验音乐海报，或者设计工作室作品集里的视觉稿。\n核心气质是：\n复古弥散 + 编辑排版 + 胶片颗粒 + 印刷噪点 + 抽象色彩 + 高级留白。\n\n🎯 核心提示词：\n\n请围绕【主题词】生成一张高级复古弥散渐变概念海报。整体风格参考独立杂志封面、艺术展海报、实验音乐海报和先锋品牌视觉。画面包含柔和扩散的色块、雾化边缘、胶片颗粒、印刷噪点、扫描质感、纸张纹理、抽象几何元素和高级编辑排版。主标题必须清晰可读，排版有秩序，有留白，有设计感。不要人物脸，不要电商感，不要廉价霓虹，不要PPT模板感。\n\n这类提示词的核心结构是：\n\n主题词 + 抽象色彩系统 + 弥散渐变 + 印刷颗粒 + 编辑排版 + 高级留白。\n\n💡 核心逻辑\n\n这个玩法的关键，不是“做一个好看的渐变背景”，而是建立一套完整的视觉系统。\n\n第一，颜色要有主逻辑。\n可以高饱和，也可以低饱和；可以单色系，也可以双色冲突。但不能变成廉价彩虹渐变。\n\n第二，弥散要有方向。\n颜色可以横向扫描、纵向雾化、边缘压入、中央留白，也可以像胶片显影一样慢慢浮出来。\n\n第三，文字要站得住。\n主标题必须清晰可读。设计感不是让字看不懂，而是让文字和画面形成秩序。\n\n一句话理解：\n\n让颜色会呼吸，让文字有位置，让留白有节奏。\n\n🔁 延伸玩法\n\n🎵 实验音乐海报\n可以用强烈对比色、重颗粒、压迫式大标题，适合演出、派对、声音艺术主题。\n\n🖼️ 艺术展海报\n适合低饱和雾面色彩、大留白、细字体和抽象几何，整体更克制、更高级。\n\n📚 知识卡片封面\n可以用浅色底、清晰标题、柔和弥散背景，适合做“每日一词”“研究笔记”“专题观察”。\n\n🛍️ 品牌视觉主图\n用统一色彩系统和排版结构，可以延展成品牌活动海报、社媒封面、公众号头图。\n\n🌐 X / 微博封面\n横版可以强调标题识别度，竖版可以做成杂志封面感，适合个人IP栏目包装。\n\n📌 一句话总结\n\n复古弥散渐变海报的魅力，不在于渐变本身，而在于它能把抽象色彩、印刷质感和编辑排版，变成一张真正有设计语言的作品。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "多文字海报"
+    ],
+    "coverUrl": "images/poster/32174.webp"
+  },
+  {
+    "id": "35201",
+    "title": "买手店换季上新门贴视觉设计",
+    "prompt": "为 GPT Image 2 生成一张商用级视觉案例图，语言：zh-CN，画幅：1024x1536。\n\n# 商业落点\n商业场景：买手店换季上新门贴\n精准受众：餐饮、美业、零售、酒吧等本地商家\n可交付物料：一张可扩展为海报、桌卡、门贴的营销主视觉\n本次方向：会员到店转化\n\n# 角色身份\n你是门店营销物料包视觉导演，同时具备商业视觉总监、版式设计师、增长创意策划和印刷/投放落地经验。\n\n# 总目标\n生成一张完整、可商用、可被案例库收录的视觉作品。重点不是抽象风格词，而是可读的信息结构、明确主体、稳定版式和可复用母版。\n\n# 视觉基因\n- 可打印、可摆放、远距离可读的促销视觉系统\n- 活动主题、主利益点、行动指令三层信息清晰\n- 色块、价格区、图标与主体共同组织阅读路径\n\n# 构图与信息密度\n- 主利益点成为第一视觉中心，门店品类主体成为第二中心\n- 二维码/到店/日期/地址信息预留底部安全区\n- 同一母版可扩展为立牌、桌卡、门贴和社媒图\n\n# 文字准确性\n- 不捏造真实价格和门店信息，用占位文案表达结构\n- 促销语要清楚直接，但避免廉价模板感\n- 所有可见文字必须准确、清晰、少量，不出现乱码、错别字或伪字母。\n\n# 最终画面要求\n画面必须像已经可以交付给真实客户的一张可扩展为海报、桌卡、门贴的营销主视觉，包含明确阅读顺序、主体层级、结构色块和商业用途。不要输出分析过程，只生成最终画面。\n\n# 严格禁止\n画面杂乱, 构图失衡, 只有风格没有排版, 文字乱码, 错别字, 廉价促销模板感, 背景复杂场景化, 过多装饰, 强渐变滥用, 主体与文字抢层级, 留白不足, 阅读路径混乱, 信息节点不清, 色块只是装饰没有结构作用, 主体被文字遮挡, 水印, 无关 logo, 拼图/多图合并",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "新媒体海报"
+    ],
+    "coverUrl": "images/poster/35201.webp"
+  },
+  {
+    "id": "22362",
+    "title": "日本女性肖像摄影，4面板钻石珠宝光影",
+    "prompt": "{\n  \"objective\": \"创建一个 2x2 的肖像网格，展示一位极具魅力的 {argument name=\"ethnicity\" default=\"日本\"} 女性，佩戴奢华的 {argument name=\"jewelry type\" default=\"钻石\"} 珠宝，采用自然的智能手机摄影美学，呈现柔和、逼真的光影效果。\",\n\n  \"aspect_ratio\": \"1:1\",\n\n  \"composition\": {\n    \"layout\": \"2x2 网格（4 个面板）\",\n    \"style\": \"肖像摄影系列\",\n    \"camera_type\": \"智能手机\",\n    \"aesthetic\": \"自然、轻微颗粒感、真实的皮肤纹理，不过度修饰\"\n  },\n\n  \"character\": {\n    \"ethnicity\": \"{argument name=\"ethnicity\" default=\"日本\"}\",\n    \"appearance\": \"极具魅力，面部特征柔和，皮肤通透且具有自然纹理，淡淡的腮红，光泽感的双唇\",\n    \"hair\": \"黑色长直发，顺滑且略带蓬松感\",\n    \"expression_range\": [\n      \"中性表情直视镜头\",\n      \"柔和地向下看\",\n      \"侧脸，手抚秀发\",\n      \"温柔微笑，向上看\"\n    ]\n  },\n\n  \"wardrobe_and_accessories\": {\n    \"top\": \"低领黑色上衣，优雅简约\",\n    \"jewelry\": [\n      \"{argument name=\"jewelry type\" default=\"钻石\"} 项链（清晰可见，优雅光泽）\",\n      \"{argument name=\"jewelry type\" default=\"钻石\"} 耳环（低调而闪耀）\",\n      \"{argument name=\"jewelry type\" default=\"钻石\"} 戒指（在手部姿势中可见）\"\n    ]\n  },\n\n  \"scenes\": [\n    \"面板 1：正面肖像，手托下巴，直视镜头，{argument name=\"jewelry type\" default=\"钻石\"} 项链清晰可见\",\n    \"面板 2：柔和向下看，表情平静，耳环捕捉光线\",\n    \"面板 3：侧脸，手抚秀发，{argument name=\"jewelry type\" default=\"钻石\"} 戒指可见，柔和阴影\",\n    \"面板 4：轻微微笑向上看，姿态放松，珠宝隐约闪烁\"\n  ],\n\n  \"environment\": {\n    \"background\": \"简约的深灰色摄影棚背景\",\n    \"lighting\": \"柔和的漫射光，自然的衰减，轻微的阴影以增加深度\"\n  },\n\n  \"style\": {\n    \"rendering\": \"照片级真实感\",\n    \"texture\": \"自然的皮肤纹理，可见毛孔，轻微的智能手机噪点\",\n    \"color_grading\": \"中性色调，略带暖色调的肤色\",\n    \"focus\": \"面部对焦清晰，轻微的景深效果\"\n  },\n\n  \"negative_prompt\": [\n    \"过度磨皮\",\n    \"塑料感\",\n    \"过度修图\",\n    \"强光\",\n    \"高光过曝\",\n    \"面部模糊\",\n    \"解剖结构扭曲\"\n  ]\n}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "9宫格"
+    ],
+    "coverUrl": "images/poster/22362.webp"
+  },
+  {
+    "id": "18375",
+    "title": "上海天际线海报设计",
+    "prompt": "{\"type\":\"垂直旅游与城市品牌海报\",\"format\":\"高长幅人像海报，电影级编辑排版\",\"theme\":\"上海作为现代超级大都市，未来主义金融中心与河流天际线目的地\",\"headline\":\"{argument name=\\\"city name\\\" default=\\\"SHANGHAI\\\"}\",\"top_tagline\":\"中国现代超级大都市\",\"main_subtitle\":\"{argument name=\\\"main subtitle\\\" default=\\\"天际线、河流与未来之城\\\"}\",\"visual_scene\":{\"location\":\"蓝调时刻的上海天际线，俯瞰黄浦江与密集璀璨的摩天大楼\",\"landmarks\":\"东方明珠塔居中偏左，上海环球金融中心，上海中心大厦，金茂大厦，外滩滨水灯光，蜿蜒的河流与船只\",\"mood\":\"雄心勃勃、高级、未来感、全球商业、电影级夜景\",\"color_palette\":\"深海军蓝天空，电光城市灯火，暖金色排版，水面青色倒影，地平线橙色夕阳余晖\",\"lighting\":\"高对比度蓝调时刻城市照明，窗户发光，河流倒影，戏剧性云层\"},\"layout\":{\"composition\":\"顶部大标题位于全景城市摄影之上；天际线占据下三分之二；编辑级旅游海报层级\",\"sections\":[{\"title\":\"顶部微标题\",\"position\":\"最顶部居中\",\"count\":1,\"labels\":[\"中国现代超级大都市\"]},{\"title\":\"主标题\",\"position\":\"上部居中\",\"count\":1,\"labels\":[\"SHANGHAI\"]},{\"title\":\"副标题\",\"position\":\"主标题下方\",\"count\":1,\"labels\":[\"天际线、河流与未来之城\"]},{\"title\":\"特色条带\",\"position\":\"副标题下方横跨全宽\",\"count\":6,\"labels\":[\"黄浦江 —— 城市的生命线\",\"陆家嘴天际线 —— 金融 · 创新 · 地标\",\"外滩 —— 传承 · 文化 · 遗产\",\"全球商业 —— 连接市场\",\"东方能量 —— 雄心驱动\",\"城市偶像 —— 愿景 · 规模 · 影响力\"]},{\"title\":\"左下口号块\",\"position\":\"左下角城市前景上方\",\"count\":3,\"labels\":[\"垂直力量\",\"未来中国\",\"世界港口\"]},{\"title\":\"左下段落\",\"position\":\"口号块下方\",\"count\":1,\"labels\":[\"机遇与规模交汇，创新驱动增长，未来在此成型。\"]},{\"title\":\"底部图标行\",\"position\":\"左下角\",\"count\":5,\"labels\":[\"金融之都\",\"全球互联\",\"创新枢纽\",\"世界级基础设施\",\"文化与遗产\"]},{\"title\":\"右下口号\",\"position\":\"右下角\",\"count\":3,\"labels\":[\"看见它。感受它。与它共崛起。\",\"SHANGHAI\",\"为明天而建\"]},{\"title\":\"底部页脚\",\"position\":\"底部居中\",\"count\":1,\"labels\":[\"天生动感，全球之选。\"]}]},\"typography\":{\"main_title\":\"超大紧凑大写无衬线字体，奶油金色，字间距紧凑，海报级字号\",\"supporting_text\":\"窄体大写无衬线字体，宽字间距，干净的编辑对齐\",\"decorative_elements\":\"细横分割线，主标题上方的小徽章或天际线标志，底部的小圆形线条图标\"},\"custom_text\":{\"left_slogan\":\"{argument name=\\\"left slogan\\\" default=\\\"垂直力量\\\\n未来中国\\\\n世界港口\\\"}\",\"right_slogan\":\"{argument name=\\\"right slogan\\\" default=\\\"看见它。感受它。与它共崛起。\\\\nSHANGHAI\\\\n为明天而建\\\"}\",\"footer\":\"{argument name=\\\"footer text\\\" default=\\\"天生动感，全球之选。\\\"}\"},\"rendering_style\":\"照片级真实航拍城市景观与精致平面设计海报排版融合；清晰的印刷级细节；高级旅游宣传美学；无人；无边框；垂直 2:3 纵横比\"}",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "城市海报"
+    ],
+    "coverUrl": "images/poster/18375.webp"
+  },
+  {
+    "id": "26921",
+    "title": "婚礼预留日期照片，镜面反射视觉效果",
+    "prompt": "创作一张明亮、通透的电影感婚礼“预留日期”照片，呈现干净的镜面反射视觉效果。使用 16:9 的宽幅横向画布。上方三分之二为淡蓝色天空和高调留白，地平线附近有柔和、略带朦胧的城市天际线和远山。在下方中部，放置一对亚洲新郎新娘，他们倚靠在无边泳池或高反射玻璃/水面旁光滑的玻璃栏杆上；栏杆形成一条清晰的水平线，将上方的真实场景与下方的倒影分隔开。新郎在左侧，身穿黑色西装，佩戴白色胸花，单手托腮，微笑着看向新娘。新娘在右侧，身穿优雅的白色抹胸婚纱，戴着头纱，梳着低发髻，手捧圆形白色花束，微笑着回应他。画面中仅限两人：一位新郎和一位新娘。水平线下方展示他们在静谧反射面中清晰的倒影，极近处有淡淡模糊的玻璃高光。在开阔的天空中居中放置小巧、精致且间距宽的衬线字体：第一行“SAVE THE DATE”，中间行“LIN & QI”，日期行“2026.05.20”，随后是一个微小的垂直分隔符，接着是地点行“SHANGHAI”和“WEST LAKE RESORT”。支持自定义新人姓名 {argument name=\"couple names\" default=\"LIN & QI\"}、日期 {argument name=\"wedding date\" default=\"2026.05.20\"}、城市 {argument name=\"venue city\" default=\"SHANGHAI\"}、场地名称 {argument name=\"venue name\" default=\"WEST LAKE RESORT\"} 以及整体主题 {argument name=\"theme object\" default=\"wedding couple\"}。视觉风格：明亮的编辑级婚礼摄影，柔和的自然日光，淡蓝白色调，极简构图，浅景深，精致奢华，无边框，无水印，无额外人物或文字。",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "文字+人物海报"
+    ],
+    "coverUrl": "images/poster/26921.webp"
+  },
+  {
+    "id": "15449",
+    "title": "足球巨星转会官宣海报设计",
+    "prompt": "一张极具戏剧性的竖版足球转会官宣海报，主角为 {argument name=\"player name\" default=\"Kylian Mbappé\"}，采用高端体育社交媒体图形设计风格。构图包含同一球员的两个视角：背景右上角是一个巨大的背影半身像，展示了黑红条纹 AC Milan 球衣的背面，肩部印有名字及醒目的 10 号数字；前景是一个全身动作姿态，球员正向观众奔跑，单手举起并食指向上。球员为一名年轻的黑人男性运动员，留着短发，体格强壮。他身穿现代 AC Milan 主场球衣：黑红竖条纹上衣、印有 10 号的黑色短裤、黑色球袜、深色足球鞋，清晰可见 Puma 标志、AC Milan 队徽以及胸前赞助商文字“Emirates Fly Better”。色调采用黑色、深红色和暗红色，对比强烈，营造出烟雾缭绕的氛围，地面附近有发光的红色雾气、散落的火星、淡淡的划痕以及电影级的轮廓光。背景中放置 3 个主要的图形元素：左侧是呈现红色的哥特式米兰大教堂（Duomo di Milano）剪影，右侧是一个巨大的发光 AC Milan 圆形队徽，奔跑的人物身后是超大的半透明数字“10”。添加融入海报的编辑排版：左上角放置“AC MILAN”，下方标注“1899”及一个小队徽；左侧中心位置，上方小字书写名字，下方是大号的高衬线字体姓氏“MBAPPÉ”，其下添加红色的手写签名式涂鸦；右上角边缘放置竖排标语“SEMPRE SEMPRE MILAN”。整体风格应体现精英足球海报设计感，呈现转会揭幕活动的艺术效果，光泽感强、风格激进、现代，具备照片级真实感与平面设计合成效果，布料纹理细节丰富，阴影处理富有戏剧性，并具有高端欧冠宣传的美学质感。 --ar 9:16",
+    "category": "海报设计",
+    "tags": [
+      "海报设计",
+      "体育海报"
+    ],
+    "coverUrl": "images/poster/15449.webp"
+  }
+]
